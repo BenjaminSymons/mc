@@ -22,7 +22,9 @@
   {"ch": 19, "text": "A deserted, roughly cone-shaped rock between Corsica and Elba. Edmond has often sailed past it and once landed there."},
   {"ch": 22, "text": "Seen at last from the deck of La Jeune Amélie: a pile of granite rocks, completely deserted, with neither soldiers nor revenue officers, which is why the smugglers choose it as neutral ground."},
   {"ch": 23, "text": "Seen at last: a mass of pink and blue rock with a peak, wild goats, myrtle and a small harbour. The crew know of no grottos on it."},
-  {"ch": 24, "text": "From its summit Edmond sees Corsica, Sardinia, Elba and the coasts of Genoa and Leghorn. The island has wild goats, lizards and a hidden creek deep enough for a small vessel."}
+  {"ch": 24, "text": "From its summit Edmond sees Corsica, Sardinia, Elba and the coasts of Genoa and Leghorn. The island has wild goats, lizards and a hidden creek deep enough for a small vessel."},
+  {"ch": 31, "text": "Gaetano describes it: a mass of rock belonging to Tuscany, uninhabited, with wild goats browsing the shrubs, and a refuge for smugglers and pirates from Corsica, Sardinia and Africa. Visiting it means six days of quarantine back at Leghorn. The chief keeps a hidden cavern there."},
+  {"ch": 33, "text": "Pastrini names it, with Giglio and Giannutri, among the islands where Vampa takes refuge when the police hunt him on the coast."}
  ]},
  {"ch": 1, "term": "The Catalans", "say": "KAT-uh-lanz", "forms": ["Catalans"], "notes": [
   {"ch": 1, "text": "The Catalan village just outside Marseilles, where Mercédès lives."},
@@ -177,7 +179,8 @@
   {"ch": 23, "text": "Mareciana is a village on the west coast of Elba; La Pianosa is a flat island south of it. The tartan passes them on its way from Leghorn to Monte Cristo."}
  ]},
  {"ch": 23, "term": "Ali Baba, Open Sesame", "say": "", "forms": ["Ali Baba", "Open Sesame"], "notes": [
-  {"ch": 23, "text": "From the Arabian Nights: a poor man finds a robbers’ cave of treasure that opens at the words Open Sesame. Dantès dreams of it and quotes it as he reaches the rock."}
+  {"ch": 23, "text": "From the Arabian Nights: a poor man finds a robbers’ cave of treasure that opens at the words Open Sesame. Dantès dreams of it and quotes it as he reaches the rock."},
+  {"ch": 39, "text": "Albert’s dusty but well-oiled side door is compared to the cave door of the Arabian Nights, opening at a secret word or tap."}
  ]},
  {"ch": 23, "term": "Lucius Brutus", "say": "LOO-shus BROO-tus", "forms": ["Lucius Brutus"], "notes": [
   {"ch": 23, "text": "Founder of the Roman Republic. Legend says that, told by an oracle to kiss his mother, he kissed the earth; Dantès would have done the same on landing."}
@@ -245,8 +248,13 @@
  {"ch": 27, "term": "Frailty, thy name is woman", "say": "", "forms": ["Frailty, thy name is woman"], "notes": [
   {"ch": 27, "text": "Hamlet’s line about his mother’s hasty remarriage, in Shakespeare. The abbé quotes it on hearing how soon Mercédès married."}
  ]},
+ {"ch": 27, "term": "Rue du Helder", "say": "roo doo el-DAIR", "forms": ["Rue du Helder"], "notes": [
+  {"ch": 27, "text": "Street in Paris where the Comte de Morcerf lives, at No. 27."},
+  {"ch": 38, "text": "Street in Paris where Albert lives, in a pavilion across the courtyard from his father’s house. The count is expected at No. 27 on 21 May."}
+ ]},
  {"ch": 28, "term": "Thomson & French", "say": "", "forms": ["Thomson & French"], "notes": [
-  {"ch": 28, "text": "A banking house of Rome, said to have lent Morrel & Son about 100,000 francs. The Englishman says he acts in its name."}
+  {"ch": 28, "text": "A banking house of Rome, said to have lent Morrel & Son about 100,000 francs. The Englishman says he acts in its name."},
+  {"ch": 40, "text": "The count names them as his bankers in Rome. Maximilian says the house once did his family a great service and has always denied it, and asks the count’s help in finding out why."}
  ]},
  {"ch": 28, "term": "Rue de Nouailles", "say": "roo duh noo-AYE", "forms": ["Rue de Nouailles"], "notes": [
   {"ch": 28, "text": "Street in Marseilles where M. de Boville has his office, at No. 15."}
@@ -277,7 +285,9 @@
  ]},
  {"ch": 29, "term": "Sinbad the Sailor", "say": "SIN-bad", "forms": ["Sinbad the Sailor"], "notes": [
   {"ch": 29, "text": "The seafaring hero of the Arabian Nights, who makes seven voyages and comes home rich each time. The Englishman tells Julie she will one day receive a letter signed with this name."},
-  {"ch": 30, "text": "The letter that sends Julie to the Allées de Meilhan is signed with this name, as the Englishman promised on the staircase."}
+  {"ch": 30, "text": "The letter that sends Julie to the Allées de Meilhan is signed with this name, as the Englishman promised on the staircase."},
+  {"ch": 31, "text": "The chief on Monte Cristo gives this as the name he is generally called by. The sailor who tells Franz about him doubts it is his real name."},
+  {"ch": 33, "text": "In Pastrini’s story, the name a passing traveller gives the young Vampa as his own. Albert knows it only from the tales he read as a boy."}
  ]},
  {"ch": 30, "term": "The Phocéens and the Semaphore", "say": "fo-say-AN; SEM-a-for", "forms": ["Phocéens", "Semaphore"], "notes": [
   {"ch": 30, "text": "Marseilles was founded by Greeks from Phocaea, so its citizens are called Phocéens; the club of that name is where the merchants meet. The Sémaphore is the Marseilles newspaper, with shipping news."}
@@ -299,5 +309,177 @@
  ]},
  {"ch": 30, "term": "Tower of Saint-Jean", "say": "san ZHAHN", "forms": ["Saint-Jean"], "notes": [
   {"ch": 30, "text": "Fort Saint-Jean, the fortress guarding the entrance to the Old Port of Marseilles. Ships coming in pass beneath it."}
+ ]},
+ {"ch": 31, "term": "Cicerone", "say": "chee-cheh-RO-neh", "forms": ["cicerone"], "notes": [
+  {"ch": 31, "text": "Italian for a guide who shows travellers the sights, named after the orator Cicero. Franz, who has lived in Italy for years, is to play the part for Albert."}
+ ]},
+ {"ch": 31, "term": "Hôtel de Londres, Piazza di Spagna", "say": "oh-TEL duh LON-druh, PYAT-sa dee SPAN-ya", "forms": ["Hôtel de Londres", "Piazza di Spagna"], "notes": [
+  {"ch": 31, "text": "A hotel on the Piazza di Spagna, the square at the foot of the Spanish Steps where foreign visitors to Rome lodged. Rooms there are scarce and dear at Carnival time."}
+ ]},
+ {"ch": 31, "term": "S’accommodi", "say": "sak-KOM-mo-dee", "forms": ["S’accommodi"], "notes": [
+  {"ch": 31, "text": "Italian: make yourself at home. The narrator says it is untranslatable, meaning at once come in, you are welcome, you are the master."}
+ ]},
+ {"ch": 31, "term": "Hashish", "say": "hash-EESH", "forms": ["hashish"], "notes": [
+  {"ch": 31, "text": "A preparation of cannabis, here eaten as a greenish paste from a silver cup. The host calls it the ambrosia of the gods and praises the hashish of Alexandria; Franz finds it unpleasant to taste."}
+ ]},
+ {"ch": 31, "term": "Old Man of the Mountain", "say": "", "forms": ["Old Man of the Mountain", "Hassen-ben-Sabah"], "notes": [
+  {"ch": 31, "text": "Legendary leader of the Assassins, a medieval sect in Persia. According to Marco Polo he drugged young followers and showed them a garden paradise so that they would kill at his command; the host tells the story to explain hashish."}
+ ]},
+ {"ch": 31, "term": "Monsieur Appert and the man in the little blue cloak", "say": "ah-PAIR", "forms": ["Monsieur Appert", "little blue cloak"], "notes": [
+  {"ch": 31, "text": "Two Paris philanthropists of the 1830s: Appert worked for prison reform, and the man in the little blue cloak was known for handing out bread and money to the poor. The host says he may one day rival them in Paris."}
+ ]},
+ {"ch": 31, "term": "The Roman Carnival", "say": "", "forms": ["Carnival"], "notes": [
+  {"ch": 31, "text": "The days of masks, races and street festivity before Lent, one of the four great events of the Roman year with Holy Week, Corpus Christi and the Feast of St Peter. It fills the city, so that no carriage or horse is to be had."}
+ ]},
+ {"ch": 32, "term": "Bournous", "say": "BOOR-nooss", "forms": ["bournous"], "notes": [
+  {"ch": 32, "text": "A long hooded cloak worn by Arabs and Berbers, written burnous today. Franz wakes lying on his in the grotto."}
+ ]},
+ {"ch": 32, "term": "Porto-Vecchio", "say": "POR-to VEK-kee-o", "forms": ["Porto-Vecchio"], "notes": [
+  {"ch": 32, "text": "A port on the south-east coast of Corsica. The yacht heads there, Gaetano says, to land two Corsican brigands."}
+ ]},
+ {"ch": 32, "term": "Malaga", "say": "MAH-la-ga", "forms": ["Malaga"], "notes": [
+  {"ch": 32, "text": "A port in southern Spain. The business said to be calling Signor Sinbad there, though his yacht sails the other way."}
+ ]},
+ {"ch": 32, "term": "The Thousand and One Nights", "say": "", "forms": ["Thousand and One Nights"], "notes": [
+  {"ch": 32, "text": "The Arabian Nights, the collection of Eastern tales that includes Sinbad and Aladdin. Franz feels he has lived through one of them."}
+ ]},
+ {"ch": 32, "term": "Lire", "say": "LEER-ay", "forms": ["lire"], "notes": [
+  {"ch": 32, "text": "Italian money. Albert reckons a hired carriage in Rome at twenty-five lire a day, more on Sundays and feast days."}
+ ]},
+ {"ch": 32, "term": "Post-horses", "say": "", "forms": ["post-horses"], "notes": [
+  {"ch": 32, "text": "Horses hired at posting stations along the road to pull a traveller’s own carriage from stage to stage. In Rome all have been taken a fortnight before Carnival."}
+ ]},
+ {"ch": 33, "term": "Sequins", "say": "SEE-kwinz", "forms": ["sequins"], "notes": [
+  {"ch": 33, "text": "Not spangles: the zecchino, a Venetian gold coin still current in Italy. A window on the Corso costs twenty a day; the traveller gives Vampa two."}
+ ]},
+ {"ch": 33, "term": "Colosseum, Porta del Popolo, Porta San Giovanni", "say": "POR-tah del PO-po-lo; san jo-VAHN-nee", "forms": ["Colosseum", "Porta del Popolo", "Porta San Giovanni"], "notes": [
+  {"ch": 33, "text": "The ruined Roman amphitheatre, and two gates in the city walls. Franz means to leave by one gate, drive round outside the walls and re-enter by the other, so as to reach the Colosseum by moonlight without passing the Forum first."}
+ ]},
+ {"ch": 33, "term": "Carbineers", "say": "kar-bi-NEERZ", "forms": ["carbineers"], "notes": [
+  {"ch": 33, "text": "The mounted police of the Roman States, armed with carbines, who hunt the bandits in the hills."}
+ ]},
+ {"ch": 33, "term": "Lacryma Christi", "say": "LAK-ri-mah KRIS-tee", "forms": ["lacryma Christi"], "notes": [
+  {"ch": 33, "text": "Latin for tears of Christ: a sweet wine from the slopes of Vesuvius, which Albert sips while sulking."}
+ ]},
+ {"ch": 33, "term": "The Corso", "say": "KOR-soh", "forms": ["Corso"], "notes": [
+  {"ch": 33, "text": "The long straight street through the centre of Rome, lined with palaces, down which the Carnival carriages and the horse races run."}
+ ]},
+ {"ch": 34, "term": "Transtevere", "say": "trahs-TEV-eh-ray", "forms": ["Transtevere", "Transteverin"], "notes": [
+  {"ch": 34, "text": "The district of Rome across the Tiber, now spelt Trastevere, whose working people kept their own dress and dialect. A Transteverin is a man from there."}
+ ]},
+ {"ch": 34, "term": "Castle of St. Angelo", "say": "", "forms": ["Castle of St. Angelo"], "notes": [
+  {"ch": 34, "text": "Hadrian’s tomb on the Tiber, made into the Pope’s fortress and state prison; the man in the Colosseum calls it his holiness’s castle. Peppino is held there."}
+ ]},
+ {"ch": 34, "term": "Mazzolato, decapitato", "say": "mat-tso-LAH-to, deh-kah-pee-TAH-to", "forms": ["mazzolato", "decapitato"], "notes": [
+  {"ch": 34, "text": "Italian for the two deaths on the execution notice: killed by a blow of a mace to the head, and beheaded. The man in the cloak explains that beheading, by guillotine, is the gentler sentence."}
+ ]},
+ {"ch": 34, "term": "Palazzo Rospoli, Café Rospoli", "say": "pa-LAT-tso ros-PO-lee", "forms": ["Rospoli"], "notes": [
+  {"ch": 34, "text": "A palace on the Corso, the street of the Roman Carnival, with a café on its ground floor. Its windows were the best places to watch the Carnival; the man in the cloak hires the three lower ones for his signal, and the count offers the friends places at his windows there."},
+  {"ch": 36, "text": "Windows overlooking the Carnival were let for the season at high prices; the count has taken three."}
+ ]},
+ {"ch": 34, "term": "Parisina, Teatro Argentina", "say": "pa-ree-ZEE-na; teh-AH-tro ar-jen-TEE-na", "forms": ["Parisina", "Donizetti", "Teatro Argentina"], "notes": [
+  {"ch": 34, "text": "An opera by Donizetti, composer of Lucia di Lammermoor, in which the husband Azzo learns from his sleeping wife Parisina that she loves Ugo. The Teatro Argentina is Rome’s principal opera house; Italian theatres then put a ballet between the two acts."}
+ ]},
+ {"ch": 34, "term": "Lord Ruthven, Byron", "say": "RIV-en", "forms": ["Lord Ruthven", "Byron"], "notes": [
+  {"ch": 34, "text": "Lord Ruthven is the aristocratic vampire of The Vampyre (1819), a tale long credited to the poet Byron. The countess, who says Byron told her he had seen vampires, declares the pale man opposite is Ruthven in living form."}
+ ]},
+ {"ch": 34, "term": "Piazza del Popolo", "say": "PYAT-tsa del PO-po-lo", "forms": ["Piazza del Popolo"], "notes": [
+  {"ch": 34, "text": "The great square at the north gate of Rome, where the Corso, the Via del Babuino and the Via di Ripetta meet at an obelisk. Above it rises the Monte Pincio; the church of Santa Maria del Popolo stands on it."}
+ ]},
+ {"ch": 35, "term": "Mandaïa", "say": "man-DAH-ya", "forms": ["mandaïa"], "notes": [
+  {"ch": 35, "text": "The Roman guillotine. Built on nearly the French model, but with a crescent-shaped blade that falls from a lesser height. Decapitato means beheaded by it."}
+ ]},
+ {"ch": 35, "term": "Tavoletta", "say": "ta-vo-LET-ta", "forms": ["tavoletta"], "notes": [
+  {"ch": 35, "text": "Italian for a little tablet: the printed notice announcing an execution, naming the condemned, their crimes and the manner of death."}
+ ]},
+ {"ch": 35, "term": "Count of Chalais and Richelieu", "say": "sha-LAY, REESH-uh-lyuh", "forms": ["Chalais", "Richelieu"], "notes": [
+  {"ch": 35, "text": "Chalais was beheaded in 1626 for plotting against Cardinal Richelieu, the chief minister of Louis XIII. The regular executioner was kept away and an untrained substitute needed dozens of blows."}
+ ]},
+ {"ch": 35, "term": "Castaing", "say": "kas-TAN", "forms": ["Castaing"], "notes": [
+  {"ch": 35, "text": "Edme Castaing, a young Paris doctor guillotined in 1823 for poisoning two brothers for their inheritance. One of the most talked-of trials of the Restoration."}
+ ]},
+ {"ch": 35, "term": "Penitents", "say": "", "forms": ["penitents"], "notes": [
+  {"ch": 35, "text": "A lay brotherhood whose members, hooded from head to foot in grey sackcloth with holes for the eyes, walk the condemned to the scaffold carrying lighted tapers. Their chief reads out the pardon."}
+ ]},
+ {"ch": 35, "term": "Confetti", "say": "kon-FET-tee", "forms": ["confetti"], "notes": [
+  {"ch": 35, "text": "Sweetmeats, and the little pellets of flour or plaster thrown by the handful during the Roman Carnival. The count chooses blue and white satin costumes because the flour will not show on them."}
+ ]},
+ {"ch": 36, "term": "Moccoli, moccoletti", "say": "MOK-oh-lee, mok-oh-LET-tee", "forms": ["moccoli", "moccoletti", "moccoletto"], "notes": [
+  {"ch": 36, "text": "Small candles carried on the last evening of the Carnival. The game is to keep your own alight and put out everyone else’s."}
+ ]},
+ {"ch": 36, "term": "Barberi", "say": "BAR-beh-ree", "forms": ["barberi"], "notes": [
+  {"ch": 36, "text": "Riderless horses raced down the Corso in the last days of the Carnival, after carbineers have cleared the street."}
+ ]},
+ {"ch": 36, "term": "Contadini, mezzo cito", "say": "kon-tah-DEE-nee, MED-zoh CHEE-toh", "forms": ["contadini", "mezzo cito"], "notes": [
+  {"ch": 36, "text": "Italian: contadini are country people, the peasant costume the women wear. Mezzo cito, as the text explains, is the name for the lower class."}
+ ]},
+ {"ch": 36, "term": "Roman crown, bajocco", "say": "bah-YOK-oh", "forms": ["Roman crowns", "bajocco"], "notes": [
+  {"ch": 36, "text": "Money of the Papal States. The crown (scudo) was the large silver coin; the bajocco a copper coin worth a hundredth of it."}
+ ]},
+ {"ch": 37, "term": "Letter of credit", "say": "", "forms": ["letter of credit"], "notes": [
+  {"ch": 37, "text": "A banker’s document letting a traveller draw money from a correspondent bank abroad. Albert’s was for six thousand piastres, of which he had already spent three thousand."}
+ ]},
+ {"ch": 37, "term": "Catacombs of St. Sebastian", "say": "", "forms": ["catacombs of St. Sebastian", "Catacombs of Saint Sebastian"], "notes": [
+  {"ch": 37, "text": "Ancient underground burial galleries beside the Appian Way outside Rome, their walls cut into niches for the dead. Vampa’s band camps in a chamber there."}
+ ]},
+ {"ch": 37, "term": "Appian Way, Baths of Caracalla", "say": "AP-ee-an; ka-ra-KAL-la", "forms": ["Appian Way", "Baths of Caracalla"], "notes": [
+  {"ch": 37, "text": "The ancient Roman road south from the city, lined with tombs, and the ruined imperial baths near its start. The count’s carriage follows the road and stops short of the baths."}
+ ]},
+ {"ch": 37, "term": "Columbarium", "say": "kol-um-BAIR-ee-um", "forms": ["columbarium"], "notes": [
+  {"ch": 37, "text": "A Roman burial chamber with rows of niches for urns, like a dovecote. The name is used for the square chamber where the bandits sit round their chief."}
+ ]},
+ {"ch": 37, "term": "Cæsar’s Commentaries", "say": "", "forms": ["Commentaries"], "notes": [
+  {"ch": 37, "text": "Julius Cæsar’s own account of his wars. Vampa says it is his favourite book."}
+ ]},
+ {"ch": 38, "term": "Monthyon prize", "say": "mon-tee-ON", "forms": ["Monthyon prize"], "notes": [
+  {"ch": 38, "text": "A real French prize awarded each year for acts of virtue. Albert jokes that the count must be going to Paris to compete for it."}
+ ]},
+ {"ch": 38, "term": "Aguado and Rothschild", "say": "ah-GWAH-doh, ROTHS-child", "forms": ["Aguado", "Rothschild"], "notes": [
+  {"ch": 38, "text": "Two of the great bankers of the 1830s, Spanish-born Aguado and the Paris Rothschild. The count says his millions could have made him their partner in speculations."}
+ ]},
+ {"ch": 38, "term": "Huron, Cochin-China", "say": "HYOO-ron, KOH-chin CHY-nah", "forms": ["Huron", "Cochin-China"], "notes": [
+  {"ch": 38, "text": "A North American people and the southern part of today’s Vietnam. The count uses them to say he knows nothing of Parisian society."}
+ ]},
+ {"ch": 38, "term": "Colomba", "say": "koh-LOM-bah", "forms": ["Colomba"], "notes": [
+  {"ch": 38, "text": "Mérimée’s story of 1840 about a Corsican vendetta. Albert says he admires the Corsican bandits in it."}
+ ]},
+ {"ch": 38, "term": "Tablets", "say": "", "forms": ["tablets"], "notes": [
+  {"ch": 38, "text": "A small pocket notebook. The count writes the address and date of the rendezvous in his."}
+ ]},
+ {"ch": 39, "term": "Don Carlos", "say": "don KAR-los", "forms": ["Don Carlos", "Bourges"], "notes": [
+  {"ch": 39, "text": "Spanish pretender to the throne, defeated in Spain. Debray says the French government is bringing him over the frontier and lodging him at Bourges, the old capital of Charles VII. His party is the Carlist party."}
+ ]},
+ {"ch": 39, "term": "Order of Charles III", "say": "", "forms": ["Charles III"], "notes": [
+  {"ch": 39, "text": "A Spanish order of knighthood with a blue ribbon, awarded to Debray for his part in the Spanish affair. Beauchamp jokes that sowing red, the Legion of Honour, has reaped a little blue."}
+ ]},
+ {"ch": 39, "term": "The Bourse", "say": "boorss", "forms": ["Bourse"], "notes": [
+  {"ch": 39, "text": "The Paris stock exchange. News reaching it a day early is how Danglars is said to have made a million."}
+ ]},
+ {"ch": 39, "term": "Duke of Reichstadt", "say": "RYKH-shtat", "forms": ["Reichstadt"], "notes": [
+  {"ch": 39, "text": "Napoleon’s only legitimate son, raised at the Austrian court. Albert says the blue ribbon makes Debray look like him or the Prince of Wales."}
+ ]},
+ {"ch": 39, "term": "Golden Fleece", "say": "", "forms": ["Golden Fleece"], "notes": [
+  {"ch": 39, "text": "The highest Spanish order of chivalry. Albert teases Debray that he will earn it if his ministry marries Don Carlos’s son to the young Spanish queen."}
+ ]},
+ {"ch": 39, "term": "Grisier, Cooks and Leboucher", "say": "gree-ZYAY, cooks, luh-boo-SHAY", "forms": ["Grisier", "Cooks", "Charles Leboucher"], "notes": [
+  {"ch": 39, "text": "Famous Paris masters of fencing, boxing and single-stick, the three arts of a dandy’s education. Albert takes lessons from them in his studio."}
+ ]},
+ {"ch": 40, "term": "Spahis", "say": "spah-EE", "forms": ["Spahis"], "notes": [
+  {"ch": 40, "text": "French light cavalry raised in Algeria and officered by Frenchmen, in a uniform half French and half Oriental. Maximilian Morrel is a captain in them."}
+ ]},
+ {"ch": 40, "term": "Chamber of Deputies, the Luxembourg", "say": "", "forms": ["Chamber of Deputies", "Luxembourg"], "notes": [
+  {"ch": 40, "text": "The elected lower house of the French parliament; the Chamber of Peers sat in the Luxembourg palace. Danglars is a deputy, and Beauchamp dreads reporting his speech."}
+ ]},
+ {"ch": 40, "term": "Constantine, Oran", "say": "kon-stahn-TEEN, oh-RAHN", "forms": ["Constantine", "Oran"], "notes": [
+  {"ch": 40, "text": "Towns in French Algeria. The first French siege of Constantine, in 1836, was raised and the army retreated for days through rain and cold; Château-Renaud was caught up in it."}
+ ]},
+ {"ch": 40, "term": "Mésalliance", "say": "may-zal-YAHNS", "forms": ["mésalliance"], "notes": [
+  {"ch": 40, "text": "A marriage beneath one’s rank. Beauchamp uses the word for a Morcerf marrying a banker’s daughter."}
+ ]},
+ {"ch": 40, "term": "Rue Meslay", "say": "roo meh-LAY", "forms": ["Rue Meslay"], "notes": [
+  {"ch": 40, "text": "A street in Paris near the Boulevard du Temple. Julie and Emmanuel live at No. 14, and Maximilian stays there on leave."}
+ ]},
+ {"ch": 40, "term": "Faubourg Saint-Germain, Chaussée d’Antin", "say": "foh-BOOR san-zhair-MAN, shoh-SAY dahn-TAN", "forms": ["Faubourg Saint-Germain", "Chaussée d’Antin"], "notes": [
+  {"ch": 40, "text": "Two Paris quarters: the Faubourg Saint-Germain on the left bank was the home of the old nobility, the Chaussée d’Antin on the right bank the district of bankers and new money. The guests argue over which suits the count."}
  ]}
 ]

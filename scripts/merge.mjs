@@ -153,7 +153,8 @@ for (const p of proposals) {
         else person.names.push(entry);
       }
     }
-    if (last(person.groups).group !== group) person.groups.push({ ch, group });
+    // A chapter that only talks about someone does not move them between groups.
+    if (x.onPage && last(person.groups).group !== group) person.groups.push({ ch, group });
     if (x.role && last(person.roles)?.text !== tidy(x.role)) person.roles.push({ ch, text: tidy(x.role) });
     if (x.note) {
       const note = { ch, text: tidy(x.note) };

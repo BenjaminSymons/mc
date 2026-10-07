@@ -73,5 +73,38 @@
   "labels": [
    {"ch": 27, "title": "The house of Morrel", "desc": "Morrel’s family, clerks and sailors."}
   ]
+ },
+ {
+  "id": "g005",
+  "color": "var(--g005)",
+  "ch": 31,
+  "labels": [
+   {"ch": 31, "title": "Franz and Albert in Italy", "desc": "Two young Parisians on their travels, and the people they meet."}
+  ]
+ },
+ {
+  "id": "g006",
+  "color": "var(--g006)",
+  "ch": 39,
+  "labels": [
+   {"ch": 39, "title": "Albert’s set in Paris", "desc": "The viscount’s friends and household in the Rue du Helder."}
+  ]
+ },
+ {
+  "id": "g007",
+  "color": "var(--g007)",
+  "ch": 33,
+  "labels": [
+   {"ch": 33, "title": "Luigi Vampa’s band", "desc": "The bandits of the Roman countryside and the people in their story."}
+  ]
+ },
+ {
+  "id": "g008",
+  "color": "var(--g008)",
+  "ch": 31,
+  "labels": [
+   {"ch": 31, "title": "Monte Cristo", "desc": "The host of the island and his household."},
+   {"ch": 34, "title": "The Count of Monte Cristo", "desc": "The count and his household."}
+  ]
  }
 ]

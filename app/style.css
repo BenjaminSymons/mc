@@ -1,7 +1,7 @@
 :root{
   --bg:#E8EDEF; --paper:#F8FAFA; --ink:#16222E; --muted:#56636F; --rule:#C8D2D7;
   --circle:#256582; --plot:#8C2F2B; --law:#4F4788; --prison:#72592B; --off:#6E767D;
-  --g001:#2F6F5E; --g002:#9A5B1F; --g003:#7A3E6E; --g004:#5B6B2A;
+  --g001:#2F6F5E; --g002:#9A5B1F; --g003:#7A3E6E; --g004:#5B6B2A; --g005:#3B6BB0; --g006:#B0305A; --g007:#8C6A00; --g008:#2B2B2B;
   --display:"IM Fell English", "Iowan Old Style", Georgia, serif;
   --body:"Alegreya Sans", "Segoe UI", system-ui, sans-serif;
   box-sizing:border-box;
@@ -12,13 +12,13 @@
   :root:not([data-theme="light"]){
     --bg:#0D1720; --paper:#14212D; --ink:#E4EAEE; --muted:#9AA8B3; --rule:#2A3A49;
     --circle:#6DB2D1; --plot:#DE7A71; --law:#A99FE2; --prison:#D2B478; --off:#9BA4AB;
-    --g001:#7FC8B2; --g002:#E0A868; --g003:#D08BC2; --g004:#B3C46A;
+    --g001:#7FC8B2; --g002:#E0A868; --g003:#D08BC2; --g004:#B3C46A; --g005:#8FB4F0; --g006:#F28CB0; --g007:#E6C45A; --g008:#CFCFCF;
   }
 }
 :root[data-theme="dark"]{
   --bg:#0D1720; --paper:#14212D; --ink:#E4EAEE; --muted:#9AA8B3; --rule:#2A3A49;
   --circle:#6DB2D1; --plot:#DE7A71; --law:#A99FE2; --prison:#D2B478; --off:#9BA4AB;
-    --g001:#7FC8B2; --g002:#E0A868; --g003:#D08BC2; --g004:#B3C46A;
+    --g001:#7FC8B2; --g002:#E0A868; --g003:#D08BC2; --g004:#B3C46A; --g005:#8FB4F0; --g006:#F28CB0; --g007:#E6C45A; --g008:#CFCFCF;
 }
 *,*::before,*::after{box-sizing:inherit}
 html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 9rem)}

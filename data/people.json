@@ -91,7 +91,8 @@
    {"ch": 21, "text": "Dantès wonders what has become of her; she must believe him dead."},
    {"ch": 25, "text": "Jacopo reports that she has disappeared. Edmond cannot account for it and spends an hour questioning a fisherman’s family at the Catalans."},
    {"ch": 26, "text": "Named by Caderousse as Edmond’s betrothed and one of the five heirs to the diamond. He says she was kind to old Dantès."},
-   {"ch": 27, "text": "Pleaded in vain with Villefort and nursed old Dantès to the end. Eighteen months after the betrothal, with no news of Edmond, she married Fernand at the Accoules church and left Marseilles; she has a son, Albert, and educated herself as Fernand rose. Now a rich countess in Paris, she dropped Caderousse a purse of twenty-five louis from a window when the men refused to see him."}
+   {"ch": 27, "text": "Pleaded in vain with Villefort and nursed old Dantès to the end. Eighteen months after the betrothal, with no news of Edmond, she married Fernand at the Accoules church and left Marseilles; she has a son, Albert, and educated herself as Fernand rose. Now a rich countess in Paris, she dropped Caderousse a purse of twenty-five louis from a window when the men refused to see him."},
+   {"ch": 39, "text": "Not on the page. Chose the pavilion for Albert so as to keep her son near without cramping him. Albert asks whether she is up, borrows a liqueur cellaret and asks leave to introduce someone to her at three o’clock.", "ungrounded": "called only the Countess of Morcerf, the countess and Albert’s mother"}
   ]
  },
  {
@@ -116,7 +117,8 @@
    {"ch": 27, "text": "Interceded twenty times for Edmond, so energetically that he was persecuted as a Bonapartist after the second restoration, and left a red silk purse that paid old Dantès’ debts and burial. Has lost five ships in two years and three debtors have failed; everything now hangs on the Pharaon, due from the Indies with cochineal and indigo."},
    {"ch": 28, "text": "Rumoured to be near bankruptcy after losing four or five ships; owes the mayor 10,000 francs and Boville 200,000, and has told Boville that unless the Pharaon comes in by the 15th he cannot pay. His petition of 10 April 1815 on Dantès’ behalf lies in the prison file."},
    {"ch": 29, "text": "Now fifty, white-haired and worn. He has sold his wife’s and daughter’s jewels to meet last month’s payments and owes 287,500 francs he cannot pay unless the Pharaon arrives. When the ship is reported lost he thanks God that he alone is struck, pays the crew what he can, and accepts three months’ grace from the clerk of Thomson & French."},
-   {"ch": 30, "text": "Pays every bill through July and August, but Danglars refuses to back him in Paris. On 5 September he owes 287,500 francs and has 15,257; he explains to Maximilian that death washes out dishonour, makes him promise to repay Thomson & French first, and has the pistol in his mouth when Julie bursts in with the receipted bill. Then the new Pharaon comes in."}
+   {"ch": 30, "text": "Pays every bill through July and August, but Danglars refuses to back him in Paris. On 5 September he owes 287,500 francs and has 15,257; he explains to Maximilian that death washes out dishonour, makes him promise to repay Thomson & French first, and has the pistol in his mouth when Julie bursts in with the receipted bill. Then the new Pharaon comes in."},
+   {"ch": 40, "text": "Maximilian marks 5 September, the day his father was miraculously preserved, with a good deed each year, and recalls the old sailors his father employed speaking of the island of Monte Cristo.", "ungrounded": "called only Maximilian’s father"}
   ]
  },
  {
@@ -144,7 +146,8 @@
    {"ch": 1, "text": "Supercargo of the Pharaon"},
    {"ch": 5, "text": "Supercargo and acting captain of the Pharaon"},
    {"ch": 13, "text": "Employed by a Spanish merchant in Madrid"},
-   {"ch": 27, "text": "Millionaire baron living in Paris"}
+   {"ch": 27, "text": "Millionaire baron living in Paris"},
+   {"ch": 40, "text": "Banker, baron and deputy of the opposition"}
   ],
   "notes": [
    {"ch": 1, "text": "The ship’s agent, aged 25 or 26, obsequious to superiors and disliked by the crew. Complains about the stop at Elba and tells Morrel he saw the captain give Edmond a packet and a letter. The final s is silent."},
@@ -159,7 +162,9 @@
    {"ch": 26, "text": "Named in the will as one of Edmond’s friends. Caderousse calls him a traitor; La Carconte says he and Fernand are now rich and powerful."},
    {"ch": 27, "text": "Wrote the denunciation with his left hand and stopped Caderousse speaking at the arrest. Left Marseilles for a Spanish bank on Morrel’s recommendation, made a fortune in the army commissariat and the funds, married his banker’s daughter and, widowed, a Madame de Nargonne. Now a baron in the Rue du Mont-Blanc; refused to receive Caderousse."},
    {"ch": 28, "text": "The accusation he wrote under the arbour of La Réserve, postmarked Marseilles 27 February, is in the prison file; the Englishman folds it up and pockets it unseen."},
-   {"ch": 30, "text": "Now said to be worth six to eight millions with unlimited credit, having made his fortune in the service of the Spanish banker, a post he owed to Morrel. Morrel goes to Paris to ask him to guarantee a loan and comes home crushed by his refusal."}
+   {"ch": 30, "text": "Now said to be worth six to eight millions with unlimited credit, having made his fortune in the service of the Spanish banker, a post he owed to Morrel. Morrel goes to Paris to ask him to guarantee a loan and comes home crushed by his refusal."},
+   {"ch": 39, "text": "Not on the page. Debray says he learned the government’s Spanish plans as soon as the ministry did and made a million on the Bourse."},
+   {"ch": 40, "text": "Now a deputy who speaks in the Chamber; Beauchamp says Charles X made him a baron and chevalier of the Legion of Honour in 1829 for negotiating a loan of six millions. The count has a credit opened with him by his bankers and expects soon to meet him."}
   ]
  },
  {
@@ -167,7 +172,8 @@
   "ch": 3,
   "names": [
    {"ch": 3, "name": "Fernand", "say": "fair-NAHN (the d is silent)", "fr": "Fernand", "alias": ["fernan", "fernando", "fairnan"], "forms": ["Fernand"]},
-   {"ch": 27, "name": "Comte de Morcerf", "say": "kont duh mor-SAIRF (the f is sounded)", "fr": "Comte de Morcerf", "alias": ["morcerf", "morserf", "count morcerf", "comte de morcerf"], "forms": ["Fernand", "Comte de Morcerf"]}
+   {"ch": 27, "name": "Comte de Morcerf", "say": "kont duh mor-SAIRF (the f is sounded)", "fr": "Comte de Morcerf", "alias": ["morcerf", "morserf", "count morcerf", "comte de morcerf"], "forms": ["Fernand", "Comte de Morcerf"]},
+   {"ch": 40, "name": "Comte de Morcerf", "say": "kont duh mor-SAIRF (the f is sounded)", "fr": "Comte de Morcerf", "alias": ["morcerf", "morserf", "count morcerf", "comte de morcerf"], "forms": ["Fernand", "Comte de Morcerf", "Count of Morcerf"]}
   ],
   "groups": [{"ch": 3, "group": "plot"}],
   "roles": [
@@ -184,7 +190,10 @@
    {"ch": 17, "text": "Edmond recalls seeing him with Danglars in the arbour the evening before the wedding, pale and agitated, with pens, ink and paper on the table."},
    {"ch": 21, "text": "Free at sea, Dantès renews against him the oath of vengeance sworn in his dungeon."},
    {"ch": 26, "text": "Named in the will as Edmond’s rival but faithful friend. Caderousse says old Dantès hated him, asks how a man can be faithful to one whose wife he covets, and calls him a traitor. La Carconte says he and Danglars could now crush them at a blow."},
-   {"ch": 27, "text": "Posted the denunciation Danglars wrote. Drafted in the Hundred Days, he deserted after Ligny with a general who went over to the English and was rewarded by the Bourbons; a captain in the Spanish war, he was made colonel and count after Trocadero, served Ali Pasha in Greece and came back a rich lieutenant-general. Married Mercédès and lives at 27 Rue du Helder; sent Caderousse a hundred francs by a servant."}
+   {"ch": 27, "text": "Posted the denunciation Danglars wrote. Drafted in the Hundred Days, he deserted after Ligny with a general who went over to the English and was rewarded by the Bourbons; a captain in the Spanish war, he was made colonel and count after Trocadero, served Ali Pasha in Greece and came back a rich lieutenant-general. Married Mercédès and lives at 27 Rue du Helder; sent Caderousse a hundred francs by a servant."},
+   {"ch": 38, "text": "Albert describes his father as Spanish in origin with influence at the courts of France and Madrid. His letter summons Albert to Paris to arrange a marriage with a family of high standing."},
+   {"ch": 39, "text": "Not on the page. He and the countess live in the large house between the court and the garden; the breakfast comes from his kitchen, and his chasseur serves Albert on great occasions.", "ungrounded": "called only the Count of Morcerf, the count and Albert’s father"},
+   {"ch": 40, "text": "Beauchamp thinks the Count of Morcerf too aristocratic to let his son marry a banker’s daughter for two millions; Albert says his father is in fact most anxious for the match."}
   ]
  },
  {
@@ -252,7 +261,8 @@
    {"ch": 17, "text": "Faria shows Edmond why he buried the case: the letter was addressed to his father."},
    {"ch": 21, "text": "Free at sea, Dantès renews against him the oath of vengeance sworn in his dungeon."},
    {"ch": 27, "text": "Refused Mercédès his protection. Caderousse knows only that he married Mademoiselle de Saint-Méran soon after Edmond’s arrest and left Marseilles."},
-   {"ch": 28, "text": "The register note calling Dantès an inveterate Bonapartist to be kept in strict solitary confinement is in his handwriting, the same as his certificates attached to Morrel’s petition. He kept back that petition to Napoleon, which under the second restoration became a weapon against Dantès."}
+   {"ch": 28, "text": "The register note calling Dantès an inveterate Bonapartist to be kept in strict solitary confinement is in his handwriting, the same as his certificates attached to Morrel’s petition. He kept back that petition to Napoleon, which under the second restoration became a weapon against Dantès."},
+   {"ch": 39, "text": "Not on the page. Debray dined at his house the night before and complains that lawyers give bad dinners, as if from remorse."}
   ]
  },
  {
@@ -501,7 +511,9 @@
    {"ch": 13, "text": "Retakes the throne for the Hundred Days, then is defeated at Waterloo."},
    {"ch": 22, "text": "Held up to Jacopo as a fellow Corsican who became emperor; Corsica is called the country of Paoli and Napoleon."},
    {"ch": 27, "text": "His return brought the levy that took Fernand and Caderousse into the army; Morrel petitioned for Edmond while he reigned."},
-   {"ch": 28, "text": "Boville calls Dantès one of Bonaparte’s emissaries in the return of 1815. Morrel’s petition of April 1815 was addressed to Napoleon while he was back on the throne."}
+   {"ch": 28, "text": "Boville calls Dantès one of Bonaparte’s emissaries in the return of 1815. Morrel’s petition of April 1815 was addressed to Napoleon while he was back on the throne."},
+   {"ch": 31, "text": "Franz, having already seen Corsica where he was born, visits Elba, where he was kept, and follows his footsteps across the island."},
+   {"ch": 37, "text": "Albert quotes his maxim never to be woken except for bad news."}
   ]
  },
  {
@@ -717,7 +729,8 @@
   "notes": [
    {"ch": 27, "text": "Was about to marry the man she loves, but his family will not let him wed a ruined man’s daughter.", "ungrounded": "called only his daughter"},
    {"ch": 29, "text": "Sixteen or seventeen. She meets the stranger on the stairs, then comes in weeping to tell her father the Pharaon has gone down. On the stairs afterwards the Englishman makes her swear to obey a letter she will one day receive signed Sinbad the Sailor, and hopes she will marry Emmanuel."},
-   {"ch": 30, "text": "Keeps the key of her father’s study and refuses it on Emmanuel’s advice. A messenger hands her a letter signed “Sinbad the Sailor” sending her alone to the Allées de Meilhan; she brings back a red silk purse with the receipted bill and a diamond marked “Julie’s Dowry”, and reaches her father as he raises the pistol."}
+   {"ch": 30, "text": "Keeps the key of her father’s study and refuses it on Emmanuel’s advice. A messenger hands her a letter signed “Sinbad the Sailor” sending her alone to the Allées de Meilhan; she brings back a red silk purse with the receipted bill and a diamond marked “Julie’s Dowry”, and reaches her father as he raises the pistol."},
+   {"ch": 40, "text": "Maximilian’s sister, twenty-five, married nearly nine years to Emmanuel Herbaut. She lives in a Pompadour-style house at No. 14 Rue Meslay, where Maximilian stays on leave and offers the count rooms.", "ungrounded": "called only Morrel’s sister"}
   ]
  },
  {
@@ -726,40 +739,65 @@
   "mentioned": 27,
   "names": [
    {"ch": 27, "name": "Morrel’s son", "say": "", "fr": "", "alias": ["morrel’s son", "lieutenant morrel"], "forms": []},
-   {"ch": 30, "name": "Maximilian Morrel", "say": "mak-see-mee-lee-AHN mo-REL", "fr": "Maximilien Morrel", "alias": ["maximilian", "maximilien", "maximillian", "max", "morrel’s son"], "forms": ["Maximilian"]}
+   {"ch": 30, "name": "Maximilian Morrel", "say": "mak-see-mee-lee-AHN mo-REL", "fr": "Maximilien Morrel", "alias": ["maximilian", "maximilien", "maximillian", "max", "morrel’s son"], "forms": ["Maximilian"]},
+   {"ch": 40, "name": "Captain Maximilian Morrel", "say": "mak-see-mee-LYAHN mo-REL", "fr": "Maximilien Morrel", "alias": ["maximilien", "maximilian", "captain morrel", "morrel"], "forms": ["Maximilian", "Captain Morrel"]}
   ],
   "groups": [{"ch": 27, "group": "g004"}],
   "roles": [
    {"ch": 27, "text": "Morrel’s son, a lieutenant in the army"},
-   {"ch": 30, "text": "Morrel’s son, a sub-lieutenant in the 53rd of the line"}
+   {"ch": 30, "text": "Morrel’s son, a sub-lieutenant in the 53rd of the line"},
+   {"ch": 40, "text": "Captain of Spahis, decorated with the Legion of Honour"}
   ],
   "notes": [
    {"ch": 27, "text": "A lieutenant in the army, mentioned among the family whose existence deepens Morrel’s sorrows.", "ungrounded": "called only his son"},
-   {"ch": 30, "text": "Morrel’s son, not yet twenty-two, a Polytechnic graduate nicknamed “the stoic” in his regiment. Summoned from his garrison at Nîmes, he finds the pistols under his father’s coat, reads the ledger, and after offering to die with him agrees to live for his mother and sister, taking off his epaulets."}
+   {"ch": 30, "text": "Morrel’s son, not yet twenty-two, a Polytechnic graduate nicknamed “the stoic” in his regiment. Summoned from his garrison at Nîmes, he finds the pistols under his father’s coat, reads the ledger, and after offering to die with him agrees to live for his mother and sister, taking off his epaulets."},
+   {"ch": 40, "text": "Brought by Château-Renaud, whose life he saved near Constantine on 5 September, the anniversary of his father’s deliverance, giving him his cloak and sharing his horse as food. Offers the count rooms in his sister’s house in the Rue Meslay and asks his help with Thomson & French, who once did his family a service and deny it. The count’s remarks and stare disconcert him."}
   ]
  },
  {
   "id": "p025",
   "ch": 27,
   "names": [
-   {"ch": 27, "name": "Albert", "say": "al-BAIR (silent t)", "fr": "Albert", "alias": ["albert", "albair", "little albert"], "forms": ["Albert"]}
+   {"ch": 27, "name": "Albert", "say": "al-BAIR (silent t)", "fr": "Albert", "alias": ["albert", "albair", "little albert"], "forms": ["Albert"]},
+   {"ch": 31, "name": "Viscount Albert de Morcerf", "say": "al-BAIR duh mor-SAIRF", "fr": "Albert de Morcerf", "alias": ["albert", "albear", "morcerf", "morserf", "viscount"], "forms": ["Albert", "Albert de Morcerf"]}
   ],
-  "groups": [{"ch": 27, "group": "off"}],
-  "roles": [{"ch": 27, "text": "Son of Fernand and Mercédès"}],
+  "groups": [
+   {"ch": 27, "group": "off"},
+   {"ch": 31, "group": "g005"},
+   {"ch": 39, "group": "g006"}
+  ],
+  "roles": [
+   {"ch": 27, "text": "Son of Fernand and Mercédès"},
+   {"ch": 31, "text": "Young Parisian viscount travelling in Italy"},
+   {"ch": 39, "text": "Viscount, living in his own pavilion in the Rue du Helder"}
+  ],
   "notes": [
-   {"ch": 27, "text": "Caderousse saw Mercédès at Perpignan during the Spanish war seeing to the education of her son, little Albert."}
+   {"ch": 27, "text": "Caderousse saw Mercédès at Perpignan during the Spanish war seeing to the education of her son, little Albert."},
+   {"ch": 31, "text": "Now a viscount, at Florence with his friend Franz early in 1838. They agree to see the Carnival at Rome and book rooms there; Albert goes on ahead to Naples."},
+   {"ch": 32, "text": "Waiting for Franz at Signor Pastrini’s hotel in Rome. Takes the news that no carriage or horses can be had with cheerful unconcern, sure that a full purse will settle it, and dreams of racing through Rome in a coach and six at Carnival."},
+   {"ch": 33, "text": "Determined to see the Carnival even on stilts. The text also calls him Morcerf, and Pastrini addresses him as Count. He refuses to believe a word of the bandit story, talks of capturing Vampa and presenting him to the Pope, though he was robbed of his hunting-knife at Terracina, and shows a Bréguet watch like Pastrini’s that cost him 3,000 francs."},
+   {"ch": 34, "text": "Sees the Colosseum for the first time, dragged round by the guides. Spends a day leaving letters of introduction, takes a box at the Teatro Argentina and is presented to Countess G., but his hopes of an Italian adventure come to nothing. Plans a Carnival cart drawn by oxen, then gladly accepts the Count of Monte Cristo’s offer instead. A viscount with 50,000 livres a year."},
+   {"ch": 35, "text": "Called the viscount and M. de Morcerf; the count looks at him attentively, which Albert puts down to his year-old Paris clothes. Thinks the count a delightful host with excellent cigars, says he once saw Castaing executed while drunk, and is talked into watching this one. He stands white-faced with his eyes shut, gripping the curtains."},
+   {"ch": 36, "text": "Throws himself into the Carnival and begins a flirtation with an unknown woman dressed as a Roman peasant. She throws him violets, he answers with a bouquet carrying a letter, and she replies with a note fixing a meeting on Tuesday evening. He goes off with her arm in arm as the Carnival ends."},
+   {"ch": 37, "text": "Lured outside the walls by a false rendezvous and seized by Luigi Vampa’s band, who demand four thousand piastres by six in the morning. Found asleep in his cell at half-past one, he wakes with perfect composure, thanks the count, lights his cigar at Vampa’s torch and finishes the night dancing with the Countess G."},
+   {"ch": 38, "text": "Thanks the count for his rescue and pledges to open the doors of Parisian society to him. A letter from his father calls him home for a marriage treaty. Defends the count against Franz’s misgivings and leaves a card at the hotel to confirm the rendezvous."},
+   {"ch": 39, "text": "Lives in a pavilion of his parents’ house in the Rue du Helder, with a secret side door, a studio full of abandoned hobbies and a smoking salon. Expects the Count of Monte Cristo to breakfast at half past ten on 21 May, though he doubts the count will come, and asks his mother to receive someone at three o’clock."},
+   {"ch": 40, "text": "Hosts a breakfast in the Rue du Helder for Debray, Beauchamp, Château-Renaud and Maximilian Morrel and tells them how the count freed him from Vampa’s bandits in Rome. Says his father is anxious for his projected marriage to Eugénie Danglars. Promises to present the count everywhere and to find him a dwelling."}
   ]
  },
  {
   "id": "p026",
   "ch": 27,
   "names": [
-   {"ch": 27, "name": "Madame de Nargonne", "say": "ma-DAM duh nar-GON", "fr": "Madame de Nargonne", "alias": ["nargonne", "nargon", "madame de nargonne"], "forms": ["Nargonne"]}
+   {"ch": 27, "name": "Madame de Nargonne", "say": "ma-DAM duh nar-GON", "fr": "Madame de Nargonne", "alias": ["nargonne", "nargon", "madame de nargonne"], "forms": ["Nargonne"]},
+   {"ch": 39, "name": "Madame Danglars", "say": "ma-DAM dahn-GLAR", "fr": "Madame Danglars", "alias": ["madame danglars", "baroness", "danglars wife", "madame danglar"], "forms": ["Nargonne", "Madame Danglars"]}
   ],
   "groups": [{"ch": 27, "group": "off"}],
   "roles": [{"ch": 27, "text": "Danglars’s second wife, a widow"}],
   "notes": [
-   {"ch": 27, "text": "A widow, daughter of M. de Servieux, the king’s chamberlain; Danglars married her after his first wife died."}
+   {"ch": 27, "text": "A widow, daughter of M. de Servieux, the king’s chamberlain; Danglars married her after his first wife died."},
+   {"ch": 39, "text": "Not on the page. Her footman brings Albert a scented letter offering him a place in her box at the Opera, which he accepts."},
+   {"ch": 40, "text": "Beauchamp expects to spend the evening at her house hearing a peer of France read a tragedy.", "ungrounded": "called only Danglars’s wife"}
   ]
  },
  {
@@ -807,13 +845,18 @@
   "id": "p033",
   "ch": 29,
   "names": [
-   {"ch": 29, "name": "Emmanuel", "say": "em-ma-nu-EL", "fr": "Emmanuel", "alias": ["emanuel", "emmanual", "manuel", "young clerk"], "forms": ["Emmanuel"]}
+   {"ch": 29, "name": "Emmanuel", "say": "em-ma-nu-EL", "fr": "Emmanuel", "alias": ["emanuel", "emmanual", "manuel", "young clerk"], "forms": ["Emmanuel"]},
+   {"ch": 40, "name": "Emmanuel Herbaut", "say": "em-ma-noo-EL air-BOH (the h and the final t are silent)", "fr": "Emmanuel Herbaut", "alias": ["emmanuel", "herbaut", "herbo", "air bow"], "forms": ["Emmanuel", "Herbaut"]}
   ],
   "groups": [{"ch": 29, "group": "g004"}],
-  "roles": [{"ch": 29, "text": "Clerk at Morrel & Son, in love with Julie"}],
+  "roles": [
+   {"ch": 29, "text": "Clerk at Morrel & Son, in love with Julie"},
+   {"ch": 40, "text": "Maximilian’s brother-in-law, husband of Julie"}
+  ],
   "notes": [
    {"ch": 29, "text": "A young man of twenty-three or twenty-four, one of only two clerks left, who stays on for love of Morrel’s daughter. He receives the stranger, watches for ships from the belvedere, and leads Penelon in to tell his story."},
-   {"ch": 30, "text": "Tells Julie not to give her father the key and to stay with him on the morning of the 5th. He explains the house cannot pay, escorts her to the Allées de Meilhan and waits at the Rue du Musée, then runs in with the news that the Pharaon is signalled."}
+   {"ch": 30, "text": "Tells Julie not to give her father the key and to stay with him on the morning of the 5th. He explains the house cannot pay, escorts her to the Allées de Meilhan and waits at the Rue du Musée, then runs in with the news that the Pharaon is signalled."},
+   {"ch": 40, "text": "Given his surname for the first time. Married Maximilian’s sister nearly nine years ago, having stayed faithful to the family in its fallen fortunes; he is thirty and lives with her in the Rue Meslay."}
   ]
  },
  {
@@ -839,7 +882,8 @@
   "roles": [{"ch": 29, "text": "Old sailor of the Pharaon"}],
   "notes": [
    {"ch": 29, "text": "Bronzed old seaman who was at the helm when the storm struck. He tells how the Pharaon sprang a leak and sank, how he threw the captain into the boat, and how La Gironde rescued the eight men after three days. He speaks for the crew in taking only fifty francs each, and the Englishman takes him aside in the courtyard."},
-   {"ch": 30, "text": "Meets Morrel on Gaumard’s staircase in new clothes and is oddly embarrassed; Morrel supposes he has found another ship. He is on the deck of the new Pharaon making signals to Morrel."}
+   {"ch": 30, "text": "Meets Morrel on Gaumard’s staircase in new clothes and is oddly embarrassed; Morrel supposes he has found another ship. He is on the deck of the new Pharaon making signals to Morrel."},
+   {"ch": 40, "text": "Maximilian has heard from this old sailor tales of Monte Cristo like Albert’s."}
   ]
  },
  {
@@ -866,6 +910,438 @@
   "roles": [{"ch": 30, "text": "Unknown onlooker on the pier"}],
   "notes": [
    {"ch": 30, "text": "Watches Morrel and his son embrace from behind a sentry-box, his face half hidden by a black beard, and blesses Morrel under his breath. He calls three times for Jacopo, is taken by launch to a splendid yacht, declares he has finished rewarding the good and now takes up the power to punish the wicked, and sails.", "ungrounded": "called only the unknown; a man with his face half-covered by a black beard"}
+  ]
+ },
+ {
+  "id": "p038",
+  "ch": 31,
+  "names": [
+   {"ch": 31, "name": "Baron Franz d’Épinay", "say": "frahnz day-pee-NAY (the final -ay is long, like “day”)", "fr": "Franz d’Épinay", "alias": ["franz", "frans", "france", "epinay", "depinay", "baron"], "forms": ["Franz", "Franz d’Épinay"]}
+  ],
+  "groups": [{"ch": 31, "group": "g005"}],
+  "roles": [{"ch": 31, "text": "Young Parisian baron, three or four years in Italy"}],
+  "notes": [
+   {"ch": 31, "text": "Leaves Albert at Florence and sails from Leghorn to shoot on Elba and Pianosa; at Gaetano’s suggestion he lands on Monte Cristo, accepts a blindfold and sups in the hidden cavern of the man who calls himself Sinbad the Sailor. Gives his own name as Aladdin, eats the hashish he is offered and falls into a dream."},
+   {"ch": 32, "text": "Wakes in the grotto with a clear head, watches Signor Sinbad’s yacht sail for Corsica and searches the rock twice in vain for the hidden door. He shoots goats, sails away, finishes his affairs in Florence and joins Albert at Signor Pastrini’s hotel in Rome."},
+   {"ch": 33, "text": "Knows Rome from four earlier visits; beats Pastrini down to twelve piastres for three days of carriage and shows Albert Saint Peter’s. He listens to Pastrini’s story seriously, starts when the traveller in it calls himself Sinbad the Sailor, and chooses the streets rather than the outer wall for the drive to the Colosseum."},
+   {"ch": 34, "text": "Hidden behind a column in the Colosseum, overhears two men plot to save a condemned prisoner and recognises the cloaked speaker’s voice as that of his host of Monte Cristo. At the opera he presents Albert to Countess G., sees the same man in a box opposite and escorts the frightened countess home. Reads the execution notice, concludes who the two men were, and calls on the Count of Monte Cristo, in whom he recognises his host."},
+   {"ch": 35, "text": "Sure the count was the man in the box the evening before, but says nothing and lets the conversation run. Declines a seat at the execution, then goes after all; the hangings at the Rospoli Palace prove to him that the count is the man in the mantle. The mazzolata leaves him half fainting in a chair."},
+   {"ch": 36, "text": "Masks and rides in the count’s carriage with Albert, visits the Countess G in the count’s box, and is received by Pope Gregory XVI at the Vatican. He is sure the count knows him from an earlier meeting, but neither man alludes to it. Has travelled Italy for three years and will return to Florence."},
+   {"ch": 37, "text": "Dines alone, waits for Albert and goes on to the Bracciano ball, where a messenger brings him Albert’s ransom letter. Having only fifty louis of his own, he asks the Count of Monte Cristo for help and accompanies him to the catacombs, where he watches the bandits’ camp and sees Albert set free."},
+   {"ch": 38, "text": "Goes with Albert to thank the count but feels a mixture of attraction and dread towards him. Tells Albert the whole story of the island, the grotto, the Colosseum and the ransom, and cannot explain the count’s hold over the bandits. Leaves for Venice to stay in Italy another year or two."},
+   {"ch": 40, "text": "Not present. Brought Albert’s ransom to the bandits in the count’s company and keeps the ransom letter; Albert says he saw the count’s cave blindfolded and tasted the hashish pills. Château-Renaud once broke his arm in a duel forced on them by their seconds."}
+  ]
+ },
+ {
+  "id": "p039",
+  "ch": 31,
+  "names": [
+   {"ch": 31, "name": "Gaetano", "say": "gah-eh-TAH-no", "fr": "Gaetano", "alias": ["gaetano", "gaytano", "guytano", "captain", "skipper"], "forms": ["Gaetano"]}
+  ],
+  "groups": [{"ch": 31, "group": "g005"}],
+  "roles": [{"ch": 31, "text": "Captain of the boat Franz hires at Leghorn"}],
+  "notes": [
+   {"ch": 31, "text": "Proposes the trip to Monte Cristo, tells Franz about the pirates and smugglers of the Tuscan coast and admits he smuggles himself. Swims ashore to scout the fire, finds Spanish smugglers and two Corsican bandits, and carries the chief’s invitation and his blindfold condition to Franz."},
+   {"ch": 32, "text": "Passes on Signor Sinbad’s compliments and excuses, points out the yacht, and admits he too has searched the grotto in vain. Says the host is on good terms with smugglers and bandits along the whole coast and is landing two Corsican brigands at Porto-Vecchio."}
+  ]
+ },
+ {
+  "id": "p040",
+  "ch": 32,
+  "mentioned": 31,
+  "names": [
+   {"ch": 31, "name": "Signor Pastrini", "say": "pass-TREE-nee", "fr": "Pastrini", "alias": ["pastrini", "pastreeny", "hotel keeper", "innkeeper"], "forms": ["Pastrini"]}
+  ],
+  "groups": [
+   {"ch": 31, "group": "off"},
+   {"ch": 32, "group": "g005"}
+  ],
+  "roles": [{"ch": 31, "text": "Proprietor of the Hôtel de Londres in Rome"}],
+  "notes": [
+   {"ch": 31, "text": "Hotel keeper on the Piazza di Spagna. Writes back to Franz and Albert that he has only two rooms and a parlour on the third floor for the Carnival, at a louis a day."},
+   {"ch": 32, "text": "Hurries to receive Franz once his card reaches him, though the waiters had turned him away. Promises supper at once but can offer no carriage and no horses, all hired a fortnight ago for Carnival. Cannot say whether the rich gentleman on the rest of the floor is Sicilian or Maltese."},
+   {"ch": 33, "text": "Can find no carriage or window for the last three days of the Carnival and is piqued by Albert’s doubts. He knew Vampa as a child, was once captured by him on the road from Ferentino to Alatri and released with the gift of a Bréguet watch bearing a count’s coronet, and tells the friends Vampa’s whole history."},
+   {"ch": 34, "text": "Sent out by Albert to find a cart and oxen, comes back instead with the Count of Monte Cristo’s offer of his carriage and windows. Calls the count a very great nobleman, Maltese or Sicilian, noble as a Borghese and rich as a gold mine. Keeps the execution notices for his guests and leads the friends across the landing to the count’s rooms."},
+   {"ch": 35, "text": "Not on the page. The count calls him a blockhead for never mentioning the young men’s difficulty, and sends to ask whether he has received the tavoletta."},
+   {"ch": 36, "text": "Receives the friends at his hotel, finds them ready-made Roman peasant costumes for the next day, and passes on the count’s messages. His table compares badly with the count’s."},
+   {"ch": 37, "text": "Fusses over Franz at dinner, sends word to the ball when the messenger arrives, and is visibly alarmed by the letter. At Franz’s request he asks the count to receive him."}
+  ]
+ },
+ {
+  "id": "p041",
+  "ch": 31,
+  "names": [
+   {"ch": 31, "name": "Sinbad the Sailor", "say": "SIN-bad", "fr": "Sinbad le Marin", "alias": ["sinbad", "sindbad", "simbad", "sailor", "the host", "the chief", "the unknown"], "forms": ["Signor Sinbad"]}
+  ],
+  "groups": [{"ch": 31, "group": "g008"}],
+  "roles": [
+   {"ch": 31, "text": "Host of the hidden cavern on Monte Cristo"},
+   {"ch": 34, "text": "Franz’s host of Monte Cristo, living in Rome as the Count of Monte Cristo"}
+  ],
+  "notes": [
+   {"ch": 31, "text": "A pale, handsome man of thirty-eight to forty in Tunisian dress, called the chief by the smugglers, who receives Franz blindfolded in a cavern of brocade, marble and statues. Says he is generally called Sinbad the Sailor and lives on the sea, speaks of vows still to fulfil and of going one day to Paris, incognito, and offers Franz hashish."},
+   {"ch": 32, "text": "Leaves the island while Franz sleeps, sending word that business calls him to Malaga. Seen through the telescope at the stern of his yacht, dressed as the evening before; he waves his handkerchief and fires a gun in farewell, then heads for Porto-Vecchio to land two Corsican brigands. Gaetano says he fears neither God nor Satan and has friends among smugglers all along the coast."},
+   {"ch": 33, "text": "In Pastrini’s story, a horseman going from Palestrina to Tivoli whom the young Vampa guides to the cross-roads. He gives Vampa two Venetian sequins for his bride, accepts a carved poniard in return and, asked his name, calls himself Sinbad the Sailor.", "ungrounded": "The traveller in the tale gives his name as Sinbad the Sailor; the card’s form is Signor Sinbad."},
+   {"ch": 34, "text": "Wrapped in a brown mantle in the Colosseum, speaking pure Tuscan, he promises to buy a reprieve for Peppino with 3,000 piastres and arranges a signal of coloured hangings at the Café Rospoli; Franz knows the voice from the grotto. Seen next evening in a box at the Teatro Argentina beside a Greek woman, pale as a corpse, speaking Romaic. At the end Franz learns he is the Count of Monte Cristo who lodges on the same floor, and when the count enters his drawing-room Franz recognises his host of Monte Cristo.", "ungrounded": "Known to Franz only by his voice; not named in this chapter."},
+   {"ch": 35, "text": "The signal he agreed with the Transtevere peasant appears at the count’s windows in the Rospoli Palace: yellow damask at the sides, white damask with a red cross in the centre. Franz concludes beyond doubt that he is the count.", "ungrounded": "called the man in the mantle"}
+  ],
+  "sameAs": [
+   {"ch": 34, "id": "p043"}
+  ]
+ },
+ {
+  "id": "p042",
+  "ch": 31,
+  "names": [
+   {"ch": 31, "name": "Ali", "say": "AH-lee", "fr": "Ali", "alias": ["ali", "alley", "ally", "nubian", "mute", "servant"], "forms": []}
+  ],
+  "groups": [{"ch": 31, "group": "g008"}],
+  "roles": [
+   {"ch": 31, "text": "Sinbad’s mute Nubian servant"},
+   {"ch": 37, "text": "The count’s mute servant, who drives his carriage"}
+  ],
+  "notes": [
+   {"ch": 31, "text": "A Nubian in a white tunic who serves the supper, coffee and pipes. His master says he saved him from the Bey of Tunis, who had cut out his tongue and meant to take his hand and head next; Ali kisses his master’s hand."},
+   {"ch": 37, "text": "Drives the count and Franz to the catacombs instead of the coachman; the count speaks to him in Arabic. Franz recognises him as the dumb slave from the grotto of Monte Cristo."},
+   {"ch": 40, "text": "Sent ahead a week ago to buy and furnish a house in Paris, which he has never seen before; met the count at the Barrière de Fontainebleau with the address on a paper. Albert remembers him from Rome."}
+  ]
+ },
+ {
+  "id": "p045",
+  "ch": 37,
+  "mentioned": 33,
+  "names": [
+   {"ch": 33, "name": "Luigi Vampa", "say": "loo-EE-jee VAHM-pah", "fr": "Luigi Vampa", "alias": ["vampa", "vamper", "luigi", "louie", "bandit"], "forms": ["Vampa", "Luigi Vampa"]}
+  ],
+  "groups": [{"ch": 33, "group": "g007"}],
+  "roles": [{"ch": 33, "text": "Bandit chief in the country round Rome"}],
+  "notes": [
+   {"ch": 33, "text": "Shepherd boy on the Count of San-Felice’s farm near Palestrina, taught to read and write by the curate, a carver and a crack shot, who grows up with Teresa and is promised to her. Pastrini tells how he hid Cucumetto from the carbineers, shot him dead when he carried Teresa off, put on his clothes, walked into the band at Rocca Bianca and was made captain, saying he had fired the San-Felice villa to get Teresa a wedding dress. Now twenty-two, he holds travellers to ransom and slips between the mountains, the coast and the islands."},
+   {"ch": 34, "text": "Not on the page. The execution notice names him as the atrocious and sanguinary bandit whose accomplice Peppino was. Franz concludes that the Transteverin he overheard in the Colosseum was in all probability Vampa himself."},
+   {"ch": 35, "text": "Not on the page. The execution notice calls him the detestable bandit and names Peppino as an accomplice of his band."},
+   {"ch": 37, "text": "Had Albert lured out of Rome and held in the catacombs of St. Sebastian for a ransom of four thousand piastres, having himself driven the peasants’ carriage disguised as the coachman. Reads Cæsar’s Commentaries in his camp; when the count reminds him of his promise to respect the count’s friends, he threatens his men, apologises, frees Albert and lights the party out himself."},
+   {"ch": 38, "text": "Talked about only. Franz recalls the count’s talk with him at the Colosseum, and Albert recalls being freed from his hands."},
+   {"ch": 40, "text": "Held Albert in the Catacombs of Saint Sebastian for four thousand crowns and freed him at two words from the count. The count says he has known Vampa for over ten years, since he was a shepherd boy, once captured him with a dozen of his band and let them go on condition they respect him and his friends."}
+  ]
+ },
+ {
+  "id": "p046",
+  "ch": 33,
+  "names": [
+   {"ch": 33, "name": "Teresa", "say": "teh-REH-zah", "fr": "Teresa", "alias": ["teresa", "theresa", "tereza", "shepherdess"], "forms": ["Teresa"]}
+  ],
+  "groups": [{"ch": 33, "group": "g007"}],
+  "roles": [
+   {"ch": 33, "text": "Shepherdess near Palestrina, Vampa’s betrothed"},
+   {"ch": 37, "text": "Luigi Vampa’s mistress"}
+  ],
+  "notes": [
+   {"ch": 33, "text": "Orphan from Valmontone, beautiful and fond of finery, who tends a neighbouring flock and grows up with Vampa. At the count’s masked ball she dances with a young nobleman and longs for Carmela’s costume; next morning Vampa gives her the very costume, and after he kills Cucumetto she follows him into the mountains."},
+   {"ch": 37, "text": "The woman in the peasants’ carriage who exchanged bouquets and unmasked with Albert, all with Vampa’s consent. She waited with Vampa in the catacombs when Albert was brought in."}
+  ]
+ },
+ {
+  "id": "p047",
+  "ch": 33,
+  "names": [
+   {"ch": 33, "name": "Cucumetto", "say": "koo-koo-MET-toh", "fr": "Cucumetto", "alias": ["cucumetto", "cucumeto", "kookoometto", "cucumber"], "forms": ["Cucumetto"]}
+  ],
+  "groups": [{"ch": 33, "group": "g007"}],
+  "roles": [{"ch": 33, "text": "Bandit chief in the mountains near Rome"}],
+  "notes": [
+   {"ch": 33, "text": "Driven out of the kingdom of Naples, he gathers a band in the mountains and is feared from Fondi to Perusia. He takes Carlini’s Rita for himself and is believed to have shot Carlini in the back. Hidden by Vampa and Teresa from the carbineers, he covets Teresa, carries her off and is shot dead by Vampa."}
+  ]
+ },
+ {
+  "id": "p048",
+  "ch": 33,
+  "names": [
+   {"ch": 33, "name": "Carlini", "say": "kar-LEE-nee", "fr": "Carlini", "alias": ["carlini", "carleeny", "carlino"], "forms": ["Carlini"]}
+  ],
+  "groups": [{"ch": 33, "group": "g007"}],
+  "roles": [{"ch": 33, "text": "Bandit in Cucumetto’s troop"}],
+  "notes": [
+   {"ch": 33, "text": "Cucumetto’s favourite, whose sweetheart Rita the chief carries off and violates. Rather than let the band draw lots for her he stabs her, buries her with her father and swears vengeance; two days later he is killed in a skirmish, shot from behind."}
+  ]
+ },
+ {
+  "id": "p049",
+  "ch": 33,
+  "names": [
+   {"ch": 33, "name": "Rita", "say": "REE-tah", "fr": "Rita", "alias": ["rita", "reeta"], "forms": ["Rita"]}
+  ],
+  "groups": [{"ch": 33, "group": "g007"}],
+  "roles": [{"ch": 33, "text": "Daughter of a surveyor of Frosinone"}],
+  "notes": [
+   {"ch": 33, "text": "Carried off by Cucumetto while her lover Carlini is away on an errand. Carlini kills her with his knife to save her from the band, and she is buried under an oak in the forest."}
+  ]
+ },
+ {
+  "id": "p050",
+  "ch": 33,
+  "names": [
+   {"ch": 33, "name": "Count of San-Felice", "say": "san feh-LEE-cheh", "fr": "le comte de San Felice", "alias": ["san felice", "sanfelice", "san feliche", "count"], "forms": ["Count of San-Felice"]}
+  ],
+  "groups": [{"ch": 33, "group": "g007"}],
+  "roles": [{"ch": 33, "text": "Rich landowner near Palestrina, Vampa’s master"}],
+  "notes": [
+   {"ch": 33, "text": "Owner of the farm where the boy Vampa keeps sheep; on the curate’s report he has him eat with the servants and paid two piastres a month. Gives a grand masked ball for his daughter Carmela, and that night a wing of his villa burns down."}
+  ]
+ },
+ {
+  "id": "p051",
+  "ch": 33,
+  "names": [
+   {"ch": 33, "name": "Carmela", "say": "kar-MEH-lah", "fr": "Carmela", "alias": ["carmela", "carmella", "countess"], "forms": ["Carmela"]}
+  ],
+  "groups": [{"ch": 33, "group": "g007"}],
+  "roles": [{"ch": 33, "text": "Daughter of the Count of San-Felice"}],
+  "notes": [
+   {"ch": 33, "text": "The count’s adored daughter, of Teresa’s age and figure, dressed as a woman of Sonnino at the ball, who has Teresa brought into her quadrille. That night a young peasant she does not recognise carries her from her burning room through the window."}
+  ]
+ },
+ {
+  "id": "p043",
+  "ch": 34,
+  "mentioned": 33,
+  "names": [
+   {"ch": 33, "name": "Count of Monte Cristo", "say": "MON-tay KRIS-toh", "fr": "le comte de Monte-Cristo", "alias": ["monte cristo", "monte christo", "monty cristo", "count"], "forms": ["Count of Monte Cristo"]}
+  ],
+  "groups": [{"ch": 33, "group": "g008"}],
+  "roles": [
+   {"ch": 33, "text": "A name Franz has heard in Rome"},
+   {"ch": 34, "text": "Rich nobleman lodging on the same floor as Franz and Albert"},
+   {"ch": 40, "text": "Wealthy traveller with a purchased Tuscan title"}
+  ],
+  "notes": [
+   {"ch": 33, "text": "Not on the page. Franz recalls that this name, heard the previous evening, stirred him as the name Sinbad the Sailor does now."},
+   {"ch": 34, "text": "Hearing that his neighbours can find no carriage, sends his card by a liveried servant and offers them seats in his carriage and two places at his windows in the Palazzo Rospoli. His rooms are hung with tapestry and trophies of war, and a guzla sounds behind the curtain. When he comes in, Franz recognises the man from the Colosseum, the box at the Teatro Argentina and the grotto of Monte Cristo."},
+   {"ch": 35, "text": "Receives Franz and Albert at breakfast, having had a window on the Piazza del Popolo hired for them. Says he has watched executions in every country, that death is a torture but not an expiation, and that he would not avenge a slow torment by a duel or the guillotine. His windows at the Rospoli Palace carry the damask and red cross the man in the mantle promised, which settles for Franz that they are one man. He watches the mazzolata unmoved, holding Franz at the window, and laughs at the condemned man’s fury."},
+   {"ch": 36, "text": "Unmoved by the execution, he leaves the young men his carriage, servants and box at the Argentina for the whole Carnival and keeps three windows at the Rospoli Palace. Franz finds him a Byronic figure of at least forty, well read, a connoisseur of pictures and much occupied with chemistry, who plans to visit Paris. He is away two days on business at Civita Vecchia."},
+   {"ch": 37, "text": "Offers Franz a drawer of gold without hesitation, then, when Franz says he knows the count saved Peppino’s life, agrees to go to Vampa himself. He summons Peppino with a whistle, passes the city gate with a permit from the governor of Rome, walks calmly into a camp of twenty levelled carbines and makes Vampa honour his promise to respect the count’s friends; he shudders when Albert shakes his hand."},
+   {"ch": 38, "text": "Says he has never seen Paris and asks Albert to introduce him to society there. Fixes the visit for 21 May at half past ten at No. 27 Rue du Helder, promising exact punctuality, then leaves for Naples. His hand feels cold as a corpse to Franz."},
+   {"ch": 39, "text": "Not on the page. Albert has invited him to breakfast in the Rue du Helder on 21 May at half past ten and does not much rely on his promise."},
+   {"ch": 40, "text": "Arrives at Albert’s breakfast exactly as half-past ten strikes, on his first visit to Paris, and matches the vampire portrait Debray had drawn in jest. He shows an emerald casket of opium and hashish pills, tells how he once captured Vampa and his band and let them go, says Ali has bought and furnished a house for him, and names Thomson & French and Danglars as his bankers. He colours and his voice shakes when Maximilian Morrel is introduced."}
+  ]
+ },
+ {
+  "id": "p044",
+  "ch": 34,
+  "names": [
+   {"ch": 34, "name": "The Transteverin", "say": "trans-TEV-er-in", "fr": "", "alias": ["transteverin", "trastevere", "man in the roman dress", "bandit chief"], "forms": []}
+  ],
+  "groups": [{"ch": 34, "group": "g007"}],
+  "roles": [{"ch": 34, "text": "Bandit chief in Transtevere dress"}],
+  "notes": [
+   {"ch": 34, "text": "Drops through the roof of the Colosseum to meet the man in the cloak. Pays a man at the Castle of St. Angelo for prison news, and means to carry off Peppino from the scaffold with twenty men if the cloaked man’s money fails; swears him absolute obedience in return. Franz hears him speak the Roman dialect.", "ungrounded": "called the Transteverin, the man in the Transtevere costume"},
+   {"ch": 35, "text": "Not on the page. Franz remembers the signal agreed between him and the man in the mantle, and sees it kept at the Rospoli Palace windows.", "ungrounded": "called the Transtevere peasant and the Transteverin"}
+  ]
+ },
+ {
+  "id": "p052",
+  "ch": 35,
+  "mentioned": 34,
+  "names": [
+   {"ch": 34, "name": "Peppino", "say": "pep-PEE-no", "fr": "Peppino", "alias": ["peppino", "pepino", "pepeeno", "rocca priori", "shepherd"], "forms": ["Peppino", "Rocca Priori"]}
+  ],
+  "groups": [{"ch": 34, "group": "g007"}],
+  "roles": [
+   {"ch": 34, "text": "Shepherd condemned to death as an accomplice of Vampa’s band"},
+   {"ch": 37, "text": "Bandit of Vampa’s band whose life the count saved"}
+  ],
+  "notes": [
+   {"ch": 34, "text": "Not on the page. A poor shepherd who supplied the band with provisions, held at the Castle of St. Angelo and sentenced to be beheaded on the first day of Carnival. The notice calls him Peppino, otherwise Rocca Priori. The Transteverin and the man in the cloak each have a plan to save him."},
+   {"ch": 35, "text": "Sentenced to be beheaded for complicity with Luigi Vampa. The count says a pardon was spoken of at Cardinal Rospigliosi’s. A handsome, sunburnt man of twenty-four or twenty-five, he walks firmly to the scaffold watching for his liberator; a priest brings the pardon as he reaches the mandaïa."},
+   {"ch": 36, "text": "The count says he used the crowd’s attention on his companion to slip away, without thanking the priests who had accompanied him."},
+   {"ch": 37, "text": "The cloaked messenger who brings Albert’s letter and will not come up to Franz’s rooms, but runs to the count’s whistle and kisses his hand: the count saved his life a week ago. He explains how Albert was taken and guides the count and Franz, dressed as a shepherd, past the sentries into the catacombs."},
+   {"ch": 38, "text": "Talked about only. Franz tells Albert that the count promised Vampa to obtain his release, and the narrator confirms the promise was kept."},
+   {"ch": 40, "text": "Albert asks whether it was Peppino whose life the count bought from the Pope with an emerald; the count answers only that perhaps it was."}
+  ]
+ },
+ {
+  "id": "p053",
+  "ch": 34,
+  "names": [
+   {"ch": 34, "name": "Beppo", "say": "BEP-po", "fr": "Beppo", "alias": ["beppo", "bepo", "peppo"], "forms": ["Beppo"]}
+  ],
+  "groups": [{"ch": 34, "group": "g007"}],
+  "roles": [
+   {"ch": 34, "text": "Employee at the Castle of St. Angelo prison"},
+   {"ch": 37, "text": "Lad of fifteen in Vampa’s band"}
+  ],
+  "notes": [
+   {"ch": 34, "text": "Not on the page. Works in the papal prison and is paid a yearly sum by the Transteverin to report what goes on inside. Brings word of the two executions."},
+   {"ch": 37, "text": "Played the peasant girl who met Albert on the church steps and led him to a carriage outside the walls, then put pistols to his head. Peppino says he has taken in plenty of others."}
+  ]
+ },
+ {
+  "id": "p054",
+  "ch": 35,
+  "mentioned": 34,
+  "names": [
+   {"ch": 34, "name": "Andrea Rondolo", "say": "an-DRAY-a RON-do-lo", "fr": "Andrea Rondolo", "alias": ["rondolo", "rondolo andrea", "andrea"], "forms": ["Andrea Rondolo", "Rondolo"]}
+  ],
+  "groups": [{"ch": 34, "group": "off"}],
+  "roles": [{"ch": 34, "text": "Condemned murderer"}],
+  "notes": [
+   {"ch": 34, "text": "Not on the page. Named on the execution notice: found guilty of murdering the priest who brought him up, to be mazzolato in the Piazza del Popolo."},
+   {"ch": 35, "text": "Killed the canon Don César Torlini, who had brought him up like a son, with a log of wood. Short, fat and brutal-faced, about thirty, he is carried half senseless to the scaffold, then fights like a wild beast when the pardon goes to Peppino, screaming that he will not die alone. The executioner fells him with a mace and cuts his throat."},
+   {"ch": 36, "text": "The executed man. The count calls him a hideous scoundrel whose true face death revealed on the scaffold.", "ungrounded": "Called only Andrea in this chapter."}
+  ]
+ },
+ {
+  "id": "p055",
+  "ch": 34,
+  "names": [
+   {"ch": 34, "name": "Don César Torlini", "say": "don SAY-zar tor-LEE-nee", "fr": "Don César Torlini", "alias": ["torlini", "torlinee", "canon"], "forms": ["Torlini"]}
+  ],
+  "groups": [{"ch": 34, "group": "off"}],
+  "roles": [{"ch": 34, "text": "Murdered canon of St. John Lateran"}],
+  "notes": [
+   {"ch": 34, "text": "Not on the page. The priest murdered by Andrea Rondolo, whom he had brought up; canon of the church of St. John Lateran."},
+   {"ch": 35, "text": "Not on the page. The respected canon killed by Andrea Rondolo; Albert has heard that he brought the murderer up like his own son."}
+  ]
+ },
+ {
+  "id": "p056",
+  "ch": 34,
+  "names": [
+   {"ch": 34, "name": "Countess G.", "say": "", "fr": "la comtesse G", "alias": ["countess", "countess g", "comtesse", "venetian countess"], "forms": ["Countess G"]}
+  ],
+  "groups": [{"ch": 34, "group": "g005"}],
+  "roles": [{"ch": 34, "text": "Venetian countess, an acquaintance of Franz from Paris"}],
+  "notes": [
+   {"ch": 34, "text": "Takes a box at the Teatro Argentina; Franz, who met her three or four times in Paris and visited the Colosseum with her, presents Albert. Looking at the pale man opposite she calls him a corpse out of its grave and Lord Ruthven in living form, pleads a party at home so that Franz will escort her away, and makes him promise not to follow the man that night."},
+   {"ch": 35, "text": "Not on the page. Watching the count barely touch his food, Franz recalls her terror and her conviction that the man in the opposite box was a vampire."},
+   {"ch": 36, "text": "From her box at the theatre she sees the friends in the count’s place and makes Franz tell how they met him. Having called the count a vampire the evening before, she decides he is only a millionaire posing as a Byronic hero. Later Franz tells her of Albert’s adventure."},
+   {"ch": 37, "text": "Arrives at the ball on Torlonia’s arm, urges Franz to hurry to Albert and to be prudent. Albert dreams of dancing the galop with her in his cell and claims the dance she promised him when he returns at two o’clock."},
+   {"ch": 40, "text": "Albert quotes her: having known Lord Ruthven, she declared the count a vampire."}
+  ]
+ },
+ {
+  "id": "p057",
+  "ch": 34,
+  "names": [
+   {"ch": 34, "name": "The Greek woman in the box", "say": "", "fr": "", "alias": ["greek", "greek girl", "albanian", "medora", "greek woman"], "forms": []}
+  ],
+  "groups": [{"ch": 34, "group": "g008"}],
+  "roles": [
+   {"ch": 34, "text": "Beautiful Greek woman at the Teatro Argentina"},
+   {"ch": 40, "text": "The count’s Greek slave"}
+  ],
+  "notes": [
+   {"ch": 34, "text": "Sits in Greek national dress at the front of a box opposite the countess, watching the ballet with childlike delight. Countess G. says she has been at Rome all season, never missing a performance, attended sometimes by a black servant and sometimes by the pale man now in shadow behind her. Nobody knows who she is or where she comes from.", "ungrounded": "called the Greek girl, the fair Albanian, the Albanian lady"},
+   {"ch": 40, "text": "Albert saw her in the count’s box at the Argentina and Valle theatres in Rome and heard her one morning. The count says he bought her at Constantinople and that she speaks only Romaic.", "ungrounded": "called only the Greek mistress or the count’s slave"}
+  ]
+ },
+ {
+  "id": "p058",
+  "ch": 35,
+  "names": [
+   {"ch": 35, "name": "Bertuccio", "say": "ber-TOOT-choh", "fr": "Bertuccio", "alias": ["bertuccio", "bertucci", "bertoochio", "steward"], "forms": ["Bertuccio"]}
+  ],
+  "groups": [{"ch": 35, "group": "g008"}],
+  "roles": [{"ch": 35, "text": "The count’s steward"}],
+  "notes": [
+   {"ch": 35, "text": "Answers the count’s third ring. A man of forty-five or fifty who exactly resembles the smuggler who led Franz into the cavern, but shows no sign of knowing him; Franz judges he has his orders. He has hired the Piazza del Popolo window from Prince Lobanieff at a high price the count cuts him off from stating."},
+   {"ch": 40, "text": "The count’s steward, a Corsican who has been a soldier and a smuggler and may have had trouble with the police over a knife. He hired the windows in Rome and has orders to take a box at every Paris theatre."}
+  ]
+ },
+ {
+  "id": "p059",
+  "ch": 37,
+  "mentioned": 36,
+  "names": [
+   {"ch": 36, "name": "Duke of Bracciano", "say": "brat-CHAH-noh", "fr": "le duc de Bracciano", "alias": ["bracciano", "bratchano", "braciano", "duke", "banker"], "forms": ["Duke of Bracciano"]}
+  ],
+  "groups": [{"ch": 36, "group": "g005"}],
+  "roles": [{"ch": 36, "text": "Celebrated Roman banker"}],
+  "notes": [
+   {"ch": 36, "text": "Invites Franz and Albert to his ball, to which all Rome is asked."},
+   {"ch": 37, "text": "Host of the ball Franz attends; Franz and Albert brought letters of introduction to him. He worries that Albert is out alone on a dark night with the Tiber near the Via Macello, and his servant brings Franz news of the messenger."}
+  ]
+ },
+ {
+  "id": "p060",
+  "ch": 37,
+  "names": [
+   {"ch": 37, "name": "Signor Torlonia", "say": "tor-LOH-nee-ah", "fr": "Torlonia", "alias": ["torlonia", "torlonya", "torlonea", "banker"], "forms": ["Torlonia"]}
+  ],
+  "groups": [{"ch": 37, "group": "g005"}],
+  "roles": [{"ch": 37, "text": "The Duke of Bracciano’s brother; the banker Albert draws on"}],
+  "notes": [
+   {"ch": 37, "text": "Brings the Countess G. into the ball on his arm. Albert’s letter tells Franz to draw four thousand piastres from him, and Albert speaks of the ball as being at Torlonia’s."}
+  ]
+ },
+ {
+  "id": "p061",
+  "ch": 39,
+  "names": [
+   {"ch": 39, "name": "Germain", "say": "zhair-MAN (nasal final syllable, the n barely sounded)", "fr": "Germain", "alias": ["germain", "jermain", "german", "valet"], "forms": ["Germain"]}
+  ],
+  "grounding": [
+   {"form": "Germain", "textCh": 11, "reason": "A servant of the same name appears in ch 11; this is Albert’s valet, first named in ch 39."}
+  ],
+  "groups": [{"ch": 39, "group": "g006"}],
+  "roles": [{"ch": 39, "text": "Albert’s valet"}],
+  "notes": [
+   {"ch": 39, "text": "Albert’s valet, who has his master’s full confidence. Brings the papers and letters, takes orders for Madame Danglars and Rosa, and serves Debray sherry and biscuits."},
+   {"ch": 40, "text": "Announces the guests and then the count, and tells Albert breakfast is ready."}
+  ]
+ },
+ {
+  "id": "p062",
+  "ch": 39,
+  "names": [
+   {"ch": 39, "name": "Lucien Debray", "say": "loo-see-AN duh-BRAY (final n nasal, barely sounded)", "fr": "Lucien Debray", "alias": ["debray", "debre", "de bray", "lucien", "lucian"], "forms": ["Debray"]}
+  ],
+  "groups": [{"ch": 39, "group": "g006"}],
+  "roles": [{"ch": 39, "text": "Private secretary to the minister"}],
+  "notes": [
+   {"ch": 39, "text": "Tall, fair and supercilious, with an eye-glass; private secretary to a minister, with twenty-five thousand francs a year besides his place. Arrives early after a night writing despatches, wearing the new Spanish order of Charles III, and explains that Don Carlos is to be lodged at Bourges. Dined the night before at Villefort’s."},
+   {"ch": 40, "text": "Urges Albert to marry Mademoiselle Danglars for her money and describes the vampire of fiction feature by feature, a portrait the count turns out to match. Leaves to tell his minister about the count and promises to find out who he is."}
+  ]
+ },
+ {
+  "id": "p064",
+  "ch": 40,
+  "mentioned": 39,
+  "names": [
+   {"ch": 39, "name": "Château-Renaud", "say": "sha-TOH ruh-NOH (the final d is silent)", "fr": "Château-Renaud", "alias": ["chateau renaud", "chateau reno", "chateaurenaud", "renaud", "renault"], "forms": ["Château-Renaud"]}
+  ],
+  "groups": [{"ch": 39, "group": "g006"}],
+  "roles": [
+   {"ch": 39, "text": "Acquaintance of Albert and Debray"},
+   {"ch": 40, "text": "Young aristocrat of ancient family, about thirty"}
+  ],
+  "notes": [
+   {"ch": 39, "text": "Not on the page. Once offered Debray four hundred louis for his horse and was refused."},
+   {"ch": 40, "text": "Brings Maximilian Morrel to the breakfast and tells how Morrel saved him from Arabs after the retreat from Constantine, since when he has vowed never to return to Africa. Albert calls him count, the others baron. Judges the count a most singular being and applauds his egotism."}
+  ]
+ },
+ {
+  "id": "p063",
+  "ch": 39,
+  "names": [
+   {"ch": 39, "name": "Beauchamp", "say": "boh-SHAHN (the p is silent, final n nasal)", "fr": "Beauchamp", "alias": ["beauchamp", "beecham", "bo-sham", "boshan", "beauchamps"], "forms": ["Beauchamp"]}
+  ],
+  "groups": [{"ch": 39, "group": "g006"}],
+  "roles": [{"ch": 39, "text": "Journalist, a leader of the political press"}],
+  "notes": [
+   {"ch": 39, "text": "A journalist whom Debray claims to detest without reading. Congratulates Debray on his new order, declines to join his party until a minister lasts six months, and must go on to the Chamber after breakfast."},
+   {"ch": 40, "text": "Dreads having to report a speech by Danglars and says the Morcerf marriage will never happen because the count of Morcerf is too proud. Doubts the count exists until he walks in, then tries to catch him out over the pills and offers to open the theatres to him."}
+  ]
+ },
+ {
+  "id": "p065",
+  "ch": 40,
+  "names": [
+   {"ch": 40, "name": "Mademoiselle Eugénie Danglars", "say": "er-zhay-NEE dahn-GLAR", "fr": "Eugénie Danglars", "alias": ["eugenie", "eugenia", "you jay nee", "danglars daughter"], "forms": ["Eugénie Danglars", "Eugénie"]}
+  ],
+  "groups": [{"ch": 40, "group": "off"}],
+  "roles": [{"ch": 40, "text": "Daughter of Baron Danglars"}],
+  "notes": [
+   {"ch": 40, "text": "Parisian gossip marries her to Albert with a dowry of two millions. Albert says the match is still only projected but that his father is most anxious for it."}
   ]
  }
 ]
