@@ -3,14 +3,19 @@
   "id": "edmond",
   "ch": 1,
   "names": [
-   {"ch": 1, "name": "Edmond Dantès", "say": "ed-MOHN dahn-TESS", "fr": "Edmond Dantès", "alias": ["dantes", "dantez", "edmund", "edmon"], "forms": ["Edmond", "Dantès"]}
+   {"ch": 1, "name": "Edmond Dantès", "say": "ed-MOHN dahn-TESS", "fr": "Edmond Dantès", "alias": ["dantes", "dantez", "edmund", "edmon"], "forms": ["Edmond", "Dantès"]},
+   {"ch": 25, "name": "Edmond Dantès", "say": "ed-MOHN dahn-TESS", "fr": "Edmond Dantès", "alias": ["edmond", "dantes", "dontes", "wilmore", "lord wilmore", "english lord"], "forms": ["Edmond", "Dantès", "Lord Wilmore"]}
   ],
   "groups": [{"ch": 1, "group": "circle"}],
   "roles": [
    {"ch": 1, "text": "Mate of the Pharaon"},
    {"ch": 5, "text": "Mate of the Pharaon, under arrest"},
    {"ch": 8, "text": "Prisoner at the Château d’If"},
-   {"ch": 14, "text": "Prisoner No. 34 at the Château d’If"}
+   {"ch": 14, "text": "Prisoner No. 34 at the Château d’If"},
+   {"ch": 21, "text": "Escaped from the Château d’If; sailor on a Genoese tartan"},
+   {"ch": 22, "text": "Sailor aboard the smuggler La Jeune Amélie"},
+   {"ch": 24, "text": "Master of the Spada treasure"},
+   {"ch": 25, "text": "Rich traveller with an English passport as Lord Wilmore"}
   ],
   "notes": [
    {"ch": 1, "text": "Brings the Pharaon home after the captain’s death. On the dying captain’s orders he stopped at Elba, gave a packet to Marshal Bertrand and spoke with the emperor; Morrel means to make him captain."},
@@ -27,22 +32,39 @@
    {"ch": 17, "text": "Learns from Faria that Danglars wrote the denunciation and that Noirtier is Villefort’s father. Vows revenge, becomes Faria’s pupil, and swears never to leave him while he lives."},
    {"ch": 18, "text": "At first fears Faria has gone mad again. Hears the story of the Spada treasure on Monte Cristo; Faria promises him half and calls him his son."},
    {"ch": 19, "text": "Learns the treasure letter by heart. Gives Faria the rest of the drug during his third seizure but cannot save him."},
-   {"ch": 20, "text": "Resolves to live and punish his “executioners”. Takes Faria’s place in the burial sack and is thrown into the sea with a shot tied to his feet."}
+   {"ch": 20, "text": "Resolves to live and punish his “executioners”. Takes Faria’s place in the burial sack and is thrown into the sea with a shot tied to his feet."},
+   {"ch": 21, "text": "Cuts free of the sack, swims to Tiboulen and is picked up half drowned by a Genoese tartan bound for Leghorn. Passes as a Maltese survivor of a wreck, takes the helm to prove his skill and joins the crew. He is thirty-three; it is fourteen years to the day since his arrest."},
+   {"ch": 22, "text": "Has his beard and hair cut at Leghorn and finds himself unrecognisable: thirty-three, pale, hard-faced, with eyes that see in the dark. Signs on for three months, is shot in the left shoulder in a fight with the excise, teaches Jacopo navigation, and twenty times passes Monte Cristo without landing, until the smugglers choose it as a meeting place."},
+   {"ch": 23, "text": "The crew call him the Maltese and obey him like a commander. At Monte Cristo he finds marks on the rocks and, alone, pretends to have broken his ribs so the smugglers sail without him; once they are out of sight he goes to the rock where the marks end."},
+   {"ch": 24, "text": "Alone on the island, he finds the opening hidden under the round rock, blasts and levers it away, and digs through two grottoes to the Spada coffer. He counts a thousand gold ingots, twenty-five thousand crowns and ten double handfuls of gems."},
+   {"ch": 25, "text": "Hides the treasure, sells four diamonds at Leghorn and buys a Genoese yacht with a secret locker, in which he stows his whole fortune. Returns to Marseilles with an English passport in the name of Lord Wilmore; nobody recognises him. Learns his father died calling for him, buys the old house, and asks after Mercédès at the Catalans."},
+   {"ch": 26, "text": "The priest tells Caderousse that Edmond died in prison, protesting to the last that he did not know why he was held, and that a rich English fellow prisoner had given him a diamond, which he left to be shared among his father, Mercédès and his three friends."},
+   {"ch": 27, "text": "Caderousse believes him dead. His father’s last message was for him: that he died blessing him."},
+   {"ch": 28, "text": "Boville tells the Englishman that the dangerous Bonapartist prisoner Edmond Dantès tunnelled to Faria, took the dead man’s place in the sack and was thrown into the sea with a thirty-six-pound ball; a mortuary deposition records him as dead. His file holds the accusation, his examination, Morrel’s petition and a note in Villefort’s hand ordering strict solitary confinement."}
   ]
  },
  {
   "id": "father",
   "ch": 2,
   "names": [
-   {"ch": 2, "name": "Old Dantès", "say": "dahn-TESS", "fr": "Dantès", "alias": ["father", "old", "man", "dantes"], "forms": ["old Dantès"]}
+   {"ch": 2, "name": "Old Dantès", "say": "dahn-TESS", "fr": "Dantès", "alias": ["father", "old", "man", "dantes"], "forms": ["old Dantès", "elder Dantès"]}
+  ],
+  "grounding": [
+   {"form": "elder Dantès", "textCh": 5, "reason": "The text first uses this form in ch 5; he is old Dantès from ch 2."}
   ],
   "groups": [{"ch": 2, "group": "circle"}],
-  "roles": [{"ch": 2, "text": "Edmond’s father"}],
+  "roles": [
+   {"ch": 2, "text": "Edmond’s father"},
+   {"ch": 27, "text": "Edmond’s father, dead of hunger"}
+  ],
   "notes": [
    {"ch": 2, "text": "Lives alone in a small room up four flights of stairs. Of the 200 francs Edmond left him, he paid Caderousse 140 for Edmond’s debt and lived three months on the rest."},
    {"ch": 5, "text": "Dressed in his best for the wedding. Pleads with the magistrate when Edmond is arrested, and is taken home to the Allées de Meilhan nearly lifeless."},
    {"ch": 9, "text": "Anxious for news of Edmond."},
-   {"ch": 13, "text": "Loses all hope at Napoleon’s downfall and dies in Mercédès’s arms, five months after Edmond’s arrest. Morrel pays for his funeral and his small debts."}
+   {"ch": 13, "text": "Loses all hope at Napoleon’s downfall and dies in Mercédès’s arms, five months after Edmond’s arrest. Morrel pays for his funeral and his small debts."},
+   {"ch": 25, "text": "Jacopo brings word that he is dead. Edmond visits the two small rooms on the fifth floor where the old man died calling for his son; nothing of his remains but the walls."},
+   {"ch": 26, "text": "Caderousse says he died about a year after Edmond’s disappearance. The doctors called it gastro-enteritis and others grief, but Caderousse, who saw him die, says it was starvation. Mercédès and Morrel had been kind to him, and he had come to hate Fernand."},
+   {"ch": 27, "text": "After the arrest he shut himself away, sold his belongings and fell behind with the rent. Using the doctor’s diet as an excuse he refused all food and died after nine days, cursing those who caused his misery and blessing Edmond. Morrel’s purse paid his debts and funeral."}
   ]
  },
  {
@@ -50,10 +72,14 @@
   "ch": 3,
   "mentioned": 1,
   "names": [
-   {"ch": 1, "name": "Mercédès", "say": "mair-say-DESS", "fr": "Mercédès", "alias": ["mercedes", "mersaydes"], "forms": ["Mercédès"]}
+   {"ch": 1, "name": "Mercédès", "say": "mair-say-DESS", "fr": "Mercédès", "alias": ["mercedes", "mersaydes"], "forms": ["Mercédès"]},
+   {"ch": 27, "name": "Madame de Morcerf", "say": "ma-DAM duh mor-SAIRF", "fr": "Madame de Morcerf", "alias": ["morcerf", "morserf", "countess", "madame de morcerf"], "forms": ["Mercédès", "Madame de Morcerf"]}
   ],
   "groups": [{"ch": 1, "group": "circle"}],
-  "roles": [{"ch": 1, "text": "Edmond’s betrothed"}],
+  "roles": [
+   {"ch": 1, "text": "Edmond’s betrothed"},
+   {"ch": 27, "text": "Comtesse de Morcerf, one of the great ladies of Paris"}
+  ],
   "notes": [
    {"ch": 1, "text": "Lives at the Catalans and has called on Morrel three times for news of the Pharaon."},
    {"ch": 2, "text": "Aged seventeen. Caderousse says she has many admirers and is often seen with a Catalan cousin."},
@@ -61,7 +87,11 @@
    {"ch": 5, "text": "Was to marry Edmond that afternoon, with Fernand beside her as one who “has ever been as a brother”. After the arrest Fernand takes her home."},
    {"ch": 8, "text": "As the boat passes the Catalans, Edmond sees the light in her room but does not call out."},
    {"ch": 9, "text": "Waits at Villefort’s door to ask after Edmond; he tells her Edmond is a great criminal. Spends the night in despair, with Fernand beside her."},
-   {"ch": 13, "text": "Left alone when Fernand is called up, she thinks of throwing herself into the sea, but her faith holds her back. Old Dantès dies in her arms."}
+   {"ch": 13, "text": "Left alone when Fernand is called up, she thinks of throwing herself into the sea, but her faith holds her back. Old Dantès dies in her arms."},
+   {"ch": 21, "text": "Dantès wonders what has become of her; she must believe him dead."},
+   {"ch": 25, "text": "Jacopo reports that she has disappeared. Edmond cannot account for it and spends an hour questioning a fisherman’s family at the Catalans."},
+   {"ch": 26, "text": "Named by Caderousse as Edmond’s betrothed and one of the five heirs to the diamond. He says she was kind to old Dantès."},
+   {"ch": 27, "text": "Pleaded in vain with Villefort and nursed old Dantès to the end. Eighteen months after the betrothal, with no news of Edmond, she married Fernand at the Accoules church and left Marseilles; she has a son, Albert, and educated herself as Fernand rose. Now a rich countess in Paris, she dropped Caderousse a purse of twenty-five louis from a window when the men refused to see him."}
   ]
  },
  {
@@ -71,13 +101,22 @@
    {"ch": 1, "name": "Monsieur Morrel", "say": "muh-SYUH mo-REL", "fr": "Monsieur Morrel", "alias": ["morel", "morrell"], "forms": ["Morrel"]}
   ],
   "groups": [{"ch": 1, "group": "circle"}],
-  "roles": [{"ch": 1, "text": "Shipowner; part-owner of the Pharaon"}],
+  "roles": [
+   {"ch": 1, "text": "Shipowner; part-owner of the Pharaon"},
+   {"ch": 27, "text": "Shipowner on the edge of ruin"},
+   {"ch": 29, "text": "Shipowner facing ruin after the loss of the Pharaon"}
+  ],
   "notes": [
    {"ch": 1, "text": "Of the firm Morrel & Son. Fond of Edmond, he wants to make him captain and promises to win his partner’s vote."},
    {"ch": 5, "text": "Helped Edmond get leave to marry at once. After the arrest he learns Edmond is charged as a Bonapartist agent, puts Danglars in temporary command of the Pharaon and goes to find Villefort."},
    {"ch": 7, "text": "Waits for Villefort in the street and pleads for Edmond. Villefort answers coldly, hinting that Morrel is himself suspected of Bonapartism."},
    {"ch": 9, "text": "Asks his friends and the city’s influential men to help Edmond, but is refused everywhere."},
-   {"ch": 13, "text": "While Napoleon is back in power, asks Villefort to free Edmond and writes a petition at Villefort’s dictation, which Villefort keeps. Pays for Old Dantès’s funeral and debts."}
+   {"ch": 13, "text": "While Napoleon is back in power, asks Villefort to free Edmond and writes a petition at Villefort’s dictation, which Villefort keeps. Pays for Old Dantès’s funeral and debts."},
+   {"ch": 26, "text": "Caderousse says Monsieur Morrel was kind to old Dantès before he died."},
+   {"ch": 27, "text": "Interceded twenty times for Edmond, so energetically that he was persecuted as a Bonapartist after the second restoration, and left a red silk purse that paid old Dantès’ debts and burial. Has lost five ships in two years and three debtors have failed; everything now hangs on the Pharaon, due from the Indies with cochineal and indigo."},
+   {"ch": 28, "text": "Rumoured to be near bankruptcy after losing four or five ships; owes the mayor 10,000 francs and Boville 200,000, and has told Boville that unless the Pharaon comes in by the 15th he cannot pay. His petition of 10 April 1815 on Dantès’ behalf lies in the prison file."},
+   {"ch": 29, "text": "Now fifty, white-haired and worn. He has sold his wife’s and daughter’s jewels to meet last month’s payments and owes 287,500 francs he cannot pay unless the Pharaon arrives. When the ship is reported lost he thanks God that he alone is struck, pays the crew what he can, and accepts three months’ grace from the clerk of Thomson & French."},
+   {"ch": 30, "text": "Pays every bill through July and August, but Danglars refuses to back him in Paris. On 5 September he owes 287,500 francs and has 15,257; he explains to Maximilian that death washes out dishonour, makes him promise to repay Thomson & French first, and has the pistol in his mouth when Julie bursts in with the receipted bill. Then the new Pharaon comes in."}
   ]
  },
  {
@@ -97,13 +136,15 @@
   "id": "danglars",
   "ch": 1,
   "names": [
-   {"ch": 1, "name": "Danglars", "say": "dahn-GLAR", "fr": "Danglars", "alias": ["dangler", "danglar", "donglar"], "forms": ["Danglars"]}
+   {"ch": 1, "name": "Danglars", "say": "dahn-GLAR", "fr": "Danglars", "alias": ["dangler", "danglar", "donglar"], "forms": ["Danglars"]},
+   {"ch": 27, "name": "Baron Danglars", "say": "ba-RON dahn-GLAR", "fr": "Baron Danglars", "alias": ["baron", "danglar", "donglars", "baron danglars"], "forms": ["Danglars", "Baron Danglars"]}
   ],
   "groups": [{"ch": 1, "group": "plot"}],
   "roles": [
    {"ch": 1, "text": "Supercargo of the Pharaon"},
    {"ch": 5, "text": "Supercargo and acting captain of the Pharaon"},
-   {"ch": 13, "text": "Employed by a Spanish merchant in Madrid"}
+   {"ch": 13, "text": "Employed by a Spanish merchant in Madrid"},
+   {"ch": 27, "text": "Millionaire baron living in Paris"}
   ],
   "notes": [
    {"ch": 1, "text": "The ship’s agent, aged 25 or 26, obsequious to superiors and disliked by the crew. Complains about the stop at Elba and tells Morrel he saw the captain give Edmond a packet and a letter. The final s is silent."},
@@ -113,19 +154,26 @@
    {"ch": 5, "text": "Feigns ignorance of the charge and threatens Caderousse into keeping quiet. Morrel gives him temporary command of the Pharaon."},
    {"ch": 9, "text": "Pleased to be rid of Edmond and sure of his place on the Pharaon. Sleeps soundly."},
    {"ch": 13, "text": "Afraid Edmond may come back now Napoleon has returned, he leaves the sea and, with a recommendation from Morrel, goes to work for a Spanish merchant in Madrid."},
-   {"ch": 17, "text": "Faria reasons that he wrote the letter. Edmond recalls quarrelling with him, finding errors in his accounts, and seeing him pass the cabin as Leclere handed over the packet."}
+   {"ch": 17, "text": "Faria reasons that he wrote the letter. Edmond recalls quarrelling with him, finding errors in his accounts, and seeing him pass the cabin as Leclere handed over the packet."},
+   {"ch": 21, "text": "Free at sea, Dantès renews against him the oath of vengeance sworn in his dungeon."},
+   {"ch": 26, "text": "Named in the will as one of Edmond’s friends. Caderousse calls him a traitor; La Carconte says he and Fernand are now rich and powerful."},
+   {"ch": 27, "text": "Wrote the denunciation with his left hand and stopped Caderousse speaking at the arrest. Left Marseilles for a Spanish bank on Morrel’s recommendation, made a fortune in the army commissariat and the funds, married his banker’s daughter and, widowed, a Madame de Nargonne. Now a baron in the Rue du Mont-Blanc; refused to receive Caderousse."},
+   {"ch": 28, "text": "The accusation he wrote under the arbour of La Réserve, postmarked Marseilles 27 February, is in the prison file; the Englishman folds it up and pockets it unseen."},
+   {"ch": 30, "text": "Now said to be worth six to eight millions with unlimited credit, having made his fortune in the service of the Spanish banker, a post he owed to Morrel. Morrel goes to Paris to ask him to guarantee a loan and comes home crushed by his refusal."}
   ]
  },
  {
   "id": "fernand",
   "ch": 3,
   "names": [
-   {"ch": 3, "name": "Fernand", "say": "fair-NAHN (the d is silent)", "fr": "Fernand", "alias": ["fernan", "fernando", "fairnan"], "forms": ["Fernand"]}
+   {"ch": 3, "name": "Fernand", "say": "fair-NAHN (the d is silent)", "fr": "Fernand", "alias": ["fernan", "fernando", "fairnan"], "forms": ["Fernand"]},
+   {"ch": 27, "name": "Comte de Morcerf", "say": "kont duh mor-SAIRF (the f is sounded)", "fr": "Comte de Morcerf", "alias": ["morcerf", "morserf", "count morcerf", "comte de morcerf"], "forms": ["Fernand", "Comte de Morcerf"]}
   ],
   "groups": [{"ch": 3, "group": "plot"}],
   "roles": [
    {"ch": 3, "text": "Catalan fisherman, Mercédès’s cousin"},
-   {"ch": 13, "text": "Catalan fisherman, called up to the army"}
+   {"ch": 13, "text": "Catalan fisherman, called up to the army"},
+   {"ch": 27, "text": "Comte de Morcerf, lieutenant-general, living in Paris"}
   ],
   "notes": [
    {"ch": 3, "text": "About twenty. He has hoped for ten years to marry Mercédès and is bitter that she chose Edmond; he may be called up as a soldier at any time."},
@@ -133,17 +181,25 @@
    {"ch": 5, "text": "Pale and tormented through the feast. Caderousse suspects him of causing the arrest; afterwards he takes Mercédès home."},
    {"ch": 9, "text": "Stays at Mercédès’s side all night while she grieves for Edmond."},
    {"ch": 13, "text": "Broods on Cape Pharo, resolved to shoot Edmond if he returns. Called up in the last conscription; Mercédès, grateful for his kindness, calls him her brother."},
-   {"ch": 17, "text": "Edmond recalls seeing him with Danglars in the arbour the evening before the wedding, pale and agitated, with pens, ink and paper on the table."}
+   {"ch": 17, "text": "Edmond recalls seeing him with Danglars in the arbour the evening before the wedding, pale and agitated, with pens, ink and paper on the table."},
+   {"ch": 21, "text": "Free at sea, Dantès renews against him the oath of vengeance sworn in his dungeon."},
+   {"ch": 26, "text": "Named in the will as Edmond’s rival but faithful friend. Caderousse says old Dantès hated him, asks how a man can be faithful to one whose wife he covets, and calls him a traitor. La Carconte says he and Danglars could now crush them at a blow."},
+   {"ch": 27, "text": "Posted the denunciation Danglars wrote. Drafted in the Hundred Days, he deserted after Ligny with a general who went over to the English and was rewarded by the Bourbons; a captain in the Spanish war, he was made colonel and count after Trocadero, served Ali Pasha in Greece and came back a rich lieutenant-general. Married Mercédès and lives at 27 Rue du Helder; sent Caderousse a hundred francs by a servant."}
   ]
  },
  {
   "id": "caderousse",
   "ch": 2,
   "names": [
-   {"ch": 2, "name": "Caderousse", "say": "kad-ROOSS", "fr": "Caderousse", "alias": ["caderouse", "cadrous"], "forms": ["Caderousse"]}
+   {"ch": 2, "name": "Caderousse", "say": "kad-ROOSS", "fr": "Caderousse", "alias": ["caderouse", "cadrous"], "forms": ["Caderousse"]},
+   {"ch": 26, "name": "Gaspard Caderousse", "say": "gas-PAR ka-de-ROOSS", "fr": "Gaspard Caderousse", "alias": ["caderousse", "cadrousse", "caderouse", "gaspard", "innkeeper"], "forms": ["Caderousse", "Gaspard Caderousse", "Gaspard"]}
   ],
   "groups": [{"ch": 2, "group": "plot"}],
-  "roles": [{"ch": 2, "text": "Tailor, the Dantès family’s neighbour"}],
+  "roles": [
+   {"ch": 2, "text": "Tailor, the Dantès family’s neighbour"},
+   {"ch": 25, "text": "Innkeeper on the road from Bellegarde to Beaucaire"},
+   {"ch": 26, "text": "Keeper of the Pont du Gard inn near Beaucaire"}
+  ],
   "notes": [
    {"ch": 2, "text": "Black-bearded, aged about 25. He made Old Dantès repay a debt of Edmond’s, eyes Edmond’s money greedily, and tells Danglars that Mercédès is often seen with a Catalan cousin."},
    {"ch": 3, "text": "Drinks with Danglars, gets drunk and mocks Fernand as a rejected lover."},
@@ -151,7 +207,10 @@
    {"ch": 5, "text": "Suspects Fernand and wants to tell everyone about the letter, but Danglars frightens him into silence."},
    {"ch": 9, "text": "Uneasy about the arrest, he shuts himself up with two bottles of blackcurrant brandy but cannot drink himself into forgetting."},
    {"ch": 13, "text": "Also called up, but as a married man eight years older than Fernand he is only sent to the frontier."},
-   {"ch": 17, "text": "Edmond remembers him drunk at the table with Danglars and Fernand."}
+   {"ch": 17, "text": "Edmond remembers him drunk at the table with Danglars and Fernand."},
+   {"ch": 25, "text": "No longer lives on the fourth floor. Edmond is told he got into difficulties and now keeps a small inn on the road from Bellegarde to Beaucaire."},
+   {"ch": 26, "text": "Now keeps a ruined roadside inn with his ailing wife; the text gives his first name, Gaspard. He tells a visiting priest that old Dantès died of starvation, calls Fernand and Danglars traitors, and, tempted by a diamond left for Edmond’s friends, agrees to tell all he knows."},
+   {"ch": 27, "text": "Tells the abbé the whole story on a promise of secrecy. Admits he was in the arbour when Danglars wrote the letter and Fernand posted it, too drunk to object, and that he held his tongue at the arrest. Receives the diamond in exchange for Morrel’s red silk purse, then sets off for the fair at Beaucaire to have it valued."}
   ]
  },
  {
@@ -190,7 +249,10 @@
    {"ch": 12, "text": "Tells his father he burnt the letter from Elba and warns him the police have his description. Hides the clothes left behind and hurries back to Marseilles."},
    {"ch": 13, "text": "Keeps his post under Napoleon thanks to his father, and keeps Morrel’s petition instead of sending it. After Waterloo he becomes procureur du roi at Toulouse and marries Renée."},
    {"ch": 14, "text": "Has left Marseilles for Toulouse. Edmond still thinks of him as his only protector."},
-   {"ch": 17, "text": "Faria shows Edmond why he buried the case: the letter was addressed to his father."}
+   {"ch": 17, "text": "Faria shows Edmond why he buried the case: the letter was addressed to his father."},
+   {"ch": 21, "text": "Free at sea, Dantès renews against him the oath of vengeance sworn in his dungeon."},
+   {"ch": 27, "text": "Refused Mercédès his protection. Caderousse knows only that he married Mademoiselle de Saint-Méran soon after Edmond’s arrest and left Marseilles."},
+   {"ch": 28, "text": "The register note calling Dantès an inveterate Bonapartist to be kept in strict solitary confinement is in his handwriting, the same as his certificates attached to Morrel’s petition. He kept back that petition to Napoleon, which under the second restoration became a weapon against Dantès."}
   ]
  },
  {
@@ -207,7 +269,8 @@
   "notes": [
    {"ch": 6, "text": "Uneasy at the table talk of trials and executions. Villefort has promised to show mercy to those she pleads for, and she asks him to be lenient with his prisoner."},
    {"ch": 9, "text": "Upset that Villefort must leave on their betrothal day. No longer pleads for Edmond, whom she now blames for the separation."},
-   {"ch": 13, "text": "Marries Villefort after Waterloo, once he has moved to Toulouse."}
+   {"ch": 13, "text": "Marries Villefort after Waterloo, once he has moved to Toulouse."},
+   {"ch": 27, "text": "Caderousse mentions that Villefort married her soon after Edmond’s arrest."}
   ]
  },
  {
@@ -267,7 +330,8 @@
    {"ch": 7, "text": "The letter from Elba was addressed to him at No. 13, Rue Coq-Héron, Paris. Villefort tells Edmond he does not know him."},
    {"ch": 11, "text": "Calls unannounced at Villefort’s hotel in Paris. He matches the police description of the man who arranged to meet General Quesnel."},
    {"ch": 12, "text": "Vice-president of the Bonapartist club in the Rue Saint-Jacques, he gives a sly account of Quesnel’s visit there. Told the police have his description, he shaves off his whiskers and leaves in his son’s clothes."},
-   {"ch": 13, "text": "All-powerful at Napoleon’s court, he keeps his son in office."}
+   {"ch": 13, "text": "All-powerful at Napoleon’s court, he keeps his son in office."},
+   {"ch": 28, "text": "His name does not appear anywhere in the record of Dantès’ examination."}
   ]
  },
  {
@@ -327,7 +391,14 @@
    {"ch": 17, "text": "Shows Edmond his cell and inventions, works out who betrayed him, and teaches him languages, science and history. As their new tunnel is finished, a seizure paralyses his right arm and leg; he says a third attack will kill him."},
    {"ch": 18, "text": "Found the cardinal’s hidden will in 1807 and was arrested at Piombino as he set out for the treasure. Promises Edmond half of it, or all if he dies."},
    {"ch": 19, "text": "Has Edmond learn the treasure letter by heart. Dies after a third seizure, telling Edmond not to forget Monte Cristo."},
-   {"ch": 20, "text": "Edmond lays his body in his own bed so the jailer will think it is Edmond asleep."}
+   {"ch": 20, "text": "Edmond lays his body in his own bed so the jailer will think it is Edmond asleep."},
+   {"ch": 21, "text": "Dead in Edmond’s cell. His old warning that an unexercised man would drown trying to escape comes back to Edmond in the water."},
+   {"ch": 22, "text": "Remembered as dead. Dantès wonders whether the treasure was only a fancy of his, and becomes Jacopo’s teacher as Faria had been his."},
+   {"ch": 23, "text": "Dantès tells himself the wise, unerring Faria could not have been mistaken about the treasure, and remembers the tale of the Arabian fisherman Faria told him."},
+   {"ch": 24, "text": "Dead, but his reasoning guides Edmond to the creek and the rock, and Edmond recognises the Spada arms because Faria drew them for him so often. Edmond doubts him until the coffer proves him right."},
+   {"ch": 25, "text": "Remembered as the source of the self-possession with which Edmond faces the gendarme and the port officers at Marseilles."},
+   {"ch": 27, "text": "The abbé murmurs his name when Caderousse confirms the letter was written at La Réserve: how well he judged men and things."},
+   {"ch": 28, "text": "Boville remembers him as the madman who offered the government a treasure for his freedom, and says he died of catalepsy last February. The Englishman claims Faria educated him at Rome and asks to see his papers."}
   ]
  },
  {
@@ -344,19 +415,28 @@
    {"ch": 14, "text": "Shows the inspector round and mocks Faria’s treasure. A year later he is transferred, and a new governor takes over."},
    {"ch": 15, "text": "Refuses Edmond’s request for a companion, suspecting a plan to escape."},
    {"ch": 18, "text": "Visits Faria when he hears he is ill; Faria hides his paralysis for fear of being moved."},
-   {"ch": 19, "text": "With the doctor, confirms Faria’s death and orders the body sewn into a sack for burial that night."}
+   {"ch": 19, "text": "With the doctor, confirms Faria’s death and orders the body sewn into a sack for burial that night."},
+   {"ch": 21, "text": "Not on the page. Dantès expects him to pursue the escaped prisoner by sea once the body in the cell is found; the alarm gun fires from the fortress.", "ungrounded": "called only the governor"},
+   {"ch": 28, "text": "The Englishman remarks that the governor was rid of the dangerous and the crazy prisoner at the same time.", "ungrounded": "called only the governor"}
   ]
  },
  {
   "id": "inspector",
   "ch": 14,
   "names": [
-   {"ch": 14, "name": "The inspector of prisons", "say": "", "fr": "l’inspecteur des prisons", "alias": ["inspector"], "forms": []}
+   {"ch": 14, "name": "The inspector of prisons", "say": "", "fr": "l’inspecteur des prisons", "alias": ["inspector"], "forms": []},
+   {"ch": 28, "name": "M. de Boville", "say": "duh bo-VEEL", "fr": "Monsieur de Boville", "alias": ["boville", "bovil", "de boville", "beauville", "inspector"], "forms": ["Boville"]}
   ],
   "groups": [{"ch": 14, "group": "prison"}],
-  "roles": [{"ch": 14, "text": "Inspector-general of prisons"}],
+  "roles": [
+   {"ch": 14, "text": "Inspector-general of prisons"},
+   {"ch": 28, "text": "Inspector of prisons, Morrel’s largest creditor"}
+  ],
   "notes": [
-   {"ch": 14, "text": "Tours the dungeons on 30 July 1816. Promises to look into Edmond’s case, then finds the register entry against him and writes “Nothing to be done.”"}
+   {"ch": 14, "text": "Tours the dungeons on 30 July 1816. Promises to look into Edmond’s case, then finds the register entry against him and writes “Nothing to be done.”"},
+   {"ch": 28, "text": "Inspector of prisons for fourteen years, living at No. 15 Rue de Nouailles. Has 200,000 francs, his daughter’s dowry, with Morrel & Son and fears it lost; sells the debt to the Englishman at full value. Recalls Faria as a madman with a treasure, and says he himself saw the prisoner Dantès in his dungeon in 1816 or 1817 with a file of soldiers; believes Dantès drowned."},
+   {"ch": 29, "text": "Placed 200,000 francs with Morrel at four and a half per cent nearly five years ago, due in two halves on the 15th of this month and the next. He has assigned the debt to Thomson & French."},
+   {"ch": 30, "text": "Morrel owes him 50,000 francs due on the 15th, and dreads the day. He is one of the three people in Marseilles the agent of Thomson & French dealt with before vanishing."}
   ]
  },
  {
@@ -418,7 +498,10 @@
    {"ch": 10, "text": "The police report him bored, ill and failing on Elba. Villefort reports that he is arming three ships."},
    {"ch": 11, "text": "Left Elba on 26 February and landed near Antibes on 1 March; now advancing on Paris. Royalists call him “the usurper”."},
    {"ch": 12, "text": "Marching on Grenoble; Noirtier expects him in Paris by 20 or 25 March."},
-   {"ch": 13, "text": "Retakes the throne for the Hundred Days, then is defeated at Waterloo."}
+   {"ch": 13, "text": "Retakes the throne for the Hundred Days, then is defeated at Waterloo."},
+   {"ch": 22, "text": "Held up to Jacopo as a fellow Corsican who became emperor; Corsica is called the country of Paoli and Napoleon."},
+   {"ch": 27, "text": "His return brought the levy that took Fernand and Caderousse into the army; Morrel petitioned for Edmond while he reigned."},
+   {"ch": 28, "text": "Boville calls Dantès one of Bonaparte’s emissaries in the return of 1815. Morrel’s petition of April 1815 was addressed to Napoleon while he was back on the throne."}
   ]
  },
  {
@@ -464,7 +547,8 @@
   ],
   "notes": [
    {"ch": 14, "text": "Faria says he was this cardinal’s secretary for twenty years."},
-   {"ch": 18, "text": "This translation calls him both “Cardinal Spada” and “the Count of Spada”. Faria was his secretary; when he died in 1807 he left Faria his papers and the family breviary."}
+   {"ch": 18, "text": "This translation calls him both “Cardinal Spada” and “the Count of Spada”. Faria was his secretary; when he died in 1807 he left Faria his papers and the family breviary."},
+   {"ch": 22, "text": "His letter, which Dantès still knows word for word, is circumstantial enough to keep Dantès believing in the treasure."}
   ]
  },
  {
@@ -476,7 +560,9 @@
   "groups": [{"ch": 18, "group": "off"}],
   "roles": [{"ch": 18, "text": "A rich cardinal in Renaissance Rome"}],
   "notes": [
-   {"ch": 18, "text": "Made a cardinal by Pope Alexander VI so the pope could sell his offices, then poisoned at the pope’s dinner in 1498. He had hidden his fortune and left a secret will for his nephew Guido."}
+   {"ch": 18, "text": "Made a cardinal by Pope Alexander VI so the pope could sell his offices, then poisoned at the pope’s dinner in 1498. He had hidden his fortune and left a secret will for his nephew Guido."},
+   {"ch": 23, "text": "His letter burns in Dantès’ mind. Dantès supposes the cardinal may have stopped up the grottos for safety and traced the guide-marks on the rocks himself.", "ungrounded": "called Cardinal Spada and the cardinal, never Cæsar Spada"},
+   {"ch": 24, "text": "Edmond reasons that the cardinal hid his barque in the creek and buried the treasure at the end of the notched line. The coffer bears the Spada arms: a sword on an oval shield under a cardinal’s hat.", "ungrounded": "Called Cardinal Spada and the cardinal in this chapter."}
   ]
  },
  {
@@ -488,7 +574,8 @@
   "groups": [{"ch": 18, "group": "off"}],
   "roles": [{"ch": 18, "text": "Nephew and heir of Cæsar Spada"}],
   "notes": [
-   {"ch": 18, "text": "Named in the hidden will as sole heir. Poisoned at the same dinner, he died at his own door."}
+   {"ch": 18, "text": "Named in the hidden will as sole heir. Poisoned at the same dinner, he died at his own door."},
+   {"ch": 23, "text": "Dantès supposes the cardinal traced the marks on the rocks as a guide for his nephew.", "ungrounded": "called only his nephew"}
   ]
  },
  {
@@ -517,7 +604,8 @@
   ],
   "notes": [
    {"ch": 14, "text": "Faria names him when describing his plan for a united Italy."},
-   {"ch": 18, "text": "With his father, Pope Alexander VI, made Spada and Rospigliosi cardinals to sell their offices, then poisoned them at dinner. The Spada fortune was never found."}
+   {"ch": 18, "text": "With his father, Pope Alexander VI, made Spada and Rospigliosi cardinals to sell their offices, then poisoned them at dinner. The Spada fortune was never found."},
+   {"ch": 24, "text": "Edmond fears that Borgia followed the cardinal, found the cave and emptied it, and recalls that Borgia compared Italy to an artichoke to be eaten leaf by leaf. The fear proves groundless."}
   ]
  },
  {
@@ -534,7 +622,250 @@
   ],
   "notes": [
    {"ch": 16, "text": "Faria mentions his plan for Italy."},
-   {"ch": 18, "text": "Invited Spada and Rospigliosi to dinner and had them poisoned."}
+   {"ch": 18, "text": "Invited Spada and Rospigliosi to dinner and had them poisoned."},
+   {"ch": 24, "text": "The gold crowns in the coffer bear the effigies of Alexander VI and his predecessors."}
+  ]
+ },
+ {
+  "id": "p021",
+  "ch": 21,
+  "names": [
+   {"ch": 21, "name": "Jacopo", "say": "YAH-ko-po", "fr": "Jacopo", "alias": ["jacopo", "yakopo", "giacopo", "jacob", "yacopo"], "forms": ["Jacopo"]}
+  ],
+  "groups": [{"ch": 21, "group": "g001"}],
+  "roles": [
+   {"ch": 21, "text": "Sailor on the Genoese tartan"},
+   {"ch": 25, "text": "Smuggler, now master of his own boat"}
+  ],
+  "notes": [
+   {"ch": 21, "text": "Rows out in the boat, cries “Courage!” in Italian and hauls the drowning Dantès aboard by the hair. Speaks up for him with the captain and lends him a shirt and trousers."},
+   {"ch": 22, "text": "Lends Dantès a shirt and trousers. When Dantès falls wounded he thinks him dead, raises him up and nurses him, and refuses a share of the prize-money for it. Dantès teaches him the coast, the compass and the stars."},
+   {"ch": 23, "text": "A sailor of La Jeune Amélie who knows of no grottos on Monte Cristo. He follows Dantès on his hunt, reaches him first after the fall and offers to give up his share of the venture to stay and nurse him; Dantès refuses."},
+   {"ch": 24, "text": "Not on the page. The horn of powder he left with Edmond is what blows the wedge out from under the rock."},
+   {"ch": 25, "text": "Regrets that Edmond missed his share of the profits. Receives a new boat and a hundred piastres from Edmond and sails to Marseilles to ask after old Dantès and Mercédès; returns to Monte Cristo with the news that one is dead and the other gone, and lends two men to crew the yacht."},
+   {"ch": 30, "text": "The bearded stranger on the pier hails him three times by name; a launch then comes to carry the stranger out to a yacht."}
+  ]
+ },
+ {
+  "id": "p022",
+  "ch": 21,
+  "names": [
+   {"ch": 21, "name": "The captain of the tartan", "say": "", "fr": "le patron", "alias": ["captain", "patron", "pilot", "skipper"], "forms": []},
+   {"ch": 23, "name": "Captain Baldi", "say": "BAHL-dee", "fr": "Baldi", "alias": ["baldi", "baldy", "baldee", "patron", "captain"], "forms": ["Baldi"]}
+  ],
+  "groups": [{"ch": 21, "group": "g001"}],
+  "roles": [{"ch": 21, "text": "Pilot and captain of the Genoese tartan"}],
+  "notes": [
+   {"ch": 21, "text": "An old sailor who speaks bad French. Doubtful at first, he lets Dantès take the helm, is won over when the tartan clears the Island of Rion by twenty fathoms, and keeps him on at the same wages as the others.", "ungrounded": "called only the captain, the pilot or the patron"},
+   {"ch": 22, "text": "A Genoese smuggler who speaks every Mediterranean tongue and is at perpetual war with the customs officers. First suspects Dantès of being a customs spy, then advances him money and keeps pressing him to stay. Proposes Monte Cristo as the neutral landing place for the Leghorn smugglers.", "ungrounded": "called only the master, the captain, the patron or the Genoese"},
+   {"ch": 23, "text": "The old patron of La Jeune Amélie, named Captain Baldi by Jacopo. He sees Dantès as his natural successor, delays sailing for him for the first time his crew have seen, and leaves him biscuit, a gun and a pickaxe on the island."},
+   {"ch": 25, "text": "Fetches Edmond from Monte Cristo and lands him at Leghorn. Tries to persuade him to stay with the crew, but gives up when told of an inheritance; Edmond promises to write.", "ungrounded": "called only the captain"}
+  ]
+ },
+ {
+  "id": "p024",
+  "ch": 26,
+  "names": [
+   {"ch": 26, "name": "La Carconte", "say": "lah kar-KONT (the final e is silent)", "fr": "La Carconte", "alias": ["carconte", "carcont", "la carcont", "madeleine", "radelle", "caderousse’s wife"], "forms": ["Carconte", "Madeleine Radelle"]}
+  ],
+  "groups": [{"ch": 26, "group": "g002"}],
+  "roles": [{"ch": 26, "text": "Caderousse’s wife, sick with fever"}],
+  "notes": [
+   {"ch": 26, "text": "Born Madeleine Radelle near Arles, nicknamed after the village of La Carconte. Feverish and bitter, she listens from the stairs and repeatedly warns her husband not to tell the priest anything about Fernand and Danglars, then washes her hands of the affair."},
+   {"ch": 27, "text": "Caderousse’s sick wife, who has listened to everything. When he shows her the diamond she asks whether it is false, a trick to get his secret for nothing; left alone, she reflects that fifty thousand francs is not a fortune."}
+  ]
+ },
+ {
+  "id": "p023",
+  "ch": 26,
+  "names": [
+   {"ch": 26, "name": "The priest", "say": "", "fr": "", "alias": ["priest", "abbe", "abbey", "traveller", "italian priest", "stranger"], "forms": []}
+  ],
+  "groups": [{"ch": 26, "group": "g003"}],
+  "roles": [{"ch": 26, "text": "A priest with an Italian accent, riding alone"}],
+  "notes": [
+   {"ch": 26, "text": "Arrives at the inn on horseback, dressed in black. Says he attended Edmond Dantès on his deathbed and is executor of his will: a diamond worth fifty thousand francs to be sold and shared among Edmond’s father, Mercédès, Caderousse, Danglars and Fernand. He questions Caderousse closely and watches his every reaction.", "ungrounded": "called only the priest, the abbé, the traveller or the stranger"},
+   {"ch": 27, "text": "Says he is an Italian priest, bound for his convent, fulfilling the last wishes of a dying friend. Hears Caderousse’s account with great agitation, murmurs Faria’s name, gives Caderousse the diamond and takes away the red silk purse.", "ungrounded": "called only the abbé or the priest"}
+  ]
+ },
+ {
+  "id": "p029",
+  "ch": 29,
+  "mentioned": 27,
+  "names": [
+   {"ch": 27, "name": "Morrel’s wife", "say": "", "fr": "", "alias": ["morrel’s wife"], "forms": []},
+   {"ch": 29, "name": "Madame Morrel", "say": "ma-DAM mo-REL", "fr": "Madame Morrel", "alias": ["madame morrel", "mrs morrel", "morrel’s wife", "morel"], "forms": ["Madame Morrel"]}
+  ],
+  "groups": [{"ch": 27, "group": "g004"}],
+  "roles": [{"ch": 27, "text": "Morrel’s wife"}],
+  "notes": [
+   {"ch": 27, "text": "Has behaved like an angel through all her husband’s troubles.", "ungrounded": "called only his wife"},
+   {"ch": 29, "text": "Enters weeping after the news of the Pharaon and sits holding her husband’s hand while Penelon speaks. Her jewels were sold at Beaucaire to meet the firm’s payments."},
+   {"ch": 30, "text": "Watches her husband through the keyhole and sees him writing on stamped paper, which she takes for his will. She and Julie send for Maximilian; she tells him everything when he arrives."}
+  ]
+ },
+ {
+  "id": "p030",
+  "ch": 29,
+  "mentioned": 27,
+  "names": [
+   {"ch": 27, "name": "Morrel’s daughter", "say": "", "fr": "", "alias": ["morrel’s daughter", "mademoiselle morrel"], "forms": []},
+   {"ch": 29, "name": "Julie Morrel", "say": "zhoo-LEE mo-REL", "fr": "Julie Morrel", "alias": ["julie", "julia", "juli", "mademoiselle julie", "morrel’s daughter"], "forms": ["Julie"]}
+  ],
+  "groups": [{"ch": 27, "group": "g004"}],
+  "roles": [{"ch": 27, "text": "Morrel’s daughter"}],
+  "notes": [
+   {"ch": 27, "text": "Was about to marry the man she loves, but his family will not let him wed a ruined man’s daughter.", "ungrounded": "called only his daughter"},
+   {"ch": 29, "text": "Sixteen or seventeen. She meets the stranger on the stairs, then comes in weeping to tell her father the Pharaon has gone down. On the stairs afterwards the Englishman makes her swear to obey a letter she will one day receive signed Sinbad the Sailor, and hopes she will marry Emmanuel."},
+   {"ch": 30, "text": "Keeps the key of her father’s study and refuses it on Emmanuel’s advice. A messenger hands her a letter signed “Sinbad the Sailor” sending her alone to the Allées de Meilhan; she brings back a red silk purse with the receipted bill and a diamond marked “Julie’s Dowry”, and reaches her father as he raises the pistol."}
+  ]
+ },
+ {
+  "id": "p031",
+  "ch": 30,
+  "mentioned": 27,
+  "names": [
+   {"ch": 27, "name": "Morrel’s son", "say": "", "fr": "", "alias": ["morrel’s son", "lieutenant morrel"], "forms": []},
+   {"ch": 30, "name": "Maximilian Morrel", "say": "mak-see-mee-lee-AHN mo-REL", "fr": "Maximilien Morrel", "alias": ["maximilian", "maximilien", "maximillian", "max", "morrel’s son"], "forms": ["Maximilian"]}
+  ],
+  "groups": [{"ch": 27, "group": "g004"}],
+  "roles": [
+   {"ch": 27, "text": "Morrel’s son, a lieutenant in the army"},
+   {"ch": 30, "text": "Morrel’s son, a sub-lieutenant in the 53rd of the line"}
+  ],
+  "notes": [
+   {"ch": 27, "text": "A lieutenant in the army, mentioned among the family whose existence deepens Morrel’s sorrows.", "ungrounded": "called only his son"},
+   {"ch": 30, "text": "Morrel’s son, not yet twenty-two, a Polytechnic graduate nicknamed “the stoic” in his regiment. Summoned from his garrison at Nîmes, he finds the pistols under his father’s coat, reads the ledger, and after offering to die with him agrees to live for his mother and sister, taking off his epaulets."}
+  ]
+ },
+ {
+  "id": "p025",
+  "ch": 27,
+  "names": [
+   {"ch": 27, "name": "Albert", "say": "al-BAIR (silent t)", "fr": "Albert", "alias": ["albert", "albair", "little albert"], "forms": ["Albert"]}
+  ],
+  "groups": [{"ch": 27, "group": "off"}],
+  "roles": [{"ch": 27, "text": "Son of Fernand and Mercédès"}],
+  "notes": [
+   {"ch": 27, "text": "Caderousse saw Mercédès at Perpignan during the Spanish war seeing to the education of her son, little Albert."}
+  ]
+ },
+ {
+  "id": "p026",
+  "ch": 27,
+  "names": [
+   {"ch": 27, "name": "Madame de Nargonne", "say": "ma-DAM duh nar-GON", "fr": "Madame de Nargonne", "alias": ["nargonne", "nargon", "madame de nargonne"], "forms": ["Nargonne"]}
+  ],
+  "groups": [{"ch": 27, "group": "off"}],
+  "roles": [{"ch": 27, "text": "Danglars’s second wife, a widow"}],
+  "notes": [
+   {"ch": 27, "text": "A widow, daughter of M. de Servieux, the king’s chamberlain; Danglars married her after his first wife died."}
+  ]
+ },
+ {
+  "id": "p027",
+  "ch": 27,
+  "names": [
+   {"ch": 27, "name": "M. de Servieux", "say": "duh sair-VYUH", "fr": "Monsieur de Servieux", "alias": ["servieux", "servier", "serview"], "forms": ["Servieux"]}
+  ],
+  "groups": [{"ch": 27, "group": "off"}],
+  "roles": [{"ch": 27, "text": "The king’s chamberlain"}],
+  "notes": [
+   {"ch": 27, "text": "The king’s chamberlain, in high favour at court; father of Madame de Nargonne, Danglars’s second wife."}
+  ]
+ },
+ {
+  "id": "p028",
+  "ch": 27,
+  "names": [
+   {"ch": 27, "name": "Ali Pasha", "say": "AH-lee pa-SHAH", "fr": "Ali Pacha", "alias": ["ali", "pasha", "ali pacha", "pacha"], "forms": ["Ali Pasha"]}
+  ],
+  "groups": [{"ch": 27, "group": "off"}],
+  "roles": [{"ch": 27, "text": "Ruler Fernand served in Greece"}],
+  "notes": [
+   {"ch": 27, "text": "Fernand entered his service as instructor-general. Ali Pasha was killed, but before his death left Fernand a considerable sum."}
+  ]
+ },
+ {
+  "id": "p032",
+  "ch": 28,
+  "names": [
+   {"ch": 28, "name": "The Englishman", "say": "", "fr": "", "alias": ["englishman", "english", "thomson", "french", "clerk"], "forms": []}
+  ],
+  "groups": [{"ch": 28, "group": "g003"}],
+  "roles": [
+   {"ch": 28, "text": "Chief clerk of Thomson & French of Rome"},
+   {"ch": 29, "text": "Confidential clerk of Thomson & French of Rome"}
+  ],
+  "notes": [
+   {"ch": 28, "text": "A man of about thirty with an English accent, calling on the mayor and on M. de Boville about Morrel’s debts. He buys Boville’s 200,000-franc claim at full value in bank-notes and asks only to see the prison registers on the Abbé Faria, who he says educated him at Rome. Left to read, he studies the file on Edmond Dantès and quietly pockets the accusation.", "ungrounded": "called only the Englishman, chief clerk of Thomson & French"},
+   {"ch": 29, "text": "Calls on Morrel the day after seeing M. de Boville, holding 287,500 francs of his bills. He hears Penelon’s story, correcting the captain’s seamanship, then renews the bills for three months to 5 September on his own authority. He tells Julie to obey a letter she will one day receive signed Sinbad the Sailor and leaves with Penelon."},
+   {"ch": 30, "text": "Left Marseilles a day or two after his visit, having dealt only with the mayor, the inspector of prisons and Morrel. Morrel cannot understand his generosity, puts it down to self-interest, and waits for him to call at eleven on the 5th to collect 287,500 francs; he charges Maximilian to repay his house first."}
+  ]
+ },
+ {
+  "id": "p033",
+  "ch": 29,
+  "names": [
+   {"ch": 29, "name": "Emmanuel", "say": "em-ma-nu-EL", "fr": "Emmanuel", "alias": ["emanuel", "emmanual", "manuel", "young clerk"], "forms": ["Emmanuel"]}
+  ],
+  "groups": [{"ch": 29, "group": "g004"}],
+  "roles": [{"ch": 29, "text": "Clerk at Morrel & Son, in love with Julie"}],
+  "notes": [
+   {"ch": 29, "text": "A young man of twenty-three or twenty-four, one of only two clerks left, who stays on for love of Morrel’s daughter. He receives the stranger, watches for ships from the belvedere, and leads Penelon in to tell his story."},
+   {"ch": 30, "text": "Tells Julie not to give her father the key and to stay with him on the morning of the 5th. He explains the house cannot pay, escorts her to the Allées de Meilhan and waits at the Rue du Musée, then runs in with the news that the Pharaon is signalled."}
+  ]
+ },
+ {
+  "id": "p034",
+  "ch": 29,
+  "names": [
+   {"ch": 29, "name": "Cocles", "say": "ko-KLESS (final s sounded); the text glosses the nickname as “Cock-eye”", "fr": "Coclès", "alias": ["cocles", "cockles", "cock-eye", "cashier", "one-eyed"], "forms": ["Cocles"]}
+  ],
+  "groups": [{"ch": 29, "group": "g004"}],
+  "roles": [{"ch": 29, "text": "One-eyed cashier of Morrel & Son"}],
+  "notes": [
+   {"ch": 29, "text": "Old, devoted and exact in arithmetic; the nickname has replaced his real name. He alone is unshaken by the firm’s troubles, brings Morrel an overbalance of fourteen sous, shows the stranger up, and is told to pay each sailor two hundred francs."},
+   {"ch": 30, "text": "Pays every bill presented with his usual precision until the ledgers show him the truth; he comes out of Morrel’s office pale and trembling and sits bareheaded in the sun. Morrel posts him in the antechamber to announce the agent of Thomson & French."}
+  ]
+ },
+ {
+  "id": "p035",
+  "ch": 29,
+  "names": [
+   {"ch": 29, "name": "Penelon", "say": "pen-LOHN (nasal; final n barely sounded)", "fr": "Penelon", "alias": ["penelon", "pennelon", "penlon", "old sailor", "helmsman"], "forms": ["Penelon"]}
+  ],
+  "groups": [{"ch": 29, "group": "g004"}],
+  "roles": [{"ch": 29, "text": "Old sailor of the Pharaon"}],
+  "notes": [
+   {"ch": 29, "text": "Bronzed old seaman who was at the helm when the storm struck. He tells how the Pharaon sprang a leak and sank, how he threw the captain into the boat, and how La Gironde rescued the eight men after three days. He speaks for the crew in taking only fifty francs each, and the Englishman takes him aside in the courtyard."},
+   {"ch": 30, "text": "Meets Morrel on Gaumard’s staircase in new clothes and is oddly embarrassed; Morrel supposes he has found another ship. He is on the deck of the new Pharaon making signals to Morrel."}
+  ]
+ },
+ {
+  "id": "p036",
+  "ch": 30,
+  "mentioned": 29,
+  "names": [
+   {"ch": 29, "name": "Captain Gaumard", "say": "go-MAR (d silent)", "fr": "Capitaine Gaumard", "alias": ["gaumard", "gomar", "gomard", "captain of the pharaon"], "forms": ["Gaumard"]}
+  ],
+  "groups": [{"ch": 29, "group": "g004"}],
+  "roles": [{"ch": 29, "text": "Captain of the Pharaon on her last voyage"}],
+  "notes": [
+   {"ch": 29, "text": "In Penelon’s account he shortens sail, keeps the men at the pumps at pistol-point, orders them to the boats and has to be thrown in himself. He has stayed behind sick at Palma."},
+   {"ch": 30, "text": "Back from Palma after his illness; Morrel visits him, consoles him and brings the wages he had not dared to ask for. On 5 September he is on deck giving orders as the new Pharaon drops anchor."}
+  ]
+ },
+ {
+  "id": "p037",
+  "ch": 30,
+  "names": [
+   {"ch": 30, "name": "The man with the black beard", "say": "", "fr": "l’inconnu à la barbe noire", "alias": ["bearded man", "stranger", "unknown", "benefactor", "yacht"], "forms": []}
+  ],
+  "groups": [{"ch": 30, "group": "g003"}],
+  "roles": [{"ch": 30, "text": "Unknown onlooker on the pier"}],
+  "notes": [
+   {"ch": 30, "text": "Watches Morrel and his son embrace from behind a sentry-box, his face half hidden by a black beard, and blesses Morrel under his breath. He calls three times for Jacopo, is taken by launch to a splendid yacht, declares he has finished rewarding the good and now takes up the power to punish the wicked, and sails.", "ungrounded": "called only the unknown; a man with his face half-covered by a black beard"}
   ]
  }
 ]

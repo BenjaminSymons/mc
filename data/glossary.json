@@ -3,7 +3,8 @@
   {"ch": 1, "text": "Port city in the south of France where the story opens. French spelling Marseille; the final s is silent."}
  ]},
  {"ch": 1, "term": "The Pharaon", "say": "fa-ra-OHN", "forms": ["Pharaon"], "notes": [
-  {"ch": 1, "text": "Morrel’s three-masted merchant ship, returning from Smyrna, Trieste and Naples."}
+  {"ch": 1, "text": "Morrel’s three-masted merchant ship, returning from Smyrna, Trieste and Naples."},
+  {"ch": 29, "text": "Lost at sea on the way home from Calcutta: she sprang a leak in a storm off the West African coast and went down. The crew of eight were picked up by La Gironde."}
  ]},
  {"ch": 1, "term": "Elba, Porto-Ferrajo", "say": "EL-bah; POR-toh feh-RAH-yoh", "forms": ["Elba", "Porto-Ferrajo"], "notes": [
   {"ch": 1, "text": "Island off Italy where Napoleon lives in exile, and its main port."}
@@ -18,7 +19,10 @@
  {"ch": 1, "term": "Monte Cristo", "say": "MON-tay KREE-stoh", "forms": ["Monte Cristo"], "notes": [
   {"ch": 1, "text": "A small island. Edmond once proposed stopping there with Danglars to settle a quarrel."},
   {"ch": 18, "text": "Where Faria says the Spada treasure lies hidden, in caves."},
-  {"ch": 19, "text": "A deserted, roughly cone-shaped rock between Corsica and Elba. Edmond has often sailed past it and once landed there."}
+  {"ch": 19, "text": "A deserted, roughly cone-shaped rock between Corsica and Elba. Edmond has often sailed past it and once landed there."},
+  {"ch": 22, "text": "Seen at last from the deck of La Jeune Amélie: a pile of granite rocks, completely deserted, with neither soldiers nor revenue officers, which is why the smugglers choose it as neutral ground."},
+  {"ch": 23, "text": "Seen at last: a mass of pink and blue rock with a peak, wild goats, myrtle and a small harbour. The crew know of no grottos on it."},
+  {"ch": 24, "text": "From its summit Edmond sees Corsica, Sardinia, Elba and the coasts of Genoa and Leghorn. The island has wild goats, lizards and a hidden creek deep enough for a small vessel."}
  ]},
  {"ch": 1, "term": "The Catalans", "say": "KAT-uh-lanz", "forms": ["Catalans"], "notes": [
   {"ch": 1, "text": "The Catalan village just outside Marseilles, where Mercédès lives."},
@@ -30,7 +34,8 @@
  ]},
  {"ch": 2, "term": "Francs, sous, louis, crowns", "say": "", "forms": ["francs", "louis"], "notes": [
   {"ch": 2, "text": "French money. A franc is 20 sous; a louis is a gold coin worth 20 francs."},
-  {"ch": 8, "text": "A crown is three francs, so Edmond’s offer of a hundred crowns to the jailer is 300 francs."}
+  {"ch": 8, "text": "A crown is three francs, so Edmond’s offer of a hundred crowns to the jailer is 300 francs."},
+  {"ch": 24, "text": "The crowns in the coffer are old papal gold coins, each worth about eighty francs of the narrator’s day."}
  ]},
  {"ch": 2, "term": "Allées de Meilhan", "say": "a-LAY duh may-YAHN", "forms": ["Allées de Meilhan"], "notes": [
   {"ch": 2, "text": "Street in Marseilles where Old Dantès lives."}
@@ -83,7 +88,8 @@
   {"ch": 11, "text": "Bay near Antibes on the south coast of France, where Napoleon lands on 1 March 1815."}
  ]},
  {"ch": 11, "term": "Legion of Honour", "say": "", "forms": ["Legion of Honor"], "notes": [
-  {"ch": 11, "text": "France’s highest order of merit, founded by Napoleon. The king gives Villefort his own cross."}
+  {"ch": 11, "text": "France’s highest order of merit, founded by Napoleon. The king gives Villefort his own cross."},
+  {"ch": 27, "text": "Fernand receives the cross of an officer of the order after Trocadero, a grade above the ordinary knight."}
  ]},
  {"ch": 11, "term": "League", "say": "", "forms": ["leagues"], "notes": [
   {"ch": 11, "text": "Old measure of distance, about 4 km (2.5 miles)."}
@@ -118,9 +124,180 @@
   {"ch": 19, "text": "Old medical term for madness on a single subject. The doctor’s verdict on Faria and his treasure."}
  ]},
  {"ch": 20, "term": "Mistral", "say": "mee-STRAHL", "forms": ["mistral"], "notes": [
-  {"ch": 20, "text": "Strong, cold north-westerly wind of southern France."}
+  {"ch": 20, "text": "Strong, cold north-westerly wind of southern France."},
+  {"ch": 26, "text": "Called here one of the three curses of Provence, with the Durance river and the Parliament. The trees around the inn all lean away from it."}
  ]},
  {"ch": 20, "term": "Winding-sheet", "say": "", "forms": ["winding-sheet"], "notes": [
   {"ch": 20, "text": "A shroud. Here, the sack Faria’s body is sewn into."}
+ ]},
+ {"ch": 21, "term": "Tiboulen and Lemaire", "say": "tee-boo-LAN, luh-MAIR", "forms": ["Tiboulen", "Lemaire"], "notes": [
+  {"ch": 21, "text": "Two barren, uninhabited islets about a league from the Château d’If. Dantès swims to Tiboulen and means to go on to the larger Lemaire."}
+ ]},
+ {"ch": 21, "term": "Ratonneau, Pomègue and Planier", "say": "ra-to-NOH, po-MEG, pla-NYAY", "forms": ["Ratonneau", "Pomègue", "Planier"], "notes": [
+  {"ch": 21, "text": "Ratonneau and Pomègue are the inhabited islands nearest the Château d’If, so Dantès avoids them. Planier is a lighthouse further out; he steers by its light."}
+ ]},
+ {"ch": 21, "term": "Tartan", "say": "TAR-tan", "forms": ["tartan", "lateen sail"], "notes": [
+  {"ch": 21, "text": "A small Mediterranean trading vessel with a single mast and a triangular lateen sail. The one that picks Dantès up is Genoese, and he takes its crew for smugglers."}
+ ]},
+ {"ch": 21, "term": "Leghorn", "say": "LEG-horn", "forms": ["Leghorn"], "notes": [
+  {"ch": 21, "text": "The English name for Livorno, the port of Tuscany on the west coast of Italy. The tartan is bound there."}
+ ]},
+ {"ch": 21, "term": "Maltese sailor, Syracuse", "say": "mawl-TEEZ, SIR-a-kyooz", "forms": ["Maltese", "Syracuse"], "notes": [
+  {"ch": 21, "text": "Dantès’ cover story: a sailor from Malta on a grain ship out of Syracuse, in Sicily, wrecked in the storm. Malta was a hub of Mediterranean shipping, so a Maltese would plausibly speak poor Italian and French."}
+ ]},
+ {"ch": 21, "term": "Larboard, haul taut, belay", "say": "LAR-bord", "forms": ["Larboard", "Haul taut", "Belay"], "notes": [
+  {"ch": 21, "text": "Ship’s orders. Larboard is the old word for port, the left side; to haul taut is to pull a rope tight; to belay is to make it fast."}
+ ]},
+ {"ch": 21, "term": "Fathom", "say": "", "forms": ["fathoms"], "notes": [
+  {"ch": 21, "text": "Six feet, about 1.8 metres, the sailor’s unit of depth and distance. Dantès promises to pass the Island of Rion by twenty fathoms."}
+ ]},
+ {"ch": 21, "term": "Our Lady of the Grotto", "say": "", "forms": ["Lady of the Grotto"], "notes": [
+  {"ch": 21, "text": "A Marian shrine Dantès invents a sailor’s vow to, to explain his long hair and beard."}
+ ]},
+ {"ch": 21, "term": "Genoa", "say": "JEN-oh-ah", "forms": ["Genoese"], "notes": [
+  {"ch": 21, "text": "Port city in north-west Italy, famous for its shipbuilders. The tartan that picks Edmond up is Genoese."},
+  {"ch": 25, "text": "Edmond buys his yacht there."}
+ ]},
+ {"ch": 22, "term": "La Jeune Amélie", "say": "la zhun ah-may-LEE", "forms": ["Jeune Amélie"], "notes": [
+  {"ch": 22, "text": "The Genoese smuggling vessel, called both a tartan and a lugger: a small single-decked Mediterranean coaster. Her hold carries muslins, cottons, powder, tobacco, cigars and wine past the excise."}
+ ]},
+ {"ch": 22, "term": "Piastres, Tuscan livres", "say": "pee-ASS-truhs", "forms": ["piastres", "Tuscan livres"], "notes": [
+  {"ch": 22, "text": "Italian money. A hundred Tuscan livres is about eighty francs, a crewman’s share of one run; the piastre was a larger silver coin, and Dantès saves a hundred of them."}
+ ]},
+ {"ch": 22, "term": "Culverin", "say": "KUL-ver-in", "forms": ["culverins"], "notes": [
+  {"ch": 22, "text": "A small long-barrelled cannon. The patron mounts two before a night landing, in case the excise interferes."}
+ ]},
+ {"ch": 22, "term": "Doctor Pangloss", "say": "pan-GLOSS", "forms": ["Pangloss"], "notes": [
+  {"ch": 22, "text": "The tutor in Voltaire’s Candide who insists that all is for the best in the best of all possible worlds. The narrator sets Jacopo’s kindness between his optimism and Dantès’s bitterness."}
+ ]},
+ {"ch": 22, "term": "Paoli", "say": "PAH-o-lee", "forms": ["Paoli"], "notes": [
+  {"ch": 22, "text": "Pasquale Paoli, the Corsican patriot who led the island’s fight for independence in the eighteenth century. Corsica is called the country of Paoli and Napoleon."}
+ ]},
+ {"ch": 23, "term": "La Pianosa, Mareciana", "say": "pya-NOH-za, ma-re-CHAH-na", "forms": ["La Pianosa", "Mareciana"], "notes": [
+  {"ch": 23, "text": "Mareciana is a village on the west coast of Elba; La Pianosa is a flat island south of it. The tartan passes them on its way from Leghorn to Monte Cristo."}
+ ]},
+ {"ch": 23, "term": "Ali Baba, Open Sesame", "say": "", "forms": ["Ali Baba", "Open Sesame"], "notes": [
+  {"ch": 23, "text": "From the Arabian Nights: a poor man finds a robbers’ cave of treasure that opens at the words Open Sesame. Dantès dreams of it and quotes it as he reaches the rock."}
+ ]},
+ {"ch": 23, "term": "Lucius Brutus", "say": "LOO-shus BROO-tus", "forms": ["Lucius Brutus"], "notes": [
+  {"ch": 23, "text": "Founder of the Roman Republic. Legend says that, told by an oracle to kiss his mother, he kissed the earth; Dantès would have done the same on landing."}
+ ]},
+ {"ch": 24, "term": "Brigantine", "say": "", "forms": ["brigantine"], "notes": [
+  {"ch": 24, "text": "A small two-masted sailing vessel, the kind the hidden creek on Monte Cristo could shelter."}
+ ]},
+ {"ch": 24, "term": "Straits of Bonifacio", "say": "bo-nee-FAH-cho", "forms": ["straits of Bonifacio"], "notes": [
+  {"ch": 24, "text": "The narrow channel between Corsica and Sardinia, south of Monte Cristo."}
+ ]},
+ {"ch": 24, "term": "Alaric", "say": "AL-a-rik", "forms": ["Alaric"], "notes": [
+  {"ch": 24, "text": "King of the Visigoths who sacked Rome in 410. Legend says he was buried under a diverted river and the slaves who dug the grave were killed to keep the secret."}
+ ]},
+ {"ch": 24, "term": "En pale", "say": "on PAL", "forms": ["en pale"], "notes": [
+  {"ch": 24, "text": "A heraldic term: a charge set upright down the middle of the shield. The Spada arms show a sword this way."}
+ ]},
+ {"ch": 24, "term": "Dædalian labyrinth", "say": "dee-DAY-lee-an", "forms": ["Dædalian"], "notes": [
+  {"ch": 24, "text": "After Daedalus, builder of the Cretan labyrinth: a maze of possibilities Faria had reasoned his way through."}
+ ]},
+ {"ch": 25, "term": "Double Napoleon", "say": "", "forms": ["double Napoleon"], "notes": [
+  {"ch": 25, "text": "A gold coin worth forty francs, twenty times the two-franc piece the sailor expected."}
+ ]},
+ {"ch": 25, "term": "Nabob", "say": "NAY-bob", "forms": ["nabob"], "notes": [
+  {"ch": 25, "text": "A man who came home from India with a huge fortune; a byword for sudden, showy wealth."}
+ ]},
+ {"ch": 25, "term": "Canebière", "say": "kan-BYAIR", "forms": ["Canebière"], "notes": [
+  {"ch": 25, "text": "The main street of Marseilles, running up from the Old Port. Edmond lands there."}
+ ]},
+ {"ch": 25, "term": "Bellegarde and Beaucaire", "say": "bell-GARD, boh-KAIR", "forms": ["Bellegarde", "Beaucaire"], "notes": [
+  {"ch": 25, "text": "Two towns on the lower Rhône, north-west of Marseilles. The road between them is where Caderousse now keeps his inn."}
+ ]},
+ {"ch": 25, "term": "Seine", "say": "SAYN", "forms": ["seines"], "notes": [
+  {"ch": 25, "text": "A long fishing net hung vertically in the water and drawn in from both ends."}
+ ]},
+ {"ch": 26, "term": "Pont du Gard", "say": "pon dü GAR", "forms": ["Pont du Gard"], "notes": [
+  {"ch": 26, "text": "A Roman aqueduct bridge near Nîmes. Here it is the picture on the sign of Caderousse’s inn, which takes its name from it."}
+ ]},
+ {"ch": 26, "term": "Camargue, Aiguemortes", "say": "ka-MARG, ayg-MORT", "forms": ["Camargue", "Aiguemortes"], "notes": [
+  {"ch": 26, "text": "The marshy delta of the Rhône and a walled town at its edge. Their ponds breed the slow fever that has wasted La Carconte."}
+ ]},
+ {"ch": 26, "term": "Cahors", "say": "ka-OR", "forms": ["Cahors"], "notes": [
+  {"ch": 26, "text": "A dark red wine from the south-west of France. Caderousse keeps a few bottles for rare customers."}
+ ]},
+ {"ch": 26, "term": "Shagreen", "say": "sha-GREEN", "forms": ["shagreen"], "notes": [
+  {"ch": 26, "text": "Rough-grained leather, often sharkskin or rayskin, used to cover small cases. The priest’s diamond is kept in a black shagreen box."}
+ ]},
+ {"ch": 26, "term": "Galleys of Toulon", "say": "too-LON", "forms": ["galleys of Toulon"], "notes": [
+  {"ch": 26, "text": "The convict prison at the naval port of Toulon, where sentenced felons did hard labour. The priest says Dantès died more wretched than those convicts."}
+ ]},
+ {"ch": 26, "term": "Second restoration", "say": "", "forms": ["second restoration"], "notes": [
+  {"ch": 26, "text": "The return of Louis XVIII to the throne after Napoleon’s defeat at Waterloo in 1815, following his first restoration in 1814."}
+ ]},
+ {"ch": 27, "term": "Battle of Ligny", "say": "lee-NYEE", "forms": ["Ligny"], "notes": [
+  {"ch": 27, "text": "Napoleon’s last victory, fought in Belgium in June 1815, two days before Waterloo. Fernand deserted the night after it."}
+ ]},
+ {"ch": 27, "term": "Spanish war, Trocadero", "say": "tro-ka-DAY-ro", "forms": ["Spanish war", "Trocadero"], "notes": [
+  {"ch": 27, "text": "The French invasion of Spain in 1823 to restore the Spanish king’s absolute power. Trocadero, a fort at Cadiz, was its decisive battle. Danglars made his fortune and Fernand his rank in this war."}
+ ]},
+ {"ch": 27, "term": "Church of the Accoules", "say": "ah-KOOL", "forms": ["Accoules"], "notes": [
+  {"ch": 27, "text": "Old church in Marseilles. Edmond and Mercédès were to marry there; Mercédès married Fernand there instead."}
+ ]},
+ {"ch": 27, "term": "Cochineal and indigo", "say": "KOTCH-in-eel", "forms": ["cochineal", "indigo"], "notes": [
+  {"ch": 27, "text": "Red and blue dyes, a valuable cargo. The Pharaon is bringing them from the Indies."}
+ ]},
+ {"ch": 27, "term": "Frailty, thy name is woman", "say": "", "forms": ["Frailty, thy name is woman"], "notes": [
+  {"ch": 27, "text": "Hamlet’s line about his mother’s hasty remarriage, in Shakespeare. The abbé quotes it on hearing how soon Mercédès married."}
+ ]},
+ {"ch": 28, "term": "Thomson & French", "say": "", "forms": ["Thomson & French"], "notes": [
+  {"ch": 28, "text": "A banking house of Rome, said to have lent Morrel & Son about 100,000 francs. The Englishman says he acts in its name."}
+ ]},
+ {"ch": 28, "term": "Rue de Nouailles", "say": "roo duh noo-AYE", "forms": ["Rue de Nouailles"], "notes": [
+  {"ch": 28, "text": "Street in Marseilles where M. de Boville has his office, at No. 15."}
+ ]},
+ {"ch": 28, "term": "Nankeen", "say": "nan-KEEN", "forms": ["nankeen"], "notes": [
+  {"ch": 28, "text": "A buff-yellow cotton cloth, originally from Nanking in China, used for summer trousers."}
+ ]},
+ {"ch": 28, "term": "Mortuary deposition", "say": "", "forms": ["mortuary deposition"], "notes": [
+  {"ch": 28, "text": "The official written record of a prisoner’s death, which relatives could have attested."}
+ ]},
+ {"ch": 28, "term": "Le Drapeau Blanc", "say": "luh dra-POH BLAHN", "forms": ["Le Drapeau Blanc"], "notes": [
+  {"ch": 28, "text": "“The White Flag”, a royalist newspaper of the Restoration; white was the colour of the Bourbon kings. Boville reads it while the Englishman studies the registers."}
+ ]},
+ {"ch": 28, "term": "Assignment of a debt", "say": "", "forms": ["assignment"], "notes": [
+  {"ch": 28, "text": "A legal transfer of a creditor’s claim to someone else, who may then collect it. Boville signs one over to the Englishman and acknowledges receipt of the cash."}
+ ]},
+ {"ch": 29, "term": "Beaucaire fair", "say": "bo-KAIR", "forms": ["Beaucaire fair"], "notes": [
+  {"ch": 29, "text": "A great annual trade fair on the Rhône, north-west of Marseilles. Morrel goes there to sell his family’s jewels and plate quietly, away from local gossip."}
+ ]},
+ {"ch": 29, "term": "La Gironde", "say": "la zhee-ROND", "forms": ["Gironde"], "notes": [
+  {"ch": 29, "text": "A Bordeaux ship, also home from India, which picks up the Pharaon’s crew and brings them into Marseilles."}
+ ]},
+ {"ch": 29, "term": "Cape Blanc and Cape Boyador", "say": "boy-a-DOR", "forms": ["Cape Blanc", "Cape Boyador"], "notes": [
+  {"ch": 29, "text": "Headlands on the Atlantic coast of West Africa, in the Sahara region. Ships from India round the Cape and sail up this coast on the way home to Europe; the Pharaon founders between them."}
+ ]},
+ {"ch": 29, "term": "Reefs, studding-sails, bare poles", "say": "", "forms": ["reefs", "studding-sails", "bare poles"], "notes": [
+  {"ch": 29, "text": "Taking in a reef shortens a sail; studding-sails are extra light sails set in fair weather; under bare poles means all sail struck and the ship driven by the wind on her masts alone. Penelon uses the last as a joke about living on nothing."}
+ ]},
+ {"ch": 29, "term": "Sinbad the Sailor", "say": "SIN-bad", "forms": ["Sinbad the Sailor"], "notes": [
+  {"ch": 29, "text": "The seafaring hero of the Arabian Nights, who makes seven voyages and comes home rich each time. The Englishman tells Julie she will one day receive a letter signed with this name."},
+  {"ch": 30, "text": "The letter that sends Julie to the Allées de Meilhan is signed with this name, as the Englishman promised on the staircase."}
+ ]},
+ {"ch": 30, "term": "The Phocéens and the Semaphore", "say": "fo-say-AN; SEM-a-for", "forms": ["Phocéens", "Semaphore"], "notes": [
+  {"ch": 30, "text": "Marseilles was founded by Greeks from Phocaea, so its citizens are called Phocéens; the club of that name is where the merchants meet. The Sémaphore is the Marseilles newspaper, with shipping news."}
+ ]},
+ {"ch": 30, "term": "Polytechnic School", "say": "", "forms": ["Polytechnic School"], "notes": [
+  {"ch": 30, "text": "The École Polytechnique in Paris, a military engineering school whose graduates leave as officers."}
+ ]},
+ {"ch": 30, "term": "Of the line", "say": "", "forms": ["53rd of the line"], "notes": [
+  {"ch": 30, "text": "A regiment of the line is ordinary regular infantry, numbered rather than named. A sub-lieutenant is the lowest officer rank."}
+ ]},
+ {"ch": 30, "term": "Stamped paper", "say": "", "forms": ["stamped paper"], "notes": [
+  {"ch": 30, "text": "Paper bearing a government revenue stamp, required for legal documents such as contracts and wills. Seeing it tells Madame Morrel what her husband is writing."}
+ ]},
+ {"ch": 30, "term": "Protest", "say": "", "forms": ["protest"], "notes": [
+  {"ch": 30, "text": "When a bill of exchange is not paid on its due day, a notary formally records the refusal. Bills that go to protest make a merchant’s failure public and ruin his credit."}
+ ]},
+ {"ch": 30, "term": "Epaulets", "say": "EP-oh-lets", "forms": ["epaulets"], "notes": [
+  {"ch": 30, "text": "Shoulder ornaments on a uniform showing an officer’s rank. Taking them off is giving up the career."}
+ ]},
+ {"ch": 30, "term": "Tower of Saint-Jean", "say": "san ZHAHN", "forms": ["Saint-Jean"], "notes": [
+  {"ch": 30, "text": "Fort Saint-Jean, the fortress guarding the entrance to the Old Port of Marseilles. Ships coming in pass beneath it."}
  ]}
 ]

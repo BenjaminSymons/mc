@@ -106,11 +106,12 @@ A test feeds sentinel text through every field to prove it.
 1. Verify chapters 1–20 against the text first. Fix recaps, titles, notes, first-appearance
    chapters and spellings (this translation uses Leclere, Marseilles; keep the accents it uses).
    Mark `verified: true`.
-2. Then batches of about 10–15 chapters. Use one subagent per chapter: it reads only that
-   chapter's text plus a compact summary of the data so far, and returns proposed additions as
-   JSON. The main agent merges, resolves conflicts, runs validation, fixes, rebuilds the site
-   (
-pm run build), commits.
+2. Then batches of about 10 chapters. Use one subagent per chapter, given
+   `reference/chapter-task.md`, a compact summary of the data so far (ids, names, forms, groups,
+   glossary terms) and the chapter file; it writes a proposal JSON. The main agent runs
+   `node scripts/merge.mjs plan` to list the `NEW:` refs, writes a map (ids for new people,
+   duplicates folded, walk-ons dropped, groups), runs `merge.mjs apply`, then validation, fixes,
+   `npm run build`, commits. New groups need a colour token in `app/style.css`.
 3. Keep the data ahead of the listener but work in order; later batches depend on earlier gating.
 
 ## Writing style

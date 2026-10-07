@@ -41,5 +41,37 @@
   "labels": [
    {"ch": 1, "title": "Named but offstage", "desc": "Talked about, not seen."}
   ]
+ },
+ {
+  "id": "g001",
+  "color": "var(--g001)",
+  "ch": 21,
+  "labels": [
+   {"ch": 21, "title": "The smugglers", "desc": "Crew of the Genoese tartan that picks Edmond up."}
+  ]
+ },
+ {
+  "id": "g002",
+  "color": "var(--g002)",
+  "ch": 26,
+  "labels": [
+   {"ch": 26, "title": "The inn on the Beaucaire road", "desc": "Caderousse’s household."}
+  ]
+ },
+ {
+  "id": "g003",
+  "color": "var(--g003)",
+  "ch": 26,
+  "labels": [
+   {"ch": 26, "title": "Strangers", "desc": "Visitors whose business is their own."}
+  ]
+ },
+ {
+  "id": "g004",
+  "color": "var(--g004)",
+  "ch": 27,
+  "labels": [
+   {"ch": 27, "title": "The house of Morrel", "desc": "Morrel’s family, clerks and sailors."}
+  ]
  }
 ]
