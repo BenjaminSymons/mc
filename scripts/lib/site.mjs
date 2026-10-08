@@ -4,6 +4,7 @@
 //
 // Fields the page does not need (name forms, grounding overrides, "ungrounded" reasons) are left
 // out.
+import { frameFor, lonLatToMap } from './geo.mjs';
 
 export function chapterDeltas(data) {
   const last = data.chapters.length;
@@ -48,6 +49,29 @@ export function chapterDeltas(data) {
     push(g.ch, 'terms', { key, term: g.term, say: g.say });
     for (const n of g.notes) push(n.ch, 'termNotes', { key, text: n.text });
   });
+
+  // Extras: the figure (with its base map) arrives at its first chapter, labels and items at
+  // theirs. Map coordinates are projected here, so the page only ever sees map units.
+  for (const x of data.extras ?? []) {
+    let toXY = p => p;
+    const fig = { id: x.id, kind: x.kind };
+    if (x.kind === 'map') {
+      const m = data.basemaps[x.base];
+      const f = frameFor(m.bbox, m.w);
+      toXY = ([lat, lon]) => lonLatToMap(f, [lon, lat]).map(v => Math.round(v * 10) / 10);
+      Object.assign(fig, { w: m.w, h: m.h, credit: m.credit, layers: m.layers });
+    } else if (x.kind === 'plan') Object.assign(fig, { w: x.w, h: x.h });
+    push(x.ch, 'figs', fig);
+    for (const l of x.labels) push(l.ch, 'figLabels', { fig: x.id, title: l.title, desc: l.desc });
+    for (const it of x.items) {
+      const { ch, forms, verbatim, at, xy, path, pts, ...rest } = it;
+      const out = { fig: x.id, ...rest };
+      if (at || xy) out.xy = toXY(at ?? xy);
+      if (path) out.path = path.map(toXY);
+      if (pts) out.pts = pts;
+      push(ch, 'figItems', out);
+    }
+  }
 
   return deltas;
 }

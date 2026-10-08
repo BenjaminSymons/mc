@@ -1,6 +1,7 @@
 // Monte Cristo listening companion. Loads the per-chapter payloads up to the chosen chapter,
 // folds them into one state and renders it. Nothing past the chosen chapter is decoded.
 import { decodeChapter } from './codec.js';
+import { foldExtras, renderExtras, wireExtras } from './extras.js';
 
 const STORE_KEY = 'mc-ch';
 const $ = id => document.getElementById(id);
@@ -63,6 +64,7 @@ function fold(payloads) {
     for (const e of d.relations ?? []) s.relations.push({ ch, ...e });
     for (const e of d.terms ?? []) s.terms.set(e.key, { ch, term: e.term, say: e.say, notes: [] });
     for (const e of d.termNotes ?? []) s.terms.get(e.key)?.notes.push({ ch, text: e.text });
+    foldExtras(s, d);
   }
   return s;
 }
@@ -260,6 +262,9 @@ function renderGlossary() {
 function render() {
   renderPicker();
   renderRecap();
+  // A search is about names; the extras step aside while one is typed.
+  if (query) $('extras').hidden = true;
+  else renderExtras($('extras'), state, sel, { onlyThis });
   renderPeople();
   renderRelations();
   renderGlossary();
@@ -311,6 +316,7 @@ async function start() {
     saved = parseInt(localStorage.getItem(STORE_KEY), 10) || 1;
   } catch {}
 
+  wireExtras($('extras'));
   $('chsel').addEventListener('change', e => setChapter(parseInt(e.target.value, 10)));
   $('prev').addEventListener('click', () => setChapter(sel - 1));
   $('next').addEventListener('click', () => setChapter(sel + 1));

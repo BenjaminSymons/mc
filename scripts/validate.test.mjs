@@ -199,3 +199,92 @@ test('output never contains data text, even when everything is wrong', () => {
     assert.ok(!line.replace(`"${S}key"`, '').includes(S), line);
   }
 });
+
+// ---------------------------------------------------------------------------------------------
+// Extras
+
+const BASE = { m01: { id: 'm01', bbox: [0, 40, 10, 50], w: 1000, h: 1300, credit: 'ne', layers: [] } };
+function withExtras() {
+  const d = fixture();
+  d.basemaps = BASE;
+  d.extras = [
+    {
+      id: 'x01', ch: 1, kind: 'map', base: 'm01',
+      labels: [{ ch: 1, title: 'The harbour', desc: '' }],
+      items: [
+        { ch: 1, type: 'place', at: [45, 5], name: 'Harbour', forms: ['harbour'], note: 'Anna lands.' },
+        { ch: 2, type: 'place', at: [46, 6], name: 'Tower', forms: ['Tower'], pos: 'n' },
+        { ch: 2, type: 'route', path: [[45, 5], [46, 6]], name: 'A walk', style: 'foot' },
+      ],
+    },
+    {
+      id: 'x02', ch: 2, kind: 'document',
+      labels: [{ ch: 2, title: 'A note', desc: '' }],
+      items: [{ ch: 2, type: 'page', view: 'As read', hand: 'script', lines: ['Bruno talks', '', 'about the Tower.'], verbatim: true }],
+    },
+    {
+      id: 'x03', ch: 1, kind: 'timeline',
+      labels: [{ ch: 1, title: 'Dates', desc: '' }],
+      items: [{ ch: 1, type: 'event', date: '1 May', when: '1815-05-01', text: 'Arrival.' }],
+    },
+  ];
+  return d;
+}
+
+test('extras: a consistent set has no errors', () => {
+  assert.deepEqual(run(withExtras()).errors, []);
+});
+
+test('extras: schema catches ids, kinds, coordinates and missing fields', () => {
+  const d = withExtras();
+  d.extras[0].id = 'rome';
+  d.extras[0].items[0].at = [60, 5]; // outside the base map
+  d.extras[1].items[0].hand = 'quill';
+  d.extras[2].items[0].when = 'May 1815';
+  delete d.extras[2].items[0].text;
+  const e = errs(d, 'schema').map(x => `${x.where} ${x.msg}`);
+  assert.ok(e.some(m => m.includes('id must be neutral')));
+  assert.ok(e.some(m => m.includes('outside the map')));
+  assert.ok(e.some(m => m.includes('"hand" should be hand')));
+  assert.ok(e.some(m => m.includes('"when" should be when')));
+  assert.ok(e.some(m => m.includes('missing field "text"')));
+  assert.ok(e.every(m => !m.includes('rome')));
+});
+
+test('extras: items before the figure, and a figure with nothing to show, are gating errors', () => {
+  const d = withExtras();
+  d.extras[1].ch = 3;
+  d.extras[1].labels[0].ch = 3;
+  const e = errs(d, 'gating').map(x => x.msg);
+  assert.ok(e.some(m => m.includes('before the extra is shown (ch 3)')));
+  assert.ok(e.some(m => m.includes('no item at the first chapter')));
+});
+
+test('extras: place names must be in the text by their chapter', () => {
+  const d = withExtras();
+  d.extras[0].items[1].ch = 1; // Tower is first in ch 2
+  d.extras[0].items.sort((a, b) => a.ch - b.ch);
+  assert.ok(errs(d, 'grounding').some(e => e.msg.includes('shown before the text uses it (text: ch 2)')));
+});
+
+test('extras: verbatim pages must match their chapter, ignoring quotes and wrapping', () => {
+  const d = withExtras();
+  d.extras[1].items[0].lines = ['“Bruno talks about', 'the Tower.”'];
+  assert.deepEqual(errs(d, 'grounding'), []);
+  d.extras[1].items[0].lines = ['Bruno sings about the Tower.'];
+  assert.equal(errs(d, 'grounding').length, 1);
+  d.extras[1].items[0].lines = ['Bruno ⋯ the Tower.'];
+  assert.deepEqual(errs(d, 'grounding'), []);
+});
+
+test('extras: names in extras text are leak-checked; a glossary term the text has used is not a leak', () => {
+  const d = withExtras();
+  d.people.push(person('carla', 3, ['Carla Voss']));
+  d.extras[0].items[0].note = 'Carla Voss waits.';
+  d.glossary[0].ch = 3; // the Tower now revealed in ch 3, after the ch 2 quote
+  d.glossary[0].notes[0].ch = 3;
+  d.chapters.push({ ch: 4, title: 'x', disc: 1, track: 4, recap: 'x', verified: false });
+  const e = errs(d, 'leaks').map(x => x.where);
+  assert.ok(e.includes('extras.x01.items[0].note (ch 1)'));
+  assert.ok(!e.some(w => w.includes('lines')));
+});

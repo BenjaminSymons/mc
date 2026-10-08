@@ -17,7 +17,21 @@ export function loadData(root = ROOT) {
     glossary: d('glossary'),
     groups: d('groups'),
     tracks: d('tracks'),
+    extras: d('extras'),
+    basemaps: loadBasemaps(root),
   };
+}
+
+// data/basemaps/<id>.json, built by scripts/basemaps.mjs. Keyed by id.
+export function loadBasemaps(root = ROOT) {
+  const dir = path.join(root, 'data', 'basemaps');
+  const maps = {};
+  if (!fs.existsSync(dir)) return maps;
+  for (const file of fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()) {
+    const m = readJson(path.join(dir, file));
+    maps[m.id] = m;
+  }
+  return maps;
 }
 
 // Chapter texts from scripts/split_chapters.py. text[n] is chapter n; text[0] is unused.

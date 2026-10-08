@@ -74,6 +74,23 @@ and group `labels`; `roles` and `notes` are a log, shown up to the selected chap
 - `groups.json`: `[{id, color, ch, labels: [{ch, title, desc}]}]`. Labels are gated like
   everything else, so a group can be introduced or renamed without giving anything away early.
 - `tracks.json`: source, as above.
+- `extras.json`: bonus figures, gated item by item like everything else.
+  ```
+  {id: x01…, ch, kind: map|plan|document|timeline, base? (maps), w?, h? (plans),
+   labels: [{ch, title, desc}],
+   items:  [{ch, type, …}]}
+  ```
+  Item types: `place` (`at` [lat, lon] on maps, `xy` on plans; `name`, `forms`, `note`, `pos`,
+  `approx`), `route` (`path`, `style`), `label` (area text), `shape` (plans only), `page`
+  (documents: `view`, `hand`, `lines`, `verbatim`), `event` (timelines: `date`, `when`,
+  `history`). A place noted again later repeats the same name and coordinates; the page draws
+  one pin and lists each note. Full field notes are at the top of the extras section of
+  `scripts/lib/checks.mjs`; the brief for writing them is `reference/extras-task.md`.
+- `basemaps/mNN.json`: base map outlines built by `node scripts/basemaps.mjs build <raw-dir>`
+  from Natural Earth and OpenStreetMap (`fetch <raw-dir>` downloads the raw data, which is not
+  committed). They carry no labels. City and harbour maps keep to what existed in the 1830s
+  (modern docks are cut out of the Marseilles coast and replaced by an approximate old shore).
+  Map ids are neutral so file names say nothing about where the story goes.
 
 Ids: people and groups first seen from chapter 21 use neutral ids (`p021`…, `g001`…).
 ## Validation
@@ -91,12 +108,18 @@ batch and exits non-zero on errors. `npm test` tests the validators themselves. 
    `names` entry that introduces it, unless a `grounding` override (with reason) says otherwise.
    Glossary forms must occur in the text by the entry's chapter.
 4. **Name leaks**: no text tagged chapter N (recaps, names, aliases, roles, notes, relation verbs,
-   glossary, group labels) contains a form the data reveals only after N. Matching ignores case,
+   glossary, group labels, extras) contains a form the data reveals only after N. A glossary form
+   counts as revealed from the first chapter whose text uses it, if that is before its entry. Matching ignores case,
    accents and apostrophe style.
 5. **Note grounding (warning)**: each person named in a note or recap tagged N (and the note's
    owner) is named in chapter N's text, or the note has `ungrounded`.
 6. **Titles**: titles match `index.json`; disc/track match `tracks.json`.
 7. **Style**: no em dashes, no straight quotes in data text.
+8. **Extras**: schema (neutral ids, known base maps, coordinates inside the map), gating (items
+   at or after the figure's chapter; something on show at its first chapter), grounding (each
+   `forms` string occurs in the text by the item's chapter; `verbatim` pages match their
+   chapter, ignoring quotes, wrapping and dash style, with ⋯ or a blank line between runs).
+   Extras text goes through the leak and style checks.
 
 Output is spoiler-safe by construction: chapter numbers, safe ids, field paths and counts only.
 A test feeds sentinel text through every field to prove it.
@@ -111,7 +134,9 @@ A test feeds sentinel text through every field to prove it.
    glossary terms) and the chapter file; it writes a proposal JSON. The main agent runs
    `node scripts/merge.mjs plan` to list the `NEW:` refs, writes a map (ids for new people,
    duplicates folded, walk-ons dropped, groups), runs `merge.mjs apply`, then validation, fixes,
-   `npm run build`, commits. New groups need a colour token in `app/style.css`.
+   extras for the batch (new pins, routes, dates and papers, following
+   `reference/extras-task.md`), `npm run build`, commits. New groups need a colour token in
+   `app/style.css`.
 3. Keep the data ahead of the listener but work in order; later batches depend on earlier gating.
 
 ## Writing style
@@ -143,4 +168,6 @@ if `docs/` is stale.
   no disc or track numbers anywhere (meaningless for the digital audiobook); recap plus collapsible earlier recaps; "This chapter only" filter; Hear button (speechSynthesis,
   fr-FR); per-card chapter log with current-chapter highlight; "New in chapter N" / "First
   mentioned" badges; earlier names; `sameAs` links; relations list with jump links; gated
-  glossary with per-chapter notes.
+  glossary with per-chapter notes; "Maps and papers" (extras), open by default when the chosen
+  chapter adds to them, with pins and legend rows for the current chapter highlighted, an
+  Enlarge toggle, switchable document versions, and a timeline grouped by year.

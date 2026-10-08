@@ -25,7 +25,8 @@ test('encoded payloads contain no readable data text', () => {
     ...data.chapters.flatMap(c => [c.title, c.recap]),
     ...data.people.flatMap(p => [...p.names.map(n => n.name), ...p.notes.map(n => n.text), ...p.roles.map(r => r.text)]),
     ...data.glossary.map(g => g.term),
-  ].filter(t => t.length >= 6);
+    ...data.extras.flatMap(x => [...x.labels.map(l => l.title), ...x.items.flatMap(i => [i.name, i.note, i.text, ...(i.lines ?? [])])]),
+  ].filter(t => typeof t === 'string' && t.length >= 6);
   const encoded = deltas.map(d => encodeChapter(d.ch, d)).join('\n');
   for (const t of texts) assert.ok(!encoded.includes(t));
   const m = JSON.stringify(manifest(data));
@@ -65,5 +66,28 @@ test('a later on-page appearance is not announced in an earlier payload', () => 
     const early = deltas[p.mentioned - 1].seen.find(s => s.id === p.id);
     assert.equal(early.how, 'mentioned');
     assert.ok(!JSON.stringify(deltas[p.mentioned - 1]).includes(`"ch":${p.ch}`));
+  }
+});
+
+test('extras arrive item by item, projected, without build-only fields', () => {
+  const total = field => deltas.reduce((n, d) => n + (d[field]?.length ?? 0), 0);
+  assert.equal(total('figs'), data.extras.length);
+  assert.equal(total('figItems'), data.extras.reduce((n, x) => n + x.items.length, 0));
+  for (const x of data.extras) {
+    assert.ok(deltas[x.ch - 1].figs.some(f => f.id === x.id), `figure ${x.id} at its chapter`);
+    x.items.forEach(it => assert.ok(deltas[it.ch - 1].figItems.some(i => i.fig === x.id)));
+  }
+  for (const d of deltas) {
+    for (const it of d.figItems ?? []) {
+      assert.ok(!('forms' in it) && !('verbatim' in it) && !('at' in it), 'build-only fields are dropped');
+    }
+  }
+  // Map coordinates are in map units, inside the frame.
+  for (const d of deltas) {
+    const figs = new Map(deltas.flatMap(e => e.figs ?? []).map(f => [f.id, f]));
+    for (const it of (d.figItems ?? []).filter(i => i.xy && figs.get(i.fig).kind === 'map')) {
+      const f = figs.get(it.fig);
+      assert.ok(it.xy[0] >= 0 && it.xy[0] <= f.w && it.xy[1] >= 0 && it.xy[1] <= f.h);
+    }
   }
 });

@@ -288,6 +288,209 @@ export function* taggedTexts(ctx) {
       if (typeof l?.desc === 'string') yield { where: `${w}.desc`, ch: l.ch, text: l.desc };
     }
   }
+  yield* extrasTexts(ctx);
+}
+
+// ---------------------------------------------------------------------------------------------
+// Extras (data/extras.json): maps, plans, documents and timelines, gated item by item.
+//
+//   {id, ch, kind, base?, w?, h?, labels: [{ch, title, desc}], items: [...]}
+//
+// Item types by kind:
+//   map, plan   place {ch, type, at | xy, name, forms, note?, pos?, approx?}
+//               route {ch, type, path, name, note?, style}
+//               label {ch, type, at | xy, text, forms, size?}
+//               shape {ch, type, shape, pts, style}            (plan only)
+//   document    page  {ch, type, view, hand, lines, note?, verbatim?}
+//   timeline    event {ch, type, date, when, text, history?}   when: YYYY, YYYY-MM or YYYY-MM-DD
+// Maps use [lat, lon]; plans use [x, y] in their own w x h units.
+
+const EXTRA_ID = /^x\d{2,3}$/;
+export const EXTRA_KINDS = {
+  map: ['place', 'route', 'label'],
+  plan: ['place', 'route', 'label', 'shape'],
+  document: ['page'],
+  timeline: ['event'],
+};
+export const LABEL_POS = ['n', 'ne', 'e', 'se', 's', 'sw', 'w', 'nw', 'c'];
+export const ROUTE_STYLES = ['sea', 'road', 'foot', 'swim', 'tunnel', 'plan'];
+export const SHAPE_STYLES = ['wall', 'room', 'water', 'rock', 'ground', 'path', 'furniture', 'window', 'cloth-yellow', 'cloth-white', 'cloth-red'];
+export const HANDS = ['script', 'left', 'print', 'faded', 'register'];
+
+const isPoint = v => Array.isArray(v) && v.length === 2 && v.every(n => typeof n === 'number' && Number.isFinite(n));
+const isPoints = v => Array.isArray(v) && v.length >= 2 && v.every(isPoint);
+Object.assign(TYPES, {
+  point: isPoint,
+  points: isPoints,
+  num: v => typeof v === 'number' && Number.isFinite(v),
+  pos: v => LABEL_POS.includes(v),
+  routeStyle: v => ROUTE_STYLES.includes(v),
+  shapeStyle: v => SHAPE_STYLES.includes(v),
+  hand: v => HANDS.includes(v),
+  shapeKind: v => ['rect', 'line', 'poly'].includes(v),
+  lines: v => Array.isArray(v) && v.length > 0 && v.every(s => typeof s === 'string') && v.some(s => s.trim()),
+  when: v => typeof v === 'string' && /^\d{4}(-\d{2}(-\d{2})?)?$/.test(v),
+});
+
+const ITEM_SPECS = {
+  place: { ch: 'ch', type: 'text', 'at?': 'point', 'xy?': 'point', name: 'text', forms: 'array', 'note?': 'text', 'pos?': 'pos', 'approx?': 'bool' },
+  route: { ch: 'ch', type: 'text', path: 'points', name: 'text', 'note?': 'text', style: 'routeStyle' },
+  label: { ch: 'ch', type: 'text', 'at?': 'point', 'xy?': 'point', text: 'text', forms: 'array', 'size?': 'text' },
+  shape: { ch: 'ch', type: 'text', shape: 'shapeKind', pts: 'points', style: 'shapeStyle' },
+  page: { ch: 'ch', type: 'text', view: 'text', hand: 'hand', lines: 'lines', 'note?': 'text', 'verbatim?': 'bool' },
+  event: { ch: 'ch', type: 'text', date: 'text', when: 'when', text: 'text', 'history?': 'bool' },
+};
+
+const extrasList = ctx => (Array.isArray(ctx.data.extras) ? ctx.data.extras : []);
+const extraPath = (x, i) => (typeof x?.id === 'string' && EXTRA_ID.test(x.id) ? `extras.${x.id}` : `extras[${i}]`);
+
+// Inline marks in document lines: ⟦restored text⟧ and ⟪struck-out text⟫. Stripped for checking.
+export const stripMarks = s => s.replace(/[⟦⟧⟪⟫]/g, '');
+
+function* extrasTexts(ctx) {
+  for (const [i, x] of extrasList(ctx).entries()) {
+    if (!x) continue;
+    const base = extraPath(x, i);
+    for (const [k, l] of (Array.isArray(x.labels) ? x.labels : []).entries()) {
+      if (typeof l?.title === 'string') yield { where: `${base}.labels[${k}].title`, ch: l.ch, text: l.title };
+      if (typeof l?.desc === 'string') yield { where: `${base}.labels[${k}].desc`, ch: l.ch, text: l.desc };
+    }
+    for (const [k, it] of (Array.isArray(x.items) ? x.items : []).entries()) {
+      if (!it) continue;
+      const w = `${base}.items[${k}]`;
+      for (const field of ['name', 'note', 'text', 'date', 'view']) {
+        if (typeof it[field] === 'string') yield { where: `${w}.${field}`, ch: it.ch, text: it[field] };
+      }
+      if (Array.isArray(it.lines)) {
+        const text = it.lines.filter(l => typeof l === 'string').map(stripMarks).join('\n');
+        yield { where: `${w}.lines`, ch: it.ch, text };
+      }
+    }
+  }
+}
+
+function checkExtrasSchema(ctx, r) {
+  if (ctx.data.extras === undefined) return;
+  if (!Array.isArray(ctx.data.extras)) {
+    r.error('schema', 'extras', 'should be an array');
+    return;
+  }
+  const seen = new Set();
+  extrasList(ctx).forEach((x, i) => {
+    const where = extraPath(x, i);
+    const ok = shape(r, where, x, {
+      id: 'text', ch: 'ch', kind: 'text', 'base?': 'text', 'w?': 'num', 'h?': 'num', labels: 'array', items: 'array',
+    });
+    if (!ok) return;
+    if (!EXTRA_ID.test(x.id)) r.error('schema', `extras[${i}]`, 'id must be neutral (x01...)');
+    if (seen.has(x.id)) r.error('schema', where, 'duplicate id');
+    seen.add(x.id);
+    const types = EXTRA_KINDS[x.kind];
+    if (!types) {
+      r.error('schema', where, 'unknown kind');
+      return;
+    }
+    let bounds = null; // {inside([a, b]) -> bool}
+    if (x.kind === 'map') {
+      const m = ctx.data.basemaps?.[x.base];
+      if (!m) r.error('schema', where, 'unknown base map');
+      else {
+        const [w, s, e, n] = m.bbox;
+        bounds = ([lat, lon]) => lat >= s && lat <= n && lon >= w && lon <= e;
+      }
+      if (x.w !== undefined || x.h !== undefined) r.error('schema', where, 'a map takes its size from the base map');
+    } else if (x.kind === 'plan') {
+      if (x.w === undefined || x.h === undefined) r.error('schema', where, 'a plan needs "w" and "h"');
+      else bounds = ([px, py]) => px >= 0 && px <= x.w && py >= 0 && py <= x.h;
+      if (x.base !== undefined) r.error('schema', where, 'only maps have a base map');
+    } else if (x.base !== undefined || x.w !== undefined || x.h !== undefined) {
+      r.error('schema', where, `a ${x.kind} has no base map or size`);
+    }
+
+    eachShape(r, `${where}.labels`, x.labels, { ch: 'ch', title: 'text', desc: 'string' });
+    nonDecreasing(r, `${where}.labels`, x.labels, true);
+    if (!x.labels.length) r.error('schema', `${where}.labels`, 'needs at least one label');
+    if (!x.items.length) r.error('schema', `${where}.items`, 'needs at least one item');
+    nonDecreasing(r, `${where}.items`, x.items);
+
+    x.items.forEach((it, k) => {
+      const w = `${where}.items[${k}]`;
+      if (!it || typeof it !== 'object' || !types.includes(it.type)) {
+        r.error('schema', w, `type must be one of: ${types.join(', ')}`);
+        return;
+      }
+      if (!shape(r, w, it, ITEM_SPECS[it.type])) return;
+      const coord = x.kind === 'map' ? 'at' : 'xy';
+      const other = x.kind === 'map' ? 'xy' : 'at';
+      if (it.type === 'place' || it.type === 'label') {
+        if (it[other] !== undefined) r.error('schema', w, `use "${coord}" on a ${x.kind}`);
+        if (it[coord] === undefined) r.error('schema', w, `missing field "${coord}"`);
+      }
+      if (it.forms && !it.forms.every(s => typeof s === 'string' && s.trim())) r.error('schema', `${w}.forms`, 'should be texts');
+      if (bounds) {
+        const pts = it.type === 'route' ? it.path : it.type === 'shape' ? it.pts : [it[coord]];
+        if (pts.some(p => isPoint(p) && !bounds(p))) r.error('schema', w, 'outside the map');
+      }
+      if (it.type === 'shape' && it.shape === 'rect' && it.pts.length !== 2) r.error('schema', w, 'a rect takes two corner points');
+    });
+  });
+}
+
+function checkExtrasGating(ctx, r) {
+  extrasList(ctx).forEach((x, i) => {
+    if (!x || !Number.isInteger(x.ch)) return;
+    const where = extraPath(x, i);
+    const l0 = Array.isArray(x.labels) ? x.labels[0] : null;
+    if (Number.isInteger(l0?.ch) && l0.ch !== x.ch) r.error('gating', at(`${where}.labels[0]`, l0.ch), `first label must be at ch ${x.ch}`);
+    (Array.isArray(x.items) ? x.items : []).forEach((it, k) => {
+      if (Number.isInteger(it?.ch) && it.ch < x.ch) r.error('gating', at(`${where}.items[${k}]`, it.ch), `before the extra is shown (ch ${x.ch})`);
+    });
+    // Something must be on show from the first chapter.
+    if (Array.isArray(x.items) && !x.items.some(it => it?.ch === x.ch)) r.error('gating', at(where, x.ch), 'no item at the first chapter');
+  });
+}
+
+// Place names occur in the text by the item's chapter; quoted pages occur in that chapter.
+export const GAP = '⋯';
+export const foldQuote = s =>
+  fold(stripMarks(s))
+    .replace(/…/g, '...')
+    .replace(/[“”"]/g, '')
+    .replace(/\s*[—–]\s*|\s+-\s+/g, ' - ')
+    .replace(/_/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+function checkExtrasGrounding(ctx, r) {
+  const { source } = ctx;
+  extrasList(ctx).forEach((x, i) => {
+    const where = extraPath(x, i);
+    (Array.isArray(x?.items) ? x.items : []).forEach((it, k) => {
+      if (!it || !Number.isInteger(it.ch)) return;
+      const w = at(`${where}.items[${k}]`, it.ch);
+      for (const [j, form] of (Array.isArray(it.forms) ? it.forms : []).entries()) {
+        if (typeof form !== 'string') continue;
+        const first = source.firstChapter(form);
+        if (first === null) r.error('grounding', `${w}.forms[${j}]`, 'form does not occur in the source');
+        else if (first > it.ch) r.error('grounding', `${w}.forms[${j}]`, `shown before the text uses it (text: ch ${first})`);
+      }
+      if (it.type === 'page' && it.verbatim && Array.isArray(it.lines) && source.folded) {
+        const want = it.lines.map(l => (l.trim() ? foldQuote(l) : GAP)).join(' ');
+        const have = foldQuote(source.folded[it.ch] ?? '');
+        // Every run of words between gap marks (⋯, text left out) or blank lines (narration between
+        // parts of the paper) must occur in the chapter, in order. Quote marks are ignored.
+        let from = 0;
+        for (const run of want.split(GAP).map(s => s.trim()).filter(Boolean)) {
+          const hit = have.indexOf(run, from);
+          if (hit < 0) {
+            r.error('grounding', `${w}.lines`, 'quoted text does not match the chapter');
+            break;
+          }
+          from = hit + run.length;
+        }
+      }
+    });
+  });
 }
 
 // Every name form, with the chapter the data reveals it and who it belongs to.
@@ -306,8 +509,11 @@ function formRegistry(ctx) {
       for (const form of Array.isArray(n?.forms) ? n.forms : []) add(form, n.ch, p.id);
     }
   }
+  // A place or term is no secret once the text has used it, even if its glossary entry comes later.
   for (const g of ctx.data.glossary ?? []) {
-    for (const form of Array.isArray(g?.forms) ? g.forms : []) add(form, g.ch, null);
+    for (const form of Array.isArray(g?.forms) ? g.forms : []) {
+      add(form, Math.min(g.ch, ctx.source?.firstChapter?.(form) ?? Infinity), null);
+    }
   }
   return forms;
 }
@@ -563,7 +769,10 @@ export function checkStyle(ctx, r) {
 
 // ---------------------------------------------------------------------------------------------
 
-export const CHECKS = [checkSchema, checkGating, checkGrounding, checkLeaks, checkNoteGrounding, checkTitles, checkStyle];
+export const CHECKS = [
+  checkSchema, checkExtrasSchema, checkGating, checkExtrasGating, checkGrounding, checkExtrasGrounding,
+  checkLeaks, checkNoteGrounding, checkTitles, checkStyle,
+];
 
 // source: { index, text: SourceIndex-compatible } — see validate.mjs.
 export function validate(data, source) {
