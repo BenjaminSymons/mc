@@ -106,5 +106,37 @@
    {"ch": 31, "title": "Monte Cristo", "desc": "The host of the island and his household."},
    {"ch": 34, "title": "The Count of Monte Cristo", "desc": "The count and his household."}
   ]
+ },
+ {
+  "id": "g009",
+  "color": "var(--g009)",
+  "ch": 45,
+  "labels": [
+   {"ch": 45, "title": "Bertuccio’s story", "desc": "The steward’s family in Corsica and the people in his tale."}
+  ]
+ },
+ {
+  "id": "g010",
+  "color": "var(--g010)",
+  "ch": 47,
+  "labels": [
+   {"ch": 47, "title": "The Danglars household", "desc": "The banker’s wife and family at home in the Chaussée d’Antin."}
+  ]
+ },
+ {
+  "id": "g011",
+  "color": "var(--g011)",
+  "ch": 55,
+  "labels": [
+   {"ch": 55, "title": "The Cavalcanti", "desc": "An Italian major and his son, newly come to Paris."}
+  ]
+ },
+ {
+  "id": "g012",
+  "color": "var(--g012)",
+  "ch": 77,
+  "labels": [
+   {"ch": 77, "title": "Haydée’s story", "desc": "Ali Tepelini’s household at Yanina and the people in Haydée’s tale."}
+  ]
  }
 ]

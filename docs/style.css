@@ -1,7 +1,7 @@
 :root{
   --bg:#E8EDEF; --paper:#F8FAFA; --ink:#16222E; --muted:#56636F; --rule:#C8D2D7;
   --circle:#256582; --plot:#8C2F2B; --law:#4F4788; --prison:#72592B; --off:#6E767D;
-  --g001:#2F6F5E; --g002:#9A5B1F; --g003:#7A3E6E; --g004:#5B6B2A; --g005:#3B6BB0; --g006:#B0305A; --g007:#8C6A00; --g008:#2B2B2B;
+  --g001:#2F6F5E; --g002:#9A5B1F; --g003:#7A3E6E; --g004:#5B6B2A; --g005:#3B6BB0; --g006:#B0305A; --g007:#8C6A00; --g008:#2B2B2B; --g009:#1F7A8C; --g010:#8E3B9E; --g011:#4D7A2A; --g012:#B3541E;
   --sea:#D3E2E8; --land:#EEE7D3; --coast:#9C8B66; --river:#6F9BB0; --street:#CFC2A4; --wallc:#8A5A44; --now:#8C2F2B; --sheet:#F3EAD4; --sheetink:#3A2D1C;
   --display:"IM Fell English", "Iowan Old Style", Georgia, serif;
   --body:"Alegreya Sans", "Segoe UI", system-ui, sans-serif;
@@ -13,14 +13,14 @@
   :root:not([data-theme="light"]){
     --bg:#0D1720; --paper:#14212D; --ink:#E4EAEE; --muted:#9AA8B3; --rule:#2A3A49;
     --circle:#6DB2D1; --plot:#DE7A71; --law:#A99FE2; --prison:#D2B478; --off:#9BA4AB;
-    --g001:#7FC8B2; --g002:#E0A868; --g003:#D08BC2; --g004:#B3C46A; --g005:#8FB4F0; --g006:#F28CB0; --g007:#E6C45A; --g008:#CFCFCF;
+    --g001:#7FC8B2; --g002:#E0A868; --g003:#D08BC2; --g004:#B3C46A; --g005:#8FB4F0; --g006:#F28CB0; --g007:#E6C45A; --g008:#CFCFCF; --g009:#79C7D6; --g010:#D49AE0; --g011:#A6D47E; --g012:#F0A070;
     --sea:#122638; --land:#25313B; --coast:#61717E; --river:#4F86A0; --street:#3D4C58; --wallc:#C48E73; --now:#E68A80; --sheet:#2C2822; --sheetink:#EADFC8;
   }
 }
 :root[data-theme="dark"]{
   --bg:#0D1720; --paper:#14212D; --ink:#E4EAEE; --muted:#9AA8B3; --rule:#2A3A49;
   --circle:#6DB2D1; --plot:#DE7A71; --law:#A99FE2; --prison:#D2B478; --off:#9BA4AB;
-    --g001:#7FC8B2; --g002:#E0A868; --g003:#D08BC2; --g004:#B3C46A; --g005:#8FB4F0; --g006:#F28CB0; --g007:#E6C45A; --g008:#CFCFCF;
+    --g001:#7FC8B2; --g002:#E0A868; --g003:#D08BC2; --g004:#B3C46A; --g005:#8FB4F0; --g006:#F28CB0; --g007:#E6C45A; --g008:#CFCFCF; --g009:#79C7D6; --g010:#D49AE0; --g011:#A6D47E; --g012:#F0A070;
     --sea:#122638; --land:#25313B; --coast:#61717E; --river:#4F86A0; --street:#3D4C58; --wallc:#C48E73; --now:#E68A80; --sheet:#2C2822; --sheetink:#EADFC8;
 }
 *,*::before,*::after{box-sizing:inherit}
