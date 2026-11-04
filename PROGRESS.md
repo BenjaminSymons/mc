@@ -1,6 +1,6 @@
 # Listening progress
 
-Chapter reached: 24  <!-- update this as you listen; Claude must not discuss anything after it -->
+Chapter reached: 45  <!-- update this as you listen; Claude must not discuss anything after it -->
 
 ## Data status
 

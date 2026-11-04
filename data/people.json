@@ -15,7 +15,8 @@
    {"ch": 21, "text": "Escaped from the Château d’If; sailor on a Genoese tartan"},
    {"ch": 22, "text": "Sailor aboard the smuggler La Jeune Amélie"},
    {"ch": 24, "text": "Master of the Spada treasure"},
-   {"ch": 25, "text": "Rich traveller with an English passport as Lord Wilmore"}
+   {"ch": 25, "text": "Rich traveller with an English passport as Lord Wilmore"},
+   {"ch": 28, "text": "Escaped prisoner, secretly rich, officially dead"}
   ],
   "notes": [
    {"ch": 1, "text": "Brings the Pharaon home after the captain’s death. On the dying captain’s orders he stopped at Elba, gave a packet to Marshal Bertrand and spoke with the emperor; Morrel means to make him captain."},
@@ -57,6 +58,7 @@
   "groups": [{"ch": 2, "group": "circle"}],
   "roles": [
    {"ch": 2, "text": "Edmond’s father"},
+   {"ch": 13, "text": "Edmond’s father, now dead"},
    {"ch": 27, "text": "Edmond’s father, dead of hunger"}
   ],
   "notes": [
@@ -119,6 +121,7 @@
    {"ch": 1, "text": "Shipowner; part-owner of the Pharaon"},
    {"ch": 27, "text": "Shipowner on the edge of ruin"},
    {"ch": 29, "text": "Shipowner facing ruin after the loss of the Pharaon"},
+   {"ch": 30, "text": "Shipowner of Marseilles, saved from ruin"},
    {"ch": 50, "text": "Late shipowner of Marseilles"}
   ],
   "notes": [
@@ -363,6 +366,7 @@
   "roles": [
    {"ch": 6, "text": "Villefort’s fiancée"},
    {"ch": 13, "text": "Villefort’s wife"},
+   {"ch": 43, "text": "Villefort’s late wife"},
    {"ch": 48, "text": "Villefort’s first wife, mother of Valentine"}
   ],
   "notes": [
@@ -534,7 +538,10 @@
    {"ch": 10, "name": "Baron Dandré", "say": "ba-ROHN dahn-DRAY", "fr": "Baron Dandré", "alias": ["dandray", "dondray", "minister", "police"], "forms": ["Dandré"]}
   ],
   "groups": [{"ch": 10, "group": "law"}],
-  "roles": [{"ch": 10, "text": "Minister of police"}],
+  "roles": [
+   {"ch": 10, "text": "Minister of police"},
+   {"ch": 11, "text": "Minister of police, his career ended"}
+  ],
   "notes": [
    {"ch": 10, "text": "Assures the king that Napoleon is bored, ill and failing on Elba. Returns at the end of the chapter pale and trembling."},
    {"ch": 11, "text": "Brings news of Napoleon’s landing, learned only by telegraph, and is scorned by the king. Reports that General Quesnel was murdered; Villefort’s tact earns his gratitude, but his career is over."}
@@ -547,7 +554,10 @@
    {"ch": 14, "name": "Abbé Faria", "say": "ab-BAY fa-REE-ah", "fr": "Abbé Faria", "alias": ["abbe", "abbey", "farea", "fareea", "priest", "mad"], "forms": ["Faria"]}
   ],
   "groups": [{"ch": 14, "group": "prison"}],
-  "roles": [{"ch": 14, "text": "Prisoner No. 27, an Italian priest held since 1811"}],
+  "roles": [
+   {"ch": 14, "text": "Prisoner No. 27, an Italian priest held since 1811"},
+   {"ch": 19, "text": "Italian priest, Edmond’s teacher in prison; now dead"}
+  ],
   "notes": [
    {"ch": 14, "text": "Born in Rome and for twenty years secretary to a Cardinal Spada; arrested in 1811. Thought mad because he offers the government millions for his freedom, more each year."},
    {"ch": 15, "text": "Tunnelling towards the sea, he took the wrong angle and reached Edmond’s cell instead. Gives his identity only as No. 27.", "ungrounded": "Called only No. 27 in this chapter; ch 14 showed that No. 27 is Faria."},
@@ -594,7 +604,7 @@
   "groups": [{"ch": 14, "group": "prison"}],
   "roles": [
    {"ch": 14, "text": "Inspector-general of prisons"},
-   {"ch": 28, "text": "Inspector of prisons, Morrel’s largest creditor"},
+   {"ch": 28, "text": "Inspector of prisons at Marseilles"},
    {"ch": 69, "text": "Senior police official, once inspector of prisons"}
   ],
   "notes": [
@@ -657,7 +667,7 @@
   "roles": [
    {"ch": 1, "text": "The exiled emperor, on Elba"},
    {"ch": 11, "text": "Landed in France, marching on Paris"},
-   {"ch": 13, "text": "Emperor again, for the Hundred Days"}
+   {"ch": 13, "text": "Emperor for the Hundred Days, beaten at Waterloo"}
   ],
   "notes": [
    {"ch": 1, "text": "Called only “the emperor” in this chapter. On Elba he questioned Edmond about the Pharaon and remembered a Morrel who served in his regiment."},
@@ -878,8 +888,8 @@
   ],
   "groups": [{"ch": 26, "group": "g003"}],
   "roles": [
-   {"ch": 26, "text": "A priest with an Italian accent, riding alone"},
-   {"ch": 45, "text": "Italian priest; recommended Bertuccio to the count"}
+   {"ch": 26, "text": "Priest who says he executed Edmond Dantès’s will"},
+   {"ch": 45, "text": "Italian abbé who brought the diamond; Bertuccio’s confessor"}
   ],
   "notes": [
    {"ch": 26, "text": "Arrives at the inn on horseback, dressed in black. Says he attended Edmond Dantès on his deathbed and is executor of his will: a diamond worth fifty thousand francs to be sold and shared among Edmond’s father, Mercédès, Caderousse, Danglars and Fernand. He questions Caderousse closely and watches his every reaction.", "ungrounded": "called only the priest, the abbé, the traveller or the stranger"},
@@ -993,7 +1003,8 @@
   "roles": [
    {"ch": 27, "text": "Son of Fernand and Mercédès"},
    {"ch": 31, "text": "Young Parisian viscount travelling in Italy"},
-   {"ch": 39, "text": "Viscount, living in his own pavilion in the Rue du Helder"}
+   {"ch": 39, "text": "Viscount, son of the Count and Countess of Morcerf"},
+   {"ch": 40, "text": "Viscount de Morcerf, meant to marry Eugénie Danglars"}
   ],
   "notes": [
    {"ch": 27, "text": "Caderousse saw Mercédès at Perpignan during the Spanish war seeing to the education of her son, little Albert."},
@@ -1316,7 +1327,7 @@
   "groups": [{"ch": 31, "group": "g008"}],
   "roles": [
    {"ch": 31, "text": "Sinbad’s mute Nubian servant"},
-   {"ch": 37, "text": "The count’s mute servant, who drives his carriage"},
+   {"ch": 37, "text": "The count’s mute Nubian servant"},
    {"ch": 47, "text": "The count’s Nubian slave"},
    {"ch": 48, "text": "The count’s Nubian servant"}
   ],
@@ -1444,7 +1455,7 @@
   "roles": [
    {"ch": 33, "text": "A name Franz has heard in Rome"},
    {"ch": 34, "text": "Rich nobleman lodging on the same floor as Franz and Albert"},
-   {"ch": 40, "text": "Wealthy traveller with a purchased Tuscan title"}
+   {"ch": 40, "text": "Mysterious, immensely rich nobleman newly arrived in Paris"}
   ],
   "notes": [
    {"ch": 33, "text": "Not on the page. Franz recalls that this name, heard the previous evening, stirred him as the name Sinbad the Sailor does now."},
@@ -1840,7 +1851,7 @@
   "groups": [{"ch": 44, "group": "off"}],
   "roles": [
    {"ch": 44, "text": "Bertuccio’s elder brother, a Corsican lieutenant"},
-   {"ch": 45, "text": "Bertuccio’s brother"}
+   {"ch": 45, "text": "Bertuccio’s elder brother, murdered at Nîmes in 1815"}
   ],
   "notes": [
    {"ch": 44, "text": "Lieutenant in a Corsican regiment of the emperor, wounded at Waterloo; murdered at Nîmes in 1815 on his way home from the army of the Loire."},
