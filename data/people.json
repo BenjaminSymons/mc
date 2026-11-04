@@ -367,7 +367,7 @@
    {"ch": 6, "text": "Villefort’s fiancée"},
    {"ch": 13, "text": "Villefort’s wife"},
    {"ch": 43, "text": "Villefort’s late wife"},
-   {"ch": 48, "text": "Villefort’s first wife, mother of Valentine"}
+   {"ch": 48, "text": "Villefort’s late first wife, mother of Valentine"}
   ],
   "notes": [
    {"ch": 6, "text": "Uneasy at the table talk of trials and executions. Villefort has promised to show mercy to those she pleads for, and she asks him to be lenient with his prisoner."},
@@ -715,7 +715,8 @@
   "groups": [{"ch": 11, "group": "off"}],
   "roles": [
    {"ch": 11, "text": "A general, thought murdered"},
-   {"ch": 60, "text": "Franz’s father, made a baron by Charles X"}
+   {"ch": 60, "text": "Franz’s father, a general murdered in 1815"},
+   {"ch": 75, "text": "Franz’s father, killed in a duel in 1815"}
   ],
   "notes": [
    {"ch": 11, "text": "Disappeared after leaving a Bonapartist club, having agreed to meet an unknown man in the Rue Saint-Jacques. His death was first thought suicide; the police now say murder."},
@@ -889,7 +890,8 @@
   "groups": [{"ch": 26, "group": "g003"}],
   "roles": [
    {"ch": 26, "text": "Priest who says he executed Edmond Dantès’s will"},
-   {"ch": 45, "text": "Italian abbé who brought the diamond; Bertuccio’s confessor"}
+   {"ch": 45, "text": "Italian abbé who brought the diamond; Bertuccio’s confessor"},
+   {"ch": 66, "text": "Italian abbé in Paris, the count’s friend"}
   ],
   "notes": [
    {"ch": 26, "text": "Arrives at the inn on horseback, dressed in black. Says he attended Edmond Dantès on his deathbed and is executor of his will: a diamond worth fifty thousand francs to be sold and shared among Edmond’s father, Mercédès, Caderousse, Danglars and Fernand. He questions Caderousse closely and watches his every reaction.", "ungrounded": "called only the priest, the abbé, the traveller or the stranger"},
@@ -962,7 +964,8 @@
   "roles": [
    {"ch": 27, "text": "Morrel’s son, a lieutenant in the army"},
    {"ch": 30, "text": "Morrel’s son, a sub-lieutenant in the 53rd of the line"},
-   {"ch": 40, "text": "Captain of Spahis, decorated with the Legion of Honour"}
+   {"ch": 40, "text": "Captain of Spahis, decorated with the Legion of Honour"},
+   {"ch": 51, "text": "Captain of Spahis, secretly in love with Valentine"}
   ],
   "notes": [
    {"ch": 27, "text": "A lieutenant in the army, mentioned among the family whose existence deepens Morrel’s sorrows.", "ungrounded": "called only his son"},
@@ -1123,7 +1126,8 @@
   "groups": [{"ch": 28, "group": "g003"}],
   "roles": [
    {"ch": 28, "text": "Chief clerk of Thomson & French of Rome"},
-   {"ch": 29, "text": "Confidential clerk of Thomson & French of Rome"}
+   {"ch": 29, "text": "Confidential clerk of Thomson & French of Rome"},
+   {"ch": 50, "text": "Stranger the Morrels believe saved their house"}
   ],
   "notes": [
    {"ch": 28, "text": "A man of about thirty with an English accent, calling on the mayor and on M. de Boville about Morrel’s debts. He buys Boville’s 200,000-franc claim at full value in bank-notes and asks only to see the prison registers on the Abbé Faria, who he says educated him at Rome. Left to read, he studies the file on Edmond Dantès and quietly pockets the accusation.", "ungrounded": "called only the Englishman, chief clerk of Thomson & French"},
@@ -1144,7 +1148,7 @@
   "roles": [
    {"ch": 29, "text": "Clerk at Morrel & Son, in love with Julie"},
    {"ch": 40, "text": "Maximilian’s brother-in-law, husband of Julie"},
-   {"ch": 50, "text": "Former merchant, retired with a modest fortune"}
+   {"ch": 50, "text": "Julie’s husband, a merchant retired on a modest fortune"}
   ],
   "notes": [
    {"ch": 29, "text": "A young man of twenty-three or twenty-four, one of only two clerks left, who stays on for love of Morrel’s daughter. He receives the stranger, watches for ships from the belvedere, and leads Penelon in to tell his story."},
@@ -1228,8 +1232,8 @@
   "groups": [{"ch": 31, "group": "g005"}],
   "roles": [
    {"ch": 31, "text": "Young Parisian baron, three or four years in Italy"},
-   {"ch": 58, "text": "Valentine’s intended husband"},
-   {"ch": 78, "text": "Valentine’s former intended husband"}
+   {"ch": 51, "text": "Young baron, engaged to Valentine"},
+   {"ch": 76, "text": "Young baron who has broken off his engagement to Valentine"}
   ],
   "notes": [
    {"ch": 31, "text": "Leaves Albert at Florence and sails from Leghorn to shoot on Elba and Pianosa; at Gaetano’s suggestion he lands on Monte Cristo, accepts a blindfold and sups in the hidden cavern of the man who calls himself Sinbad the Sailor. Gives his own name as Aladdin, eats the hashish he is offered and falls into a dream."},
@@ -1893,7 +1897,7 @@
   "roles": [
    {"ch": 44, "text": "Foundling raised by Assunta in Corsica"},
    {"ch": 45, "text": "Bertuccio’s adopted son, vanished from Rogliano"},
-   {"ch": 64, "text": "Now passing as Andrea Cavalcanti"}
+   {"ch": 64, "text": "Bertuccio’s adopted son, now passing as Andrea Cavalcanti"}
   ],
   "notes": [
    {"ch": 44, "text": "The new-born boy Villefort buried in a box at Auteuil, revived by Bertuccio and wrapped in linen marked H and N under a baron’s coronet. Raised in Rogliano, he steals, scorns Bertuccio as not his father and, at twelve, refuses to go to sea."},
@@ -2108,7 +2112,10 @@
    {"ch": 49, "name": "Haydée’s father", "say": "", "fr": "", "alias": ["father", "haydee father"], "forms": []}
   ],
   "groups": [{"ch": 49, "group": "off"}],
-  "roles": [{"ch": 49, "text": "Haydée’s illustrious late father"}],
+  "roles": [
+   {"ch": 49, "text": "Haydée’s illustrious late father"},
+   {"ch": 77, "text": "Ali Tepelini, Pasha of Yanina, Haydée’s father"}
+  ],
   "notes": [
    {"ch": 49, "text": "Dead. Haydée remembers him with a long white beard, sixty years old; he called her his joy. The count asks her never to speak his name.", "ungrounded": "called only Haydée’s illustrious father"},
    {"ch": 53, "text": "Not on the page. Haydée says the Comte de Morcerf sold him to the Turks.", "ungrounded": "called only Haydée’s father"},
@@ -2186,7 +2193,7 @@
    {"ch": 54, "text": "Italian nobleman from Lucca, expected in Paris"},
    {"ch": 55, "text": "Italian ex-major from Lucca, sent by the Abbé Busoni"},
    {"ch": 56, "text": "Major from Lucca, posing as Andrea’s father"},
-   {"ch": 76, "text": "Back at the gaming-tables of Lucca"}
+   {"ch": 76, "text": "Hired to play Andrea’s father, now back in Lucca"}
   ],
   "notes": [
    {"ch": 54, "text": "Expected at the count’s that evening with his son. The count calls him an Italian noble of ancient family, met at Florence, Bologna and Lucca, who passed through Paris on the way to Moscow under the Empire."},
@@ -2217,6 +2224,7 @@
    {"ch": 54, "text": "Major Cavalcanti’s son, new to Paris"},
    {"ch": 55, "text": "Son the major is said to have lost"},
    {"ch": 56, "text": "Young man presented as Count Andrea Cavalcanti"},
+   {"ch": 64, "text": "Calls himself Andrea Cavalcanti; once Benedetto"},
    {"ch": 76, "text": "Rising in Paris society, courting Eugénie Danglars"}
   ],
   "notes": [
@@ -2282,7 +2290,7 @@
   "roles": [
    {"ch": 58, "text": "Noirtier’s servant of twenty-five years"},
    {"ch": 59, "text": "Noirtier’s old servant"},
-   {"ch": 80, "text": "Noirtier’s old servant, poisoned"}
+   {"ch": 79, "text": "Noirtier’s old servant, dead of poison"}
   ],
   "notes": [
    {"ch": 58, "text": "Noirtier’s faithful old servant, who understands his looks and acknowledges no master but him. He overrides Villefort and goes himself to fetch a notary."},
@@ -2397,8 +2405,9 @@
    {"ch": 74, "group": "law"}
   ],
   "roles": [
+   {"ch": 59, "text": "Notary to the Villefort family"},
    {"ch": 73, "text": "Notary drawing up Valentine’s marriage contract"},
-   {"ch": 74, "text": "Notary of the Place Beauveau"}
+   {"ch": 74, "text": "Villefort family notary, of the Place Beauveau"}
   ],
   "notes": [
    {"ch": 59, "text": "Not on the page. The family notary, who is given Noirtier’s sealed will to keep."},
