@@ -136,6 +136,10 @@ for (const p of proposals) {
       person.mentioned = person.offSince;
       person.ch = ch;
       delete person.offSince;
+    } else if (x.onPage && person.ch < ch && person.groups.every(g => g.group === 'off')) {
+      // Same, for someone merged in an earlier run: only ever in the offstage group.
+      person.mentioned ??= person.ch;
+      person.ch = ch;
     }
     if (x.name && (!person.names.length || (map.names[id] ?? []).includes(ch))) {
       const prev = last(person.names);

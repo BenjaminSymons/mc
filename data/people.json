@@ -16,7 +16,8 @@
    {"ch": 22, "text": "Sailor aboard the smuggler La Jeune Amélie"},
    {"ch": 24, "text": "Master of the Spada treasure"},
    {"ch": 25, "text": "Rich traveller with an English passport as Lord Wilmore"},
-   {"ch": 28, "text": "Escaped prisoner, secretly rich, officially dead"}
+   {"ch": 28, "text": "Escaped prisoner, secretly rich, officially dead"},
+   {"ch": 89, "text": "Now living as the Count of Monte Cristo"}
   ],
   "notes": [
    {"ch": 1, "text": "Brings the Pharaon home after the captain’s death. On the dying captain’s orders he stopped at Elba, gave a packet to Marshal Bertrand and spoke with the emperor; Morrel means to make him captain."},
@@ -43,7 +44,18 @@
    {"ch": 27, "text": "Caderousse believes him dead. His father’s last message was for him: that he died blessing him."},
    {"ch": 28, "text": "Boville tells the Englishman that the dangerous Bonapartist prisoner Edmond Dantès tunnelled to Faria, took the dead man’s place in the sack and was thrown into the sea with a thirty-six-pound ball; a mortuary deposition records him as dead. His file holds the accusation, his examination, Morrel’s petition and a note in Villefort’s hand ordering strict solitary confinement."},
    {"ch": 44, "text": "In La Carconte’s account he is a sailor friend of Caderousse who died and left them the diamond."},
-   {"ch": 50, "text": "Named in Monsieur Morrel’s dying words as the lost friend he believed had saved his family."}
+   {"ch": 50, "text": "Named in Monsieur Morrel’s dying words as the lost friend he believed had saved his family."},
+   {"ch": 82, "text": "Not on the page. Caderousse says an Englishman, Lord Wilmore, freed him and Benedetto from the galleys for Benedetto’s sake by giving them a file; the abbé says he knows him."},
+   {"ch": 83, "text": "Not on the page. Recalled as the Englishman who visited Toulon vowing to rescue two men from infamy and chose Caderousse and his companion; Caderousse names him Lord Wilmore."},
+   {"ch": 89, "text": "Arrested on Danglars’s letter the day before his wedding, he spent fourteen years in a dungeon of the Château d’If, renewing his vow of vengeance each day, and learned only on leaving that Mercédès had married Fernand and that his father had died of hunger."},
+   {"ch": 92, "text": "Seeing the count in a sailor’s jacket and hat, the Count of Morcerf recognises him at last and cries out the name Edmond Dantès."},
+   {"ch": 96, "text": "Not on the page. The count names Lord Wilmore as one of the two friends who introduced Andrea to him."},
+   {"ch": 105, "text": "Tells Maximilian that he is the Edmond Dantès who nursed him on his knees as a child, but stops him from speaking the name to his family. He says he too once wished to die, when he refused food in prison."},
+   {"ch": 106, "text": "Not on the page. Albert says his mother will be at rest once in M. Dantès’ house at Marseilles."},
+   {"ch": 111, "text": "Declares himself Edmond Dantès to Villefort: the man he condemned to the dungeons of the Château d’If, whose father he killed and whom he robbed of liberty and love. Villefort first heard his voice at Marseilles, twenty-three years ago, on the day of his marriage to Mademoiselle de Saint-Méran."},
+   {"ch": 112, "text": "Mercédès calls the count Edmond throughout their meeting, and says she alone recognised him."},
+   {"ch": 113, "text": "In his old dungeon he finds the stone he sat on, the mark of his blood, the figures by which he reckoned his father’s and Mercédès’s ages, and his prayer on the wall: “Oh, God, preserve my memory!” He tells the concierge he has been a sailor."},
+   {"ch": 117, "text": "Signs his farewell letter to Maximilian with his own name, calling his gifts the marriage gifts of Edmond Dantès to the son of his old master, and asks that the two pray for a man who thought himself for an instant equal to God."}
   ]
  },
  {
@@ -68,7 +80,14 @@
    {"ch": 13, "text": "Loses all hope at Napoleon’s downfall and dies in Mercédès’s arms, five months after Edmond’s arrest. Morrel pays for his funeral and his small debts."},
    {"ch": 25, "text": "Jacopo brings word that he is dead. Edmond visits the two small rooms on the fifth floor where the old man died calling for his son; nothing of his remains but the walls."},
    {"ch": 26, "text": "Caderousse says he died about a year after Edmond’s disappearance. The doctors called it gastro-enteritis and others grief, but Caderousse, who saw him die, says it was starvation. Mercédès and Morrel had been kind to him, and he had come to hate Fernand."},
-   {"ch": 27, "text": "After the arrest he shut himself away, sold his belongings and fell behind with the rent. Using the doctor’s diet as an excuse he refused all food and died after nine days, cursing those who caused his misery and blessing Edmond. Morrel’s purse paid his debts and funeral."}
+   {"ch": 27, "text": "After the arrest he shut himself away, sold his belongings and fell behind with the rent. Using the doctor’s diet as an excuse he refused all food and died after nine days, cursing those who caused his misery and blessing Edmond. Morrel’s purse paid his debts and funeral."},
+   {"ch": 89, "text": "Not on the page. The count reminds Mercédès that his father starved to death while he was in prison.", "ungrounded": "called only the count’s father"},
+   {"ch": 91, "text": "Not on the page. The count’s letter says he planted the fig-tree in his garden on the day his son was born, and that Albert’s father let him die in poverty.", "ungrounded": "called only the count’s father in the count’s letter"},
+   {"ch": 105, "text": "Not on the page. The count says his father perished of hunger and grief while those who deserved Heaven’s vengeance lived happily.", "ungrounded": "called only the count’s father"},
+   {"ch": 111, "text": "Not on the page. The count tells Villefort that he killed his father.", "ungrounded": "called only “my father” by the count"},
+   {"ch": 112, "text": "Not on the page. Mercédès now lives in the house where he once occupied the garret."},
+   {"ch": 113, "text": "Not on the page. When his son returned with millions ten years ago, his grave could not be found; the cross placed over it had fallen and been burnt by the grave-digger.", "ungrounded": "called only his father"},
+   {"ch": 116, "text": "Not on the page. Edmond reminds Danglars that he condemned his father to die of hunger; in delirium Danglars sees an old man dying of hunger on a pallet.", "ungrounded": "called only the father of Edmond Dantès and an old man dying of hunger"}
   ]
  },
  {
@@ -82,7 +101,11 @@
   "groups": [{"ch": 1, "group": "circle"}],
   "roles": [
    {"ch": 1, "text": "Edmond’s betrothed"},
-   {"ch": 27, "text": "Comtesse de Morcerf, one of the great ladies of Paris"}
+   {"ch": 27, "text": "Comtesse de Morcerf, one of the great ladies of Paris"},
+   {"ch": 91, "text": "Leaving her husband’s house with Albert"},
+   {"ch": 104, "text": "Retiring to the country, her fortune given away"},
+   {"ch": 106, "text": "Leaving Paris to live at Marseilles"},
+   {"ch": 112, "text": "Living alone in old Dantès’ house at Marseilles"}
   ],
   "notes": [
    {"ch": 1, "text": "Lives at the Catalans and has called on Morrel three times for news of the Pharaon."},
@@ -107,7 +130,20 @@
    {"ch": 71, "text": "Takes the count to the hothouse and presses grapes and a peach on him, then speaks of the custom of bread and salt. Questions him about his past, his marriage and the girl he loved, and weeps when he calls himself only her respectful servant."},
    {"ch": 72, "text": "The ball is at her house; Villefort fetches his wife and daughter from it."},
    {"ch": 76, "text": "Not on the page. Danglars recalls that at her ball she took the count’s arm and walked with him in the garden for half an hour."},
-   {"ch": 78, "text": "Morcerf asks Danglars whether she is the reason for his refusal; Danglars says not."}
+   {"ch": 78, "text": "Morcerf asks Danglars whether she is the reason for his refusal; Danglars says not."},
+   {"ch": 84, "text": "Not on the page. Albert looks at her portrait and grieves at how she would suffer if she knew; he says he could not have killed her by killing himself.", "ungrounded": "called only Albert’s mother"},
+   {"ch": 85, "text": "Not on the page. Albert says she speaks of no one but the count and urges him to win the count’s esteem. When Beauchamp’s news arrives she is in tears and sends Florentin to bring Albert home.", "ungrounded": "called only Albert’s mother and madame"},
+   {"ch": 88, "text": "In bed with grief since the public humiliation. When Albert suggests the count is their enemy she turns pale, reminds him that the count saved his life and begs him to keep his friendship; after he leaves she has a servant follow him and dresses to be ready for whatever happens."},
+   {"ch": 89, "text": "Comes veiled to the count at night and calls him Edmond; she knew him by his voice from the first. Says she followed her son to the Opera, takes the blame on herself, tells of ten years of nightmares about his death, and wins his promise that her son shall live."},
+   {"ch": 90, "text": "Not on the page. The count sees her influence in Albert’s apology: she has saved his life by revealing a dreadful family secret to her son."},
+   {"ch": 91, "text": "Albert finds her putting her jewels, money and keys in order, ready to leave the house. She tells him to take her father’s name, Herrera, and accepts the count’s hundred and fifty louis as a dowry to take with her to a convent."},
+   {"ch": 92, "text": "Watched unseen by her husband as she puts her things in order, she leaves the house on Albert’s arm in a hackney-coach without looking back."},
+   {"ch": 94, "text": "Not on the page. Maximilian pities the countess as a noble woman; the count says a dead husband is better for her than a dishonoured one.", "ungrounded": "called only the countess"},
+   {"ch": 99, "text": "Not on the page. Madame Danglars remembers she felt no pity for her when she was struck through her husband and son."},
+   {"ch": 104, "text": "Not on the page. M. de Boville says Madame de Morcerf and her son gave her late husband’s whole fortune to the hospitals; she is retiring to the country."},
+   {"ch": 106, "text": "Living in a poor room with Albert, she weeps when she learns he has sold himself as a soldier, but agrees to go to Marseilles on the 3,000 francs buried in the Allées de Meilhan. She leaves by diligence the next day."},
+   {"ch": 112, "text": "Veiled, she sees Albert off for Africa and returns to old Dantès’ house in the Allées de Meilhan. She tells the count she alone recognised him and that she, not he, is to blame; she wants only her son’s happiness and will live in prayer on the money buried in the garden."},
+   {"ch": 113, "text": "Not on the page. The count leaves her house expecting never to see her again; their talk has stirred his memories and doubts."}
   ]
  },
  {
@@ -139,7 +175,13 @@
    {"ch": 50, "text": "Now dead. He left 500,000 francs to his two children. He often said it was no Englishman who had saved them and mused on a friend lost to him; on his deathbed the doubt became a conviction and he died saying, “Maximilian, it was Edmond Dantès!”"},
    {"ch": 51, "text": "Not on the page. Maximilian calls his late father the most upright merchant of Marseilles and recalls his scorn for lawyers; Villefort remembers the family’s Bonapartism."},
    {"ch": 73, "text": "Maximilian swears by him as the most honest man in France; Valentine reminds Noirtier of him as a good merchant of Marseilles.", "ungrounded": "called only Maximilian’s father and the good merchant of Marseilles"},
-   {"ch": 75, "text": "The Elba letter read to the club in 1815 promised news on the arrival of his ship the Pharaon, whose captain was devoted to the emperor."}
+   {"ch": 75, "text": "The Elba letter read to the club in 1815 promised news on the arrival of his ship the Pharaon, whose captain was devoted to the emperor."},
+   {"ch": 81, "text": "Not on the page. Caderousse recalls that Danglars was once under-clerk to the good M. Morrel."},
+   {"ch": 90, "text": "Not on the page. The count’s will names him as Pierre Morrel, shipowner at Marseilles, the count’s former patron and Maximilian’s father."},
+   {"ch": 105, "text": "Not on the page. The count tells Maximilian that he saved his father’s life when he wished to kill himself, ten years ago to the day, on 5 September."},
+   {"ch": 112, "text": "Not on the page. Maximilian shows the count the spot on the quay where his father embraced him when the Pharaon entered the port; the count says he was there."},
+   {"ch": 113, "text": "Not on the page. He died in his children’s arms and lies beside his wife under a marble slab in a railed enclosure shaded by four cypresses. He had placed a cross over the grave of the count’s father, but it had fallen and been burnt by the time the count sought it ten years ago."},
+   {"ch": 117, "text": "Not on the page. The count’s letter calls Maximilian the son of his old master, Morrel."}
   ]
  },
  {
@@ -168,7 +210,12 @@
    {"ch": 5, "text": "Supercargo and acting captain of the Pharaon"},
    {"ch": 13, "text": "Employed by a Spanish merchant in Madrid"},
    {"ch": 27, "text": "Millionaire baron living in Paris"},
-   {"ch": 40, "text": "Banker, baron and deputy of the opposition"}
+   {"ch": 40, "text": "Banker, baron and deputy of the opposition"},
+   {"ch": 95, "text": "Banker facing ruin, baron and deputy"},
+   {"ch": 104, "text": "Banker preparing to leave Paris in secret"},
+   {"ch": 106, "text": "Banker fled from Paris and his creditors"},
+   {"ch": 114, "text": "Banker held by Vampa’s bandits near Rome"},
+   {"ch": 116, "text": "Banker ruined and released by Vampa’s band"}
   ],
   "notes": [
    {"ch": 1, "text": "The ship’s agent, aged 25 or 26, obsequious to superiors and disliked by the crew. Complains about the stop at Elba and tells Morrel he saw the captain give Edmond a packet and a letter. The final s is silent."},
@@ -205,7 +252,28 @@
    {"ch": 70, "text": "Learns from the count that Franck & Poulmann of Frankfurt have failed after he honoured their bills for 200,000 francs, and begs him not to speak of it before young Cavalcanti."},
    {"ch": 76, "text": "Hides a loss of several hundred thousand francs on a failure at Milan. Favours Andrea, calls him prince, resents Albert’s coolness and asks the count to make Albert’s father fix the wedding day or break off; after a courier from Greece he says there is a history behind the names Fernand and Yanina."},
    {"ch": 77, "text": "Has asked the count to press the Comte de Morcerf for a definite arrangement. Albert says he has quarrelled with Debray."},
-   {"ch": 78, "text": "Refuses to settle the marriage of Eugénie and Albert, saying only that he suspends his decision and that a day may reveal cruel calumnies. Next morning he reads the Yanina paragraph in l’Impartial with a malicious smile."}
+   {"ch": 78, "text": "Refuses to settle the marriage of Eugénie and Albert, saying only that he suspends his decision and that a day may reveal cruel calumnies. Next morning he reads the Yanina paragraph in l’Impartial with a malicious smile."},
+   {"ch": 81, "text": "Has expected Andrea’s proposal for days and accepts it as settled unless Andrea raises an obstacle; offers him five per cent on his capital and has his cashier bring him eighty thousand francs. Caderousse recalls that he was once an under-clerk to Morrel and came to Caderousse’s wedding."},
+   {"ch": 82, "text": "Not on the page. The letter exposing Andrea is addressed to Baron Danglars, banker, Rue de la Chaussée d’Antin."},
+   {"ch": 84, "text": "Not on the page. Adores Andrea and ignores his daughter’s dislike of him; he is said to have suffered repeated losses of late."},
+   {"ch": 85, "text": "Not on the page. The count says he has warned him against the young man until tired, but he is fascinated with his Luccanese. He recalls having seen Caderousse."},
+   {"ch": 87, "text": "Refuses to fight and threatens to kill Albert like a mad dog. Admits he wrote to Yanina about the Count of Morcerf’s past, says the Count of Monte Cristo advised it and saw the answer, and swears no personal hatred moved him."},
+   {"ch": 88, "text": "Not on the page. Beauchamp says that as a money-lover he was never likely to fight."},
+   {"ch": 89, "text": "Not on the page. The count shows Mercédès the letter Danglars wrote to the king’s attorney under the arbour of La Réserve, denouncing Edmond Dantès as a Bonapartist agent."},
+   {"ch": 90, "text": "Not on the page. The count names him among the wretches whose punishment is only delayed."},
+   {"ch": 93, "text": "Not on the page. Keeps up the title of prince for his future son-in-law and calls his fortune majestic."},
+   {"ch": 95, "text": "Tells Eugénie he is ruined and needs Cavalcanti’s three millions, or the belief that he has them, to restore his credit; he has a railway grant with another banker and holds five and a half millions deposited by charitable institutions. Promises the 500,000-franc dowry on the return from the mayor’s."},
+   {"ch": 96, "text": "Signs the contract first. Turns pale when the count names Caderousse, and shows abject terror when the police enter, before learning they have come for Andrea."},
+   {"ch": 97, "text": "Left alone in his study after the guests flee, making his statement to the officer of gendarmes. By the end of the night his daughter is gone."},
+   {"ch": 98, "text": "Not on the page. Andrea counts on the Danglars hushing up their own misadventures, and mockingly asks Eugénie whether she has any message for her father."},
+   {"ch": 99, "text": "Not on the page. Left contemplating the size of his debts and the threat of bankruptcy."},
+   {"ch": 104, "text": "Lets the count carry off five millions meant for the charities, then puts off M. de Boville until noon next day. Alone, he gathers fifty thousand francs, burns papers, writes to his wife and checks his passport, saying he will by then be far away."},
+   {"ch": 106, "text": "Not on the page. Left at night by the barrier of Charenton in a post-chaise with his valet; his letter tells his wife he is escaping a second demand for five millions and leaves her as he found her, rich but little respected."},
+   {"ch": 109, "text": "Not on the page. His bankruptcy was three days ago.", "ungrounded": "called only Madame Danglars’ husband"},
+   {"ch": 112, "text": "Not on the page. His catastrophe is talked of throughout Paris."},
+   {"ch": 114, "text": "Wearing the Legion of Honour and knowing only musical Italian, he draws five millions from Thomson & French in Rome and sets out for Venice and Vienna with the money. Carried by bandits to the catacombs of St. Sebastian, he recognises Luigi Vampa, expects to be ransomed and puts his own price at 8,000 crowns."},
+   {"ch": 115, "text": "Wakes in a whitewashed cell with his money and his letter of credit for 5,050,000 francs still on him. Starved for a day, he is charged 100,000 francs for a fowl and for a loaf, and at last signs a draft on Thomson & French for 4,998 louis to be allowed to eat."},
+   {"ch": 116, "text": "Pays a million for a supper and within twelve days has spent all but 50,000 francs, then starves rather than give that up, seeing in delirium an old man dying of hunger. He says he repents, is forgiven by Edmond Dantès and set free, and finds his hair has turned white."}
   ]
  },
  {
@@ -222,7 +290,11 @@
    {"ch": 3, "text": "Catalan fisherman, Mercédès’s cousin"},
    {"ch": 13, "text": "Catalan fisherman, called up to the army"},
    {"ch": 27, "text": "Comte de Morcerf, lieutenant-general, living in Paris"},
-   {"ch": 41, "text": "Peer of France, retired from the army"}
+   {"ch": 41, "text": "Peer of France, retired from the army"},
+   {"ch": 84, "text": "Peer of France, once Ali Pasha’s colonel"},
+   {"ch": 86, "text": "Peer of France, convicted of treason by a committee of his peers"},
+   {"ch": 92, "text": "Peer of France, deserted by wife and son"},
+   {"ch": 94, "text": "Peer of France, dead by his own hand"}
   ],
   "notes": [
    {"ch": 3, "text": "About twenty. He has hoped for ten years to marry Mercédès and is bitter that she chose Edmond; he may be called up as a soldier at any time."},
@@ -247,7 +319,27 @@
    {"ch": 70, "text": "Talks politics with a group of learned men at his ball until his wife sends them out into the garden.", "ungrounded": "called only M. de Morcerf, the count and Albert’s father"},
    {"ch": 76, "text": "Not on the page. Danglars speaks of an obscurity in his past, and after his courier from Greece says there is a whole history connected with the names Fernand and Yanina."},
    {"ch": 77, "text": "Albert says his father made his fortune in Ali Tepelini’s service but never speaks of the pasha’s death. The count makes Albert swear not to tell Haydée of that service."},
-   {"ch": 78, "text": "In his lieutenant-general’s uniform he formally asks Danglars for Eugénie’s hand for Albert and is put off, with hints of calumny; he leaves without asking whether he is the cause. Next day a paragraph from Yanina names a French officer called Fernand."}
+   {"ch": 78, "text": "In his lieutenant-general’s uniform he formally asks Danglars for his daughter’s hand for Albert and is put off, with hints of calumny; he leaves without asking whether he is the cause. Next day a paragraph from Yanina names a French officer called Fernand."},
+   {"ch": 81, "text": "Not on the page. Has left Danglars’ house that day angry at the refusal; Caderousse says he has dined many times with him and Danglars."},
+   {"ch": 84, "text": "Not on the page. An attestation from Yanina says that Colonel Fernand Mondego, in Ali Tepelini’s service, surrendered the castle for two million crowns; Beauchamp has proof that he is the Count of Morcerf, raised by Ali Pasha to governor-general. No one in Paris has yet made the connection."},
+   {"ch": 85, "text": "Not on the page. Another newspaper prints that the French officer who surrendered Yanina and sold Ali Pasha to the Turks, then called Fernand, now calls himself the Count of Morcerf and sits among the peers."},
+   {"ch": 86, "text": "Turns pale when Yanina and Colonel Fernand are named in the House, and asks for the inquiry to be held that same day. He defends himself well with Ali Pasha’s letters and ring, but when Haydée produces the bill of sale and recognises him as Fernand Mondego by his wounded hand, he has no reply, flees, and the committee finds him guilty of felony and treason."},
+   {"ch": 87, "text": "Not on the page. Danglars says that the day after the answer came from Yanina, Morcerf came on the count’s advice to ask for Danglars’s daughter’s hand for Albert, and was refused without explanation."},
+   {"ch": 88, "text": "Not on the page. Albert no longer calls him “my father” when asking his mother about his enemies; the count tells Maximilian the Count of Morcerf’s adventure has exasperated his son."},
+   {"ch": 89, "text": "Not on the page. The count says Fernand posted Danglars’s letter, and that his vengeance is aimed not at the French captain or the Count of Morcerf but at the fisherman Fernand."},
+   {"ch": 90, "text": "Not on the page. Albert says before witnesses that it is not Fernand Mondego’s treachery towards Ali Pasha but the fisherman Fernand’s treachery towards the count that makes him excuse the count’s revenge."},
+   {"ch": 91, "text": "Albert thinks he sees his pale face behind a curtain. He sends for Albert’s valet, who supposes it is to ask about the meeting, then drives away in his carriage."},
+   {"ch": 92, "text": "Watches his wife pack and waits in vain for Albert, then drives to the count with two swords to fight him to the death. The count lists his past as Fernand the deserter, spy and betrayer of Ali; seeing the count’s true face he cries “Edmond Dantès!”, flees home and hides as Mercédès and Albert leave, and as their coach passes the gate a shot is heard from his room."},
+   {"ch": 93, "text": "Not on the page. Madame Danglars says the general counted on the marriage and even came to force Danglars.", "ungrounded": "called only the general, Albert’s father"},
+   {"ch": 94, "text": "Not on the page. The count tells Maximilian that the general has just blown his brains out.", "ungrounded": "called only M. de Morcerf and the general"},
+   {"ch": 104, "text": "Not on the page. Danglars counts him dishonoured and dead; his twelve or thirteen hundred thousand francs have been given to the hospitals as money guiltily acquired.", "ungrounded": "called only Morcerf and M. de Morcerf"},
+   {"ch": 110, "text": "Not on the page. Château-Renaud says the pistol-shot that ended M. de Morcerf’s career seems delightful compared with Villefort’s ruin.", "ungrounded": "called only M. de Morcerf"},
+   {"ch": 112, "text": "Not on the page. Mercédès says he became a traitor and a perjurer for her sake, and blames herself for letting him die.", "ungrounded": "called only M. de Morcerf and the man she had accepted for a husband"}
+  ],
+  "sameAs": [
+   {"ch": 86, "id": "p098"},
+   {"ch": 86, "id": "p099"},
+   {"ch": 86, "id": "p100"}
   ]
  },
  {
@@ -263,7 +355,10 @@
    {"ch": 25, "text": "Innkeeper on the road from Bellegarde to Beaucaire"},
    {"ch": 26, "text": "Keeper of the Pont du Gard inn near Beaucaire"},
    {"ch": 45, "text": "Convict, sent to the galleys for life"},
-   {"ch": 64, "text": "Convict escaped from Toulon, hiding in Paris"}
+   {"ch": 64, "text": "Convict escaped from Toulon, hiding in Paris"},
+   {"ch": 81, "text": "Escaped convict living as a retired baker"},
+   {"ch": 82, "text": "Escaped convict, stabbed after a burglary"},
+   {"ch": 83, "text": "Escaped convict, murdered by Benedetto"}
   ],
   "notes": [
    {"ch": 2, "text": "Black-bearded, aged about 25. He made Old Dantès repay a debt of Edmond’s, eyes Edmond’s money greedily, and tells Danglars that Mercédès is often seen with a Catalan cousin."},
@@ -278,7 +373,17 @@
    {"ch": 27, "text": "Tells the abbé the whole story on a promise of secrecy. Admits he was in the arbour when Danglars wrote the letter and Fernand posted it, too drunk to object, and that he held his tongue at the arrest. Receives the diamond in exchange for Morrel’s red silk purse, then sets off for the fair at Beaucaire to have it valued."},
    {"ch": 44, "text": "In Bertuccio’s story he keeps the Pont du Gard inn, a smugglers’ refuge, and on 3 June 1829 sells the diamond to a jeweller for 45,000 francs. When the jeweller leaves into the storm, Caderousse rebukes his wife’s dark hints."},
    {"ch": 45, "text": "In Bertuccio’s story, murders the jeweller in the night and flees with the diamond and the money. Caught abroad, he confesses, saying his wife suggested and arranged the murder, and is sentenced to the galleys for life."},
-   {"ch": 64, "text": "Appears at Auteuil as a gaunt beggar in a red handkerchief and forces Andrea to drive him to Paris. He has left the galleys at Toulon without leave, demands money, and takes two hundred francs with the promise of as much each month; he keeps a Spanish knife ready, and passes the barrier in the groom’s coat and Andrea’s hat."}
+   {"ch": 64, "text": "Appears at Auteuil as a gaunt beggar in a red handkerchief and forces Andrea to drive him to Paris. He has left the galleys at Toulon without leave, demands money, and takes two hundred francs with the promise of as much each month; he keeps a Spanish knife ready, and passes the barrier in the groom’s coat and Andrea’s hat."},
+   {"ch": 81, "text": "Lodges on the third floor of a house in the Rue Ménilmontant, where Andrea asks for him as Monsieur Pailletin, a retired baker. He refuses his two hundred francs, demands five hundred a month and Andrea’s diamond, questions him closely about the count’s house and keeps the plan Andrea draws; he says he is fifty."},
+   {"ch": 82, "text": "Breaks into the count’s house by cutting out a window pane, with skeleton keys and a dark lantern and is caught by the Abbé Busoni. He admits that Lord Wilmore freed him and Benedetto, who is now Andrea Cavalcanti, tries to stab the abbé, and is made to write to Danglars exposing Andrea; climbing down the garden wall, he is stabbed three times by a man waiting in the street."},
+   {"ch": 83, "text": "Mortally wounded, he names Benedetto as his murderer, signs a deposition calling him his comrade in the galleys at Toulon, and adds that he now calls himself Andrea Cavalcanti. He refuses to repent and denies God, but when the count whispers his name he begs God’s pardon and dies."},
+   {"ch": 84, "text": "Not on the page. His deposition names Benedetto as the assassin; his knife, dark lantern, keys and clothes, all but the waistcoat, are lodged at the registry and his body taken to the morgue."},
+   {"ch": 85, "text": "Not on the page. The count calls him his would-be assassin, a Provençal brigand; the police send the count every robber in Paris as his possible murderer."},
+   {"ch": 96, "text": "Not on the page. His waistcoat, overlooked by the police, is found covered in blood with a letter to Danglars in the pocket. The commissary says Andrea Cavalcanti, his former companion in prison, is accused of his murder."},
+   {"ch": 98, "text": "Not on the page. At daybreak the telegraph sends orders in every direction to arrest his murderer."},
+   {"ch": 107, "text": "Not on the page. He taught Andrea the bandits’ sign that wins over the prisoners of the Lions’ Den."},
+   {"ch": 108, "text": "Not on the page. The case against his murderer rests on the few words he wrote on his death-bed."},
+   {"ch": 109, "text": "Not on the page. His blood-stained waistcoat, which held the letter that stopped the marriage contract, lies on the desk as evidence."}
   ]
  },
  {
@@ -306,7 +411,9 @@
    {"ch": 5, "text": "Deputy procureur du roi (crown prosecutor) at Marseilles"},
    {"ch": 13, "text": "Procureur du roi at Toulouse"},
    {"ch": 43, "text": "Former king’s attorney at Nîmes and Versailles"},
-   {"ch": 48, "text": "King’s attorney in Paris, a powerful magistrate"}
+   {"ch": 48, "text": "King’s attorney in Paris, a powerful magistrate"},
+   {"ch": 110, "text": "King’s attorney, self-confessed father of Benedetto"},
+   {"ch": 111, "text": "Ruined king’s attorney, driven mad"}
   ],
   "notes": [
    {"ch": 5, "text": "Morrel means to ask him to help Edmond. He knows him as a furious royalist, but a man who can be reasoned with."},
@@ -353,7 +460,29 @@
    {"ch": 76, "text": "Not on the page. Madame Danglars says he bears his family’s misfortunes like a philosopher."},
    {"ch": 78, "text": "Receives Franz’s letter ending the match and is deeply wounded in his pride. He had always believed General de Quesnel was assassinated, since Noirtier never told him otherwise."},
    {"ch": 79, "text": "Takes Barrois’s fit for apoplexy and runs for the doctor and the emetic. After Barrois dies he is shaken by the doctor’s proof of poison and sinks into a chair."},
-   {"ch": 80, "text": "Faints at Barrois’s death and fears the attacks are aimed at him. On his knees he refuses to hand Valentine to a tribunal, and threatens to kill himself if the doctor is wrong."}
+   {"ch": 80, "text": "Faints at Barrois’s death and fears the attacks are aimed at him. On his knees he refuses to hand Valentine to a tribunal, and threatens to kill himself if the doctor is wrong."},
+   {"ch": 83, "text": "Sent for by the count as the king’s attorney living in the Faubourg Saint-Honoré; arrives with Ali ten minutes after Caderousse dies."},
+   {"ch": 84, "text": "Not on the page. Prepares his brief on the crime with his usual zeal."},
+   {"ch": 85, "text": "Not on the page. Is preparing a brief on Caderousse’s murder, having heard of him at Marseilles."},
+   {"ch": 90, "text": "Not on the page. The count names him among the wretches whose punishment is only delayed."},
+   {"ch": 93, "text": "Not on the page. Valentine says he is invited with his family to Eugénie’s betrothal festival."},
+   {"ch": 94, "text": "Rushes to d’Avrigny, tells him his house is accursed and that it is Valentine’s turn, and swears he will find and pursue the assassin. Sent by the doctor to fetch the prescribed medicine himself and to see his orders kept."},
+   {"ch": 96, "text": "Not on the page. Kept from the signing by an incident in the Caderousse affair: the count has sent him the bloodstained waistcoat and the letter to Danglars."},
+   {"ch": 99, "text": "Receives Madame Danglars in a house kept closed against suspicion and refuses her any mercy for Andrea, calling himself the law. Swears before a crucifix that the criminals in his own house will die when discovered, and rejoices when Andrea’s arrest at Compiègne is reported."},
+   {"ch": 100, "text": "Spends an hour or two with his father and daughter on returning from the courts, then retires to his study at six. The nurse hands him the keys of Valentine’s room each night."},
+   {"ch": 101, "text": "Not on the page. The count says he has no part in the plot, but as a magistrate should have known the deaths were not natural and should have watched over his daughter.", "ungrounded": "called only Valentine’s father"},
+   {"ch": 102, "text": "Hearing the cries, he calls for his wife to be woken, then buries his head in Valentine’s bed in grief when d’Avrigny says she is dead."},
+   {"ch": 103, "text": "Orders Maximilian out, then forgives him as her betrothed but denies any crime. After a quarter of an hour alone with Noirtier he comes out livid, says his father has named the culprit, and makes Maximilian and d’Avrigny swear to keep the secret while he takes revenge within three days."},
+   {"ch": 104, "text": "Has not slept for two nights and has drawn up the accusation against Benedetto, burying his grief in work. He leaves the funeral reception to a cousin."},
+   {"ch": 105, "text": "Not on the page. Bought the family vault at Père-Lachaise, thinking it alone worthy of a Parisian family; the speeches at the grave dwell on the father’s grief."},
+   {"ch": 107, "text": "Not on the page. Andrea recalls meeting a certain procureur at the Auteuil dinner and regrets not cultivating him.", "ungrounded": "called only a certain procureur"},
+   {"ch": 108, "text": "Prepares the case against Benedetto and promises Noirtier, who glares at him from the window, to act after one more day. On the morning of the trial he accuses his wife of four poisonings and orders her to take her own poison rather than face the scaffold, threatening to arrest her himself if she is alive on his return."},
+   {"ch": 109, "text": "Not on the page. He has shut himself away for the past week, and Beauchamp could not see him; the gossips wonder why people die so fast at his house."},
+   {"ch": 110, "text": "Conducts the prosecution of Benedetto, calm until the prisoner gives the date and place of his birth. Asked whether proofs are needed, he says everything the young man has said is true, acknowledges himself guilty and leaves the court, placing himself under the authority of the procureur who will succeed him."},
+   {"ch": 111, "text": "Driving home from the court, he resolves to spare his wife and flee with her and Edward, but finds both dead. Shown that the Abbé Busoni is Edmond Dantès, he drags him upstairs to see the bodies, then loses his reason and is found digging in the garden for his son."},
+   {"ch": 112, "text": "Not on the page. His catastrophe is talked of throughout Paris."},
+   {"ch": 113, "text": "Not on the page. In the dungeon the count murmurs that the scene of No. 34’s death must often have haunted Villefort’s sleepless hours."},
+   {"ch": 117, "text": "Not on the page. The count’s letter calls him a madman and asks Valentine to give his fortune to the poor."}
   ]
  },
  {
@@ -384,7 +513,9 @@
    {"ch": 67, "text": "Not on the page. As Villefort’s wife at the time, she followed his litter in her carriage when he was carried south to recover from his wound.", "ungrounded": "called only Madame de Villefort, his wife at the time"},
    {"ch": 72, "text": "Her mother reproaches Villefort for having forgotten her so soon."},
    {"ch": 73, "text": "Valentine swears by her mother to refuse the marriage.", "ungrounded": "called only Valentine’s mother"},
-   {"ch": 74, "text": "Not on the page. Her remains already lie in the Villefort vault, where her parents now join her after ten years."}
+   {"ch": 74, "text": "Not on the page. Her remains already lie in the Villefort vault, where her parents now join her after ten years."},
+   {"ch": 105, "text": "Not on the page. It was her last wish that the vault bear the names of the families of Saint-Méran and Villefort."},
+   {"ch": 111, "text": "Not on the page. The count reminds Villefort that he first heard his voice on the day of his marriage to Mademoiselle de Saint-Méran, twenty-three years ago."}
   ]
  },
  {
@@ -418,7 +549,12 @@
    {"ch": 76, "text": "Not on the page. Madame Danglars reports that he died a few days after setting out for Paris.", "ungrounded": "called only the marquis of Saint-Méran"},
    {"ch": 78, "text": "Valentine is spoken of as his heiress.", "ungrounded": "called only the marquis of Saint-Méran"},
    {"ch": 79, "text": "D’Avrigny reminds Villefort that Monsieur de Saint-Méran died as suddenly as Barrois.", "ungrounded": "called only Monsieur de Saint-Méran, in the phrase Monsieur and Madame de Saint-Méran"},
-   {"ch": 80, "text": "D’Avrigny swears from his symptoms that he was the poisoner’s first victim."}
+   {"ch": 80, "text": "D’Avrigny swears from his symptoms that he was the poisoner’s first victim."},
+   {"ch": 94, "text": "Not on the page. The count names him as the first of the deaths in the Villefort house, three months ago."},
+   {"ch": 100, "text": "Not on the page. The count names him among those struck by the same hand that now threatens Valentine."},
+   {"ch": 101, "text": "Not on the page. The count says he died so that Valentine’s fortune could pass to Edward.", "ungrounded": "named jointly with his wife as M. and Madame de Saint-Méran"},
+   {"ch": 108, "text": "Not on the page. Villefort accuses his wife of poisoning him."},
+   {"ch": 109, "text": "Not on the page. In Beauchamp’s tale he and his wife were the first to die of Edward’s three drops.", "ungrounded": "named only jointly as M. and Madame de Saint-Méran"}
   ]
  },
  {
@@ -447,7 +583,13 @@
    {"ch": 76, "text": "Not on the page. Madame Danglars reports that she died a few days after arriving in Paris.", "ungrounded": "called only the marchioness"},
    {"ch": 78, "text": "Valentine is spoken of as her heiress.", "ungrounded": "called only the marchioness of Saint-Méran"},
    {"ch": 79, "text": "D’Avrigny says he recognised the same poison in her death as in Barrois’s.", "ungrounded": "called only Madame de Saint-Méran"},
-   {"ch": 80, "text": "D’Avrigny counts her as the second victim, killed so that her fortune could be inherited.", "ungrounded": "called Madame de Saint-Méran or the marchioness"}
+   {"ch": 80, "text": "D’Avrigny counts her as the second victim, killed so that her fortune could be inherited.", "ungrounded": "called Madame de Saint-Méran or the marchioness"},
+   {"ch": 94, "text": "Not on the page. Maximilian overheard the doctor and Villefort on the night of her death; the count counts her as the second death, two months ago.", "ungrounded": "called Madame de Saint-Méran"},
+   {"ch": 100, "text": "Not on the page. The count names her among the poisoner’s victims.", "ungrounded": "called only Madame de Saint-Méran"},
+   {"ch": 101, "text": "Not on the page. The count says she died so that Valentine’s fortune could pass to Edward.", "ungrounded": "named jointly with her husband as M. and Madame de Saint-Méran"},
+   {"ch": 103, "text": "Not on the page. Maximilian recalls the words spoken in the garden on the night of her death, which he overheard.", "ungrounded": "called only Madame de Saint-Méran"},
+   {"ch": 108, "text": "Not on the page. Villefort accuses his wife of poisoning her, and says he has known since her death that a poisoner lived in his house.", "ungrounded": "called Madame de Saint-Méran"},
+   {"ch": 109, "text": "Not on the page. Named with her husband among the deaths in Beauchamp’s tale.", "ungrounded": "named only jointly as M. and Madame de Saint-Méran"}
   ]
  },
  {
@@ -475,7 +617,8 @@
   "roles": [
    {"ch": 6, "text": "Villefort’s father"},
    {"ch": 12, "text": "Villefort’s father; vice-president of a Bonapartist club in Paris"},
-   {"ch": 48, "text": "Villefort’s father, paralysed by apoplexy"}
+   {"ch": 48, "text": "Villefort’s father, paralysed by apoplexy"},
+   {"ch": 117, "text": "Waiting at Leghorn for Valentine"}
   ],
   "notes": [
    {"ch": 6, "text": "A Girondin in the Revolution, later Count Noirtier and a senator. Villefort says he was, and may still be, a Bonapartist, and has dropped his surname to keep clear of his politics."},
@@ -497,7 +640,19 @@
    {"ch": 75, "text": "Has Barrois open a secret drawer and makes Franz read a signed account of his father’s death. Then reveals through the dictionary that he was the club president who killed General de Quesnel in a duel; Valentine has seen two scars on his right arm."},
    {"ch": 78, "text": "Agrees by sign to Madame de Villefort’s request, then tears up his first will and makes a second leaving everything to Valentine, on condition she is never separated from him."},
    {"ch": 79, "text": "Has Valentine tell Morrel that he will leave the house with her and back their marriage. Drank some of the same bitter lemonade but feels as he does after his usual Sunday dose; tells the doctor it was Valentine who offered Barrois the glass."},
-   {"ch": 80, "text": "D’Avrigny says the poisoned lemonade was meant for him, and that a year of brucine as medicine has made him proof against the dose."}
+   {"ch": 80, "text": "D’Avrigny says the poisoned lemonade was meant for him, and that a year of brucine as medicine has made him proof against the dose."},
+   {"ch": 93, "text": "Is again thinking of leaving the house, saying its air is bad for Valentine, and has her take his mixture. When she says her water tasted bitter he turns pale and has the glass and decanter fetched, and learns both have been emptied."},
+   {"ch": 94, "text": "Answers d’Avrigny’s questions alone: he foresaw the attack on Valentine, believes Barrois died of poison meant for another, and has accustomed her by degrees to brucine through his mixture so that the poison would not kill her. When Madame de Villefort comes in, his eyes dilate, his cheeks turn pale and he breaks into a sweat."},
+   {"ch": 100, "text": "Has himself carried to Valentine’s room each day to watch over her. The count says his treatment of the last three years neutralised the poison, and that he has been fortifying Valentine against it through his beverages."},
+   {"ch": 101, "text": "Not on the page. The count says he was condemned the day he made Valentine his heir but spared once his death became useless, and that his precaution cannot protect her against a strong dose."},
+   {"ch": 102, "text": "Alone in his armchair with no servants answering, he signals to Maximilian in growing alarm that something is wrong with Valentine and urges him upstairs."},
+   {"ch": 103, "text": "Confirms with his eyes that Valentine was murdered and that he knows the assassin, and asks to be left alone with Villefort. He refuses to leave Valentine, and stays in the room when he reads something in the eyes of the abbé from next door."},
+   {"ch": 104, "text": "Carried back to his own room without difficulty, he is found in the morning sleeping calmly, almost smiling, to the amazement of Villefort and d’Avrigny."},
+   {"ch": 108, "text": "Calm and resigned since his talk with the Abbé Busoni. From his window he fixes a look of hatred on Madame de Villefort, then a look of reproach and menace on his son, raising his eyes to heaven as if to remind him of a forgotten oath; he is calmed by Villefort’s promise."},
+   {"ch": 109, "text": "Not on the page. Named as Barrois’s master in Beauchamp’s tale."},
+   {"ch": 111, "text": "Villefort finds him listening attentively to the Abbé Busoni in his room. Bertuccio stays behind with him when the count leaves Paris."},
+   {"ch": 112, "text": "Not on the page. Shown the count’s letter by Ali, he answers yes; the count says he accepts."},
+   {"ch": 117, "text": "Not on the page. The count’s letter says he awaits his granddaughter at Leghorn to bless her before her marriage."}
   ]
  },
  {
@@ -572,7 +727,9 @@
    {"ch": 24, "text": "Dead, but his reasoning guides Edmond to the creek and the rock, and Edmond recognises the Spada arms because Faria drew them for him so often. Edmond doubts him until the coffer proves him right."},
    {"ch": 25, "text": "Remembered as the source of the self-possession with which Edmond faces the gendarme and the port officers at Marseilles."},
    {"ch": 27, "text": "The abbé murmurs his name when Caderousse confirms the letter was written at La Réserve: how well he judged men and things."},
-   {"ch": 28, "text": "Boville remembers him as the madman who offered the government a treasure for his freedom, and says he died of catalepsy last February. The Englishman claims Faria educated him at Rome and asks to see his papers."}
+   {"ch": 28, "text": "Boville remembers him as the madman who offered the government a treasure for his freedom, and says he died of catalepsy last February. The Englishman claims Faria educated him at Rome and asks to see his papers."},
+   {"ch": 90, "text": "Not on the page. The count recalls that Faria appeared in his dungeon when he was trying to starve himself to death."},
+   {"ch": 113, "text": "Not on the page. Remembered at the Château d’If as a poor mad priest who offered millions for his liberty. His meridian and the remains of his bed are still in his cell, and his work on the kingdoms of Italy, written on strips of cloth, is given to the count."}
   ]
  },
  {
@@ -605,14 +762,18 @@
   "roles": [
    {"ch": 14, "text": "Inspector-general of prisons"},
    {"ch": 28, "text": "Inspector of prisons at Marseilles"},
-   {"ch": 69, "text": "Senior police official, once inspector of prisons"}
+   {"ch": 69, "text": "Senior police official, once inspector of prisons"},
+   {"ch": 104, "text": "Receiver-General of the charities"}
   ],
   "notes": [
    {"ch": 14, "text": "Tours the dungeons on 30 July 1816. Promises to look into Edmond’s case, then finds the register entry against him and writes “Nothing to be done.”"},
    {"ch": 28, "text": "Inspector of prisons for fourteen years, living at No. 15 Rue de Nouailles. Has 200,000 francs, his daughter’s dowry, with Morrel & Son and fears it lost; sells the debt to the Englishman at full value. Recalls Faria as a madman with a treasure, and says he himself saw the prisoner Dantès in his dungeon in 1816 or 1817 with a file of soldiers; believes Dantès drowned."},
    {"ch": 29, "text": "Placed 200,000 francs with Morrel at four and a half per cent nearly five years ago, due in two halves on the 15th of this month and the next. He has assigned the debt to Thomson & French."},
    {"ch": 30, "text": "Morrel owes him 50,000 francs due on the 15th, and dreads the day. He is one of the three people in Marseilles the agent of Thomson & French dealt with before vanishing."},
-   {"ch": 69, "text": "Not on the page. Now promoted to a high office in the police, he gathers the first reports on the count for Villefort and sends the envoy to the abbé."}
+   {"ch": 69, "text": "Not on the page. Now promoted to a high office in the police, he gathers the first reports on the count for Villefort and sends the envoy to the abbé."},
+   {"ch": 89, "text": "Not on the page. The count paid him 200,000 francs on the day he took Danglars’s letter from the file."},
+   {"ch": 104, "text": "Now Receiver-General of the charities, he comes to collect five millions from Danglars and agrees to wait until noon next day, refusing to discount the count’s receipt. He once did business with Thomson & French for 200,000 francs, and the count bows to him as if he knew him."},
+   {"ch": 105, "text": "Not on the page. He had indeed met Valentine’s funeral procession on its way to Père-Lachaise."}
   ]
  },
  {
@@ -622,9 +783,13 @@
    {"ch": 14, "name": "Antoine", "say": "ahn-TWAHN", "fr": "Antoine", "alias": ["antwan", "anton", "turnkey"], "forms": ["Antoine"]}
   ],
   "groups": [{"ch": 14, "group": "prison"}],
-  "roles": [{"ch": 14, "text": "Turnkey at the Château d’If"}],
+  "roles": [
+   {"ch": 14, "text": "Turnkey at the Château d’If"},
+   {"ch": 113, "text": "Former jailer at the Château d’If"}
+  ],
   "notes": [
-   {"ch": 14, "text": "The turnkey who brings Edmond his food. Says Edmond once tried to kill him."}
+   {"ch": 14, "text": "The turnkey who brings Edmond his food. Says Edmond once tried to kill him."},
+   {"ch": 113, "text": "Not on the page. The concierge had the story of No. 34 from him; the count remembers his beard, brown jacket and jingling keys."}
   ]
  },
  {
@@ -686,7 +851,8 @@
    {"ch": 72, "text": "Called the usurper by the marquise, recalling his return from Elba."},
    {"ch": 74, "text": "Not on the page. Beauchamp quotes an old revolutionary’s advice to him in 1814."},
    {"ch": 75, "text": "In February 1815 the Bonapartist club still owns him as emperor and king; the Elba letter speaks of his return."},
-   {"ch": 77, "text": "Haydée says her father carried a carbine the French emperor had given him."}
+   {"ch": 77, "text": "Haydée says her father carried a carbine the French emperor had given him."},
+   {"ch": 89, "text": "Not on the page. Called the usurper in Danglars’s old letter."}
   ]
  },
  {
@@ -701,7 +867,8 @@
    {"ch": 6, "text": "King of Naples, Napoleon’s brother-in-law"}
   ],
   "notes": [
-   {"ch": 4, "text": "The anonymous letter claims he gave Edmond a letter for Napoleon."}
+   {"ch": 4, "text": "The anonymous letter claims he gave Edmond a letter for Napoleon."},
+   {"ch": 89, "text": "Not on the page. Named in Danglars’s old letter, which the count shows Mercédès."}
   ]
  },
  {
@@ -832,7 +999,8 @@
   "groups": [{"ch": 21, "group": "g001"}],
   "roles": [
    {"ch": 21, "text": "Sailor on the Genoese tartan"},
-   {"ch": 25, "text": "Smuggler, now master of his own boat"}
+   {"ch": 25, "text": "Smuggler, now master of his own boat"},
+   {"ch": 117, "text": "Captain of the count’s yacht"}
   ],
   "notes": [
    {"ch": 21, "text": "Rows out in the boat, cries “Courage!” in Italian and hauls the drowning Dantès aboard by the hair. Speaks up for him with the captain and lends him a shirt and trousers."},
@@ -840,7 +1008,8 @@
    {"ch": 23, "text": "A sailor of La Jeune Amélie who knows of no grottos on Monte Cristo. He follows Dantès on his hunt, reaches him first after the fall and offers to give up his share of the venture to stay and nurse him; Dantès refuses."},
    {"ch": 24, "text": "Not on the page. The horn of powder he left with Edmond is what blows the wedge out from under the rock."},
    {"ch": 25, "text": "Regrets that Edmond missed his share of the profits. Receives a new boat and a hundred piastres from Edmond and sails to Marseilles to ask after old Dantès and Mercédès; returns to Monte Cristo with the news that one is dead and the other gone, and lends two men to crew the yacht."},
-   {"ch": 30, "text": "The bearded stranger on the pier hails him three times by name; a launch then comes to carry the stranger out to a yacht."}
+   {"ch": 30, "text": "The bearded stranger on the pier hails him three times by name; a launch then comes to carry the stranger out to a yacht."},
+   {"ch": 117, "text": "Named by Valentine as captain of the yacht; at dawn he gives Maximilian the count’s letter, is to take the couple to Leghorn by felucca, and points out the count’s sail on the horizon."}
   ]
  },
  {
@@ -874,7 +1043,9 @@
    {"ch": 26, "text": "Born Madeleine Radelle near Arles, nicknamed after the village of La Carconte. Feverish and bitter, she listens from the stairs and repeatedly warns her husband not to tell the priest anything about Fernand and Danglars, then washes her hands of the affair."},
    {"ch": 27, "text": "Caderousse’s sick wife, who has listened to everything. When he shows her the diamond she asks whether it is false, a trick to get his secret for nothing; left alone, she reflects that fifty thousand francs is not a fortune."},
    {"ch": 44, "text": "Gives the jeweller the account of the diamond and urges the sale; once he has gone she taunts Caderousse for letting him leave with the money, and smiles when he knocks again."},
-   {"ch": 45, "text": "Suddenly all smiles, she gives the jeweller supper and her own bed, then whispers to her husband. Found shot dead on the stairs; Caderousse later says she suggested and arranged the murder."}
+   {"ch": 45, "text": "Suddenly all smiles, she gives the jeweller supper and her own bed, then whispers to her husband. Found shot dead on the stairs; Caderousse later says she suggested and arranged the murder."},
+   {"ch": 82, "text": "Not on the page. Caderousse insists that it was she, not he, who did the murder, and that the trial proved it."},
+   {"ch": 83, "text": "Not on the page. Caderousse insists again that it was La Carconte, not he, who wished to kill the jeweller."}
   ]
  },
  {
@@ -891,7 +1062,8 @@
   "roles": [
    {"ch": 26, "text": "Priest who says he executed Edmond Dantès’s will"},
    {"ch": 45, "text": "Italian abbé who brought the diamond; Bertuccio’s confessor"},
-   {"ch": 66, "text": "Italian abbé in Paris, the count’s friend"}
+   {"ch": 66, "text": "Italian abbé in Paris, the count’s friend"},
+   {"ch": 82, "text": "The Count of Monte Cristo in disguise"}
   ],
   "notes": [
    {"ch": 26, "text": "Arrives at the inn on horseback, dressed in black. Says he attended Edmond Dantès on his deathbed and is executor of his will: a diamond worth fifty thousand francs to be sold and shared among Edmond’s father, Mercédès, Caderousse, Danglars and Fernand. He questions Caderousse closely and watches his every reaction.", "ungrounded": "called only the priest, the abbé, the traveller or the stranger"},
@@ -902,7 +1074,16 @@
    {"ch": 56, "text": "Signs the letter that sent the major to the count in Paris to claim a lost son, with an order for 2,400 francs and a draft of 48,000 on the count."},
    {"ch": 66, "text": "A man dressed as an abbé passes through the count’s anteroom as if at home there; the count says he is his friend the Abbé Busoni, just arrived in Paris. Signed the 40,000-franc bond the major cashed with Danglars."},
    {"ch": 69, "text": "Lives in a bare house behind Saint-Sulpice, receiving visitors in a monk’s dress behind a shaded lamp. Says the count is the son of a rich Maltese shipbuilder whom he played with as a boy, has one enemy, an Englishman, and bought the Auteuil house to make it a lunatic asylum."},
-   {"ch": 72, "text": "Villefort counts him as the friend among the two men who gave him incoherent accounts."}
+   {"ch": 72, "text": "Villefort counts him as the friend among the two men who gave him incoherent accounts."},
+   {"ch": 82, "text": "Revealed as the count in disguise: he puts on a cassock, a priest’s wig and a three-cornered hat, and Caderousse knows him at once as the Abbé Busoni. He reminds Caderousse of the diamond he gave him about ten years ago and of the jeweller’s murder."},
+   {"ch": 83, "text": "Caderousse still knows the count as the Abbé Busoni until the wig comes off. When the surgeon and the procureur arrive, the Abbé Busoni is praying beside the body."},
+   {"ch": 84, "text": "Not on the page. In the count’s account, the abbé happened to be spending the night at the house to examine books in the library, and is the source of what the count knows."},
+   {"ch": 94, "text": "An Italian priest called Il Signor Giacomo Busoni rents the house next to Villefort’s, pays six months in advance, moves in that day and has workmen repair it that night."},
+   {"ch": 96, "text": "Not on the page. The count names the Abbé Busoni as one of the two friends who introduced Andrea to him."},
+   {"ch": 103, "text": "A priest in a cassock with a marked Italian accent, who lives next door. He already knows from the fleeing servants that Valentine is dead and has prayed for her; left alone in her room with Noirtier, he bolts both doors.", "ungrounded": "called only the Italian abbé, the abbé or the priest"},
+   {"ch": 104, "text": "The Abbé Busoni watches beside Valentine until daylight, then leaves without calling anyone."},
+   {"ch": 108, "text": "Not on the page. The Abbé Busoni stayed alone with Noirtier beside Valentine’s body; since their talk Noirtier’s despair has given way to calm resignation."},
+   {"ch": 111, "text": "Found with Noirtier, the abbé says he came to pray over Valentine and now prays God to forgive Villefort. He throws off his wig and lets Villefort see first the Count of Monte Cristo, then Edmond Dantès."}
   ],
   "sameAs": [
    {"ch": 44, "id": "p067"}
@@ -917,11 +1098,15 @@
    {"ch": 29, "name": "Madame Morrel", "say": "ma-DAM mo-REL", "fr": "Madame Morrel", "alias": ["madame morrel", "mrs morrel", "morrel’s wife", "morel"], "forms": ["Madame Morrel"]}
   ],
   "groups": [{"ch": 27, "group": "g004"}],
-  "roles": [{"ch": 27, "text": "Morrel’s wife"}],
+  "roles": [
+   {"ch": 27, "text": "Morrel’s wife"},
+   {"ch": 113, "text": "Morrel’s late wife"}
+  ],
   "notes": [
    {"ch": 27, "text": "Has behaved like an angel through all her husband’s troubles.", "ungrounded": "called only his wife"},
    {"ch": 29, "text": "Enters weeping after the news of the Pharaon and sits holding her husband’s hand while Penelon speaks. Her jewels were sold at Beaucaire to meet the firm’s payments."},
-   {"ch": 30, "text": "Watches her husband through the keyhole and sees him writing on stamped paper, which she takes for his will. She and Julie send for Maximilian; she tells him everything when he arrives."}
+   {"ch": 30, "text": "Watches her husband through the keyhole and sees him writing on stamped paper, which she takes for his will. She and Julie send for Maximilian; she tells him everything when he arrives."},
+   {"ch": 113, "text": "Not on the page. She died two years before her husband and is buried beside him at Marseilles.", "ungrounded": "called only Morrel’s wife"}
   ]
  },
  {
@@ -948,7 +1133,14 @@
    {"ch": 51, "text": "Not on the page. Maximilian tells Valentine he dearly loves his sister.", "ungrounded": "called only Maximilian’s sister"},
    {"ch": 57, "text": "Maximilian says not even his sister knows of his love for Valentine.", "ungrounded": "called only my sister"},
    {"ch": 62, "text": "Not on the page. Maximilian says she and Emmanuel have a thousand things to tell the count."},
-   {"ch": 73, "text": "Maximilian plans to take Valentine to his sister’s house; he says she is happily married.", "ungrounded": "called only Maximilian’s sister"}
+   {"ch": 73, "text": "Maximilian plans to take Valentine to his sister’s house; he says she is happily married.", "ungrounded": "called only Maximilian’s sister"},
+   {"ch": 88, "text": "At the Opera with her husband in another box; her brother kisses his hand to them.", "ungrounded": "called only Morrel’s sister"},
+   {"ch": 90, "text": "Not on the page. The count’s will says Maximilian may offer part of his legacy to his sister Julie and her husband."},
+   {"ch": 92, "text": "Not on the page. Emmanuel hurries home so that his wife may not worry; the count sends her his compliments.", "ungrounded": "called only Emmanuel’s wife"},
+   {"ch": 105, "text": "Greets the count in the garden. When Maximilian names him their father’s saviour she throws herself into his arms, then fetches the silk purse from under its glass globe and refuses to give it back."},
+   {"ch": 109, "text": "Not on the page. She tells Château-Renaud she is sure her brother is well.", "ungrounded": "called only Morrel’s sister"},
+   {"ch": 112, "text": "Reminds Emmanuel that her father was once on the point of suicide, and begs the count to restore her brother to peace and happiness. She still trusts Sinbad the Sailor."},
+   {"ch": 117, "text": "Not on the page. Maximilian says he loves his sister Julie but could not bear to see her weep at his death."}
   ]
  },
  {
@@ -965,7 +1157,10 @@
    {"ch": 27, "text": "Morrel’s son, a lieutenant in the army"},
    {"ch": 30, "text": "Morrel’s son, a sub-lieutenant in the 53rd of the line"},
    {"ch": 40, "text": "Captain of Spahis, decorated with the Legion of Honour"},
-   {"ch": 51, "text": "Captain of Spahis, secretly in love with Valentine"}
+   {"ch": 51, "text": "Captain of Spahis, secretly in love with Valentine"},
+   {"ch": 103, "text": "Captain of Spahis, Valentine’s betrothed"},
+   {"ch": 105, "text": "Mourning Valentine, sworn to wait a month"},
+   {"ch": 117, "text": "Valentine’s betrothed, heir to the count"}
   ],
   "notes": [
    {"ch": 27, "text": "A lieutenant in the army, mentioned among the family whose existence deepens Morrel’s sorrows.", "ungrounded": "called only his son"},
@@ -988,7 +1183,26 @@
    {"ch": 73, "text": "Threatens to kill himself if Valentine marries Franz and wins her promise to elope instead. Overhears the doctor’s suspicion of poison, slips into the house, and swears to Noirtier to wait on his decision."},
    {"ch": 74, "text": "Comes alone to the funeral as an acquaintance of Madame de Saint-Méran and is introduced to Franz. Bound by an oath, he hides his feelings and watches uneasily as Franz leaves with Villefort."},
    {"ch": 78, "text": "Waits at the gate in the clover-patch, hears from Valentine that the marriage is off, and gets her promise to meet again the next night. Albert sees him next day walking happily through Paris."},
-   {"ch": 79, "text": "Runs from the Rue Meslay at Noirtier’s summons and hears through Valentine that the old man will help them marry; swears to wait. Hides behind a curtain when Barrois collapses and leaves by the back stairs unseen."}
+   {"ch": 79, "text": "Runs from the Rue Meslay at Noirtier’s summons and hears through Valentine that the old man will help them marry; swears to wait. Hides behind a curtain when Barrois collapses and leaves by the back stairs unseen."},
+   {"ch": 88, "text": "At the Opera with the count, having had a letter from Albert asking him to come; he seizes Albert’s hand to stop the glove. Agrees to be the count’s second without knowing the cause, and answers for Emmanuel."},
+   {"ch": 89, "text": "Leaves the count at the door after the Opera, promising to be with him at seven next morning and to bring Emmanuel.", "ungrounded": "called only Morrel"},
+   {"ch": 90, "text": "Arrives early with Emmanuel to act as the count’s second. He failed to get swords instead of pistols but won the count the first shot at twenty paces; he begs the count to spare Albert and tells him he loves a young girl more than his life."},
+   {"ch": 91, "text": "Leaves the ground in the count’s carriage."},
+   {"ch": 92, "text": "Rides back with the count, still troubled that Albert apologised on the ground. Declines breakfast, admits his heart is elsewhere, promises to come to the count when he needs help, and leaves him in the Champs-Élysées."},
+   {"ch": 93, "text": "Uses his twice-weekly leave to visit Valentine at Noirtier’s breakfast and tells them the duel ended happily. Spells out Noirtier’s order to fetch Valentine’s glass and decanter, finds her fallen on the stairs, and rings for help when she collapses."},
+   {"ch": 94, "text": "Hides in the closet, then runs to the count for help. Tells him of the conversation he overheard in Villefort’s garden, and when the count says to let the deaths go on, cries that he loves Valentine. Sent home with orders to do nothing and wait for news."},
+   {"ch": 100, "text": "Calls on Noirtier every morning for news of Valentine and grows less uneasy each day, remembering the count’s promise that she would be saved if she lived two hours."},
+   {"ch": 101, "text": "Not on the page. The count warns Valentine that her death would cause his; she promises to live for him and her grandfather."},
+   {"ch": 102, "text": "Comes at the usual hour, finds the door open and the house deserted, learns from Noirtier’s eyes that Valentine is in danger and reaches her room as she is pronounced dead."},
+   {"ch": 103, "text": "Carries Noirtier’s armchair upstairs, declares himself Valentine’s betrothed and accuses the house of murder, revealing he overheard Villefort and d’Avrigny in the garden on the night of Madame de Saint-Méran’s death. Sent out at Noirtier’s wish, he will not swear Villefort’s oath and leaves after kissing Valentine’s lips."},
+   {"ch": 104, "text": "Not on the page. Debray notices he is absent from the funeral; Château-Renaud thinks he has only been introduced to Madame de Villefort.", "ungrounded": "called only Morrel"},
+   {"ch": 105, "text": "Watches the burial from a tree on the slope above the vault, then prays alone at the grave. At home he is writing a farewell letter beside his pistols when the count bursts in; told who the count is, he falls at his feet, then swears to wait a month before taking his life."},
+   {"ch": 106, "text": "Not on the page. Albert names him, a Spahi officer they know, among the soldiers who have come through Africa alive.", "ungrounded": "called only Morrel, whom we know"},
+   {"ch": 109, "text": "Not on the page. Château-Renaud has called three times without seeing him; his sister has not seen him for two or three days but is sure he is well.", "ungrounded": "called only Morrel"},
+   {"ch": 111, "text": "Wandering the count’s house like a ghost, he is told to prepare himself, since they leave Paris tomorrow. He asks whether the count has nothing more to do there."},
+   {"ch": 112, "text": "Says farewell to Julie and Emmanuel and leaves with the count, saying he is under his orders for the next month. At Marseilles he shows the count where his father embraced him when the Pharaon came in, then goes to weep at his father’s grave."},
+   {"ch": 113, "text": "Found grieving at his parents’ graves, he asks to stay some days at Marseilles. After hearing the count’s story of a more unhappy man, he renews his promise and goes with him to the harbour."},
+   {"ch": 117, "text": "Wades ashore on Monte Cristo on 5 October, still resolved to die, and refuses the count’s offer of nearly a hundred millions. He swallows the count’s substance, wakes an hour later to find Valentine beside him, and next morning reads the count’s farewell letter."}
   ]
  },
  {
@@ -1007,7 +1221,14 @@
    {"ch": 27, "text": "Son of Fernand and Mercédès"},
    {"ch": 31, "text": "Young Parisian viscount travelling in Italy"},
    {"ch": 39, "text": "Viscount, son of the Count and Countess of Morcerf"},
-   {"ch": 40, "text": "Viscount de Morcerf, meant to marry Eugénie Danglars"}
+   {"ch": 40, "text": "Viscount de Morcerf, meant to marry Eugénie Danglars"},
+   {"ch": 87, "text": "Viscount de Morcerf, seeking his father’s accuser"},
+   {"ch": 88, "text": "Viscount de Morcerf, set on avenging his father"},
+   {"ch": 90, "text": "Viscount de Morcerf, has apologised to the count"},
+   {"ch": 91, "text": "Leaving his father’s house and name"},
+   {"ch": 104, "text": "Entering the army, his fortune given away"},
+   {"ch": 106, "text": "Enlisted as a substitute in the Spahis"},
+   {"ch": 112, "text": "Sailing for Africa as a Spahi"}
   ],
   "notes": [
    {"ch": 27, "text": "Caderousse saw Mercédès at Perpignan during the Spanish war seeing to the education of her son, little Albert."},
@@ -1039,7 +1260,24 @@
    {"ch": 74, "text": "Says the marquise died of grief and that Valentine, and so Franz, inherits a great fortune. Introduces Morrel to Franz at the cemetery and is one of Franz’s witnesses at the contract signing."},
    {"ch": 76, "text": "Arrives in high spirits and stays indifferent when Danglars praises Andrea, mocking the title of prince. Notices Danglars’ suspicious looks after the news from Greece and leaves with the count."},
    {"ch": 77, "text": "Complains that Andrea Cavalcanti is courting Eugénie and that she and her friend snub him. Meets Haydée, swearing never to tell her that his father served hers, and listens to her story of Ali Tepelini’s fall."},
-   {"ch": 78, "text": "Takes the Yanina paragraph as a slur on his father and asks Monte Cristo to be his second, which the count refuses. He goes alone to Beauchamp, demands a retraction and agrees to fight him in three weeks."}
+   {"ch": 78, "text": "Takes the Yanina paragraph as a slur on his father and asks Monte Cristo to be his second, which the count refuses. He goes alone to Beauchamp, demands a retraction and agrees to fight him in three weeks."},
+   {"ch": 84, "text": "Demands a retraction or a duel, then learns from Beauchamp’s proofs that the officer who betrayed Yanina was his father. He burns the papers, weeps for his mother and himself, and says his engagement to Mademoiselle Danglars is broken off."},
+   {"ch": 85, "text": "Says his engagement to Mademoiselle Danglars is happily ended and goes with the count to Normandy, telling him his mother admires him. On the third evening Beauchamp’s letter and newspaper reach him; he nearly faints and rides back to Paris alone."},
+   {"ch": 86, "text": "Back from Normandy, he goes straight to Beauchamp and hears the whole story of the inquiry. Knowing his father is guilty, he guesses before he is told that the veiled witness was Haydée."},
+   {"ch": 87, "text": "Swears to find and kill whoever exposed his father. He forces his way into Danglars’s study and offers to fight him or Cavalcanti, then, told that the count advised the letter to Yanina, decides the count planned it all and goes to demand an explanation."},
+   {"ch": 88, "text": "Says he would gladly die in his father’s stead. Asks his mother whether his father has enemies, then confronts the count in his box at the Opera before witnesses, and is about to throw his glove when he is held back; the count takes it as a challenge."},
+   {"ch": 89, "text": "Not on the page. His mother says he has guessed who the count is and blames him for his father’s misfortunes; the count promises her he shall live.", "ungrounded": "called only her son and the son of Fernand"},
+   {"ch": 90, "text": "Arrives late on horseback, pale and sleepless, having asked all who saw the challenge to witness the duel. Before them he apologises to the count: he has learned of the fisherman Fernand’s treachery towards him, and says the count was justified in avenging himself on his father."},
+   {"ch": 91, "text": "Thanks his seconds coldly when they hint at cowardice and says he means to leave France. Leaves all his possessions in the Rue du Helder with an inventory, taking only his mother’s portrait, tells his valet to say he apologised to the count, and resolves to live without rank, fortune or his father’s name."},
+   {"ch": 92, "text": "Avoids his father on returning home, then leads his mother down the stairs and out of the house, telling her it is no longer their home."},
+   {"ch": 93, "text": "Not on the page. Eugénie calls him dishonoured and says he apologised on the ground; Valentine thinks him innocent of his father’s treason."},
+   {"ch": 94, "text": "Not on the page. The count calls him the worthy son of the countess and asks Maximilian to pity him."},
+   {"ch": 97, "text": "Not on the page. Eugénie says she escaped the Morcerf only to fall into the Cavalcanti.", "ungrounded": "called only ‘the Morcerf’"},
+   {"ch": 104, "text": "Not on the page. M. de Boville says he and his mother gave all his father’s fortune to the hospitals, and that he is entering the army.", "ungrounded": "called only Madame de Morcerf’s son"},
+   {"ch": 106, "text": "Sells his watch and enlists as a substitute in the Spahis for 2,000 francs, half paid now, to earn a name of his own in Africa, and sends his mother to live in M. Dantès’ house at Marseilles. Meeting Debray on the stairs, he tells him he no longer has any friends."},
+   {"ch": 112, "text": "Seen on the deck of a vessel leaving Marseilles for Algiers, in the uniform of a lieutenant, waving his hat to his mother. The count promises Mercédès to promote his happiness."},
+   {"ch": 114, "text": "Not on the page. Danglars remembers his tales of Roman bandits, recognises the cell where he was held, and recalls that he was taxed at 4,000 crowns."},
+   {"ch": 115, "text": "Not on the page. Danglars remembers that Albert de Morcerf spoke of these brigands."}
   ]
  },
  {
@@ -1056,7 +1294,9 @@
   ],
   "roles": [
    {"ch": 27, "text": "Danglars’s second wife, a widow"},
-   {"ch": 47, "text": "Baroness, wife of Baron Danglars"}
+   {"ch": 47, "text": "Baroness, wife of Baron Danglars"},
+   {"ch": 106, "text": "Deserted wife of the absconded banker"},
+   {"ch": 110, "text": "Deserted wife, recognised at her son’s trial"}
   ],
   "notes": [
    {"ch": 27, "text": "A widow, daughter of M. de Servieux, the king’s chamberlain; Danglars married her after his first wife died."},
@@ -1079,7 +1319,19 @@
    {"ch": 69, "text": "Not on the page. Villefort’s inquiry keeps the promise he made her."},
    {"ch": 70, "text": "Anxious and meaning to stay away, she comes to the ball because Villefort tells her it is important to be seen there. She asks Albert whether the count will come."},
    {"ch": 76, "text": "Still uneasy at the count’s name since the dinner at Auteuil, but charmed by him. Blushes when he advises her to secure a fortune of her own, and tells him the Villeforts’ news."},
-   {"ch": 77, "text": "The count asks whether Debray’s misunderstanding was with her; Albert says it was with the baron.", "ungrounded": "called only the baroness"}
+   {"ch": 77, "text": "The count asks whether Debray’s misunderstanding was with her; Albert says it was with the baron.", "ungrounded": "called only the baroness"},
+   {"ch": 81, "text": "Not on the page. Danglars says Andrea’s proposal must be accepted by his wife and daughter.", "ungrounded": "called only the baroness and Danglars’ wife"},
+   {"ch": 85, "text": "Not on the page. Has asked the count for letters of recommendation to Italian theatre managers."},
+   {"ch": 93, "text": "Calls with Eugénie to announce her daughter’s marriage to Prince Cavalcanti, says the family had a narrow escape from the Morcerfs, and notices that Valentine is ill."},
+   {"ch": 95, "text": "Not on the page. Eugénie believes she has provided for herself against her husband’s ruin. She waits to take Eugénie on their visits."},
+   {"ch": 96, "text": "Treats the signing lightly and signs on Madame de Villefort’s arm, regretting Villefort’s absence. Screams and faints when the police enter."},
+   {"ch": 97, "text": "Stays terrified in her boudoir after the guests flee; Louise listens at her door while the girls pack."},
+   {"ch": 99, "text": "Waits in vain in Debray’s rooms, then goes home without suspecting Eugénie has fled. Next morning she goes veiled to Villefort, pleading by their past for Andrea to be let go or the trial delayed, and leaves pale when news of his arrest arrives."},
+   {"ch": 100, "text": "Not on the page. The procureur had told her Valentine was not yet recovered."},
+   {"ch": 106, "text": "Brings Debray her husband’s farewell letter in the secret apartment where they meet. She receives her half of their profits but no word of comfort, and leaves in silence."},
+   {"ch": 109, "text": "Beauchamp thinks he sees her in the court under a veil, ten days after her daughter’s flight and three after her husband’s bankruptcy; Debray dismisses the veiled lady as a foreign princess."},
+   {"ch": 110, "text": "The veiled lady who faints in court. When Benedetto says his mother thought him dead, she cries out and falls into hysterics; as she is carried out her veil drops and she is recognised."},
+   {"ch": 114, "text": "Not on the page. On the road Danglars gives ten minutes’ thought to his wife in Paris.", "ungrounded": "called only his wife in Paris"}
   ],
   "sameAs": [
    {"ch": 67, "id": "p071"}
@@ -1114,7 +1366,15 @@
    {"ch": 53, "text": "Not on the page. The Comte de Morcerf says he served this Albanian chief at Yanina as inspector-general of his troops and owes him his fortune."},
    {"ch": 66, "text": "The count links the name Fernand Mondego with the affairs of Ali Pasha and his fall."},
    {"ch": 77, "text": "Revealed as Haydée’s father. When his garrison treated with the enemy he withdrew to a kiosk on the lake with his gold and powder to await the sultan’s pardon; he was shot and cut down there."},
-   {"ch": 78, "text": "The Yanina paragraph says his castle was given up to the Turks by a French officer named Fernand whom he trusted."}
+   {"ch": 78, "text": "The Yanina paragraph says his castle was given up to the Turks by a French officer named Fernand whom he trusted."},
+   {"ch": 84, "text": "Not on the page. Named in the attestation as the master whose castle Fernand Mondego surrendered; Beauchamp says he made Mondego governor-general."},
+   {"ch": 85, "text": "Not on the page. Named in the new paragraph as the benefactor whom the French officer sold to the Turks."},
+   {"ch": 86, "text": "Not on the page. Morcerf says the pasha trusted him to the last and on his death-bed left his wife and daughter in his care; Haydée recalls her mother saying Morcerf raised his head on the point of a spear."},
+   {"ch": 87, "text": "Not on the page. Danglars says he would never have thought of writing to Yanina had he known anything of Ali Pasha’s misfortunes."},
+   {"ch": 88, "text": "Not on the page. Maximilian has heard that the Greek girl he saw in the count’s box is his daughter."},
+   {"ch": 89, "text": "Not on the page. Mercédès asks what Fernand Mondego’s betrayal of Ali Tepelini can matter to the count."},
+   {"ch": 90, "text": "Not on the page. The count’s will calls Haydée the daughter of Ali Pasha of Yanina; Albert speaks of Fernand Mondego’s treachery towards him."},
+   {"ch": 92, "text": "Not on the page. The count accuses Morcerf of betraying, selling and murdering his benefactor Ali.", "ungrounded": "called only Ali"}
   ]
  },
  {
@@ -1127,13 +1387,16 @@
   "roles": [
    {"ch": 28, "text": "Chief clerk of Thomson & French of Rome"},
    {"ch": 29, "text": "Confidential clerk of Thomson & French of Rome"},
-   {"ch": 50, "text": "Stranger the Morrels believe saved their house"}
+   {"ch": 50, "text": "Stranger the Morrels believe saved their house"},
+   {"ch": 89, "text": "The count in disguise"}
   ],
   "notes": [
    {"ch": 28, "text": "A man of about thirty with an English accent, calling on the mayor and on M. de Boville about Morrel’s debts. He buys Boville’s 200,000-franc claim at full value in bank-notes and asks only to see the prison registers on the Abbé Faria, who he says educated him at Rome. Left to read, he studies the file on Edmond Dantès and quietly pockets the accusation.", "ungrounded": "called only the Englishman, chief clerk of Thomson & French"},
    {"ch": 29, "text": "Calls on Morrel the day after seeing M. de Boville, holding 287,500 francs of his bills. He hears Penelon’s story, correcting the captain’s seamanship, then renews the bills for three months to 5 September on his own authority. He tells Julie to obey a letter she will one day receive signed Sinbad the Sailor and leaves with Penelon."},
    {"ch": 30, "text": "Left Marseilles a day or two after his visit, having dealt only with the mayor, the inspector of prisons and Morrel. Morrel cannot understand his generosity, puts it down to self-interest, and waits for him to call at eleven on the 5th to collect 287,500 francs; he charges Maximilian to repay his house first."},
-   {"ch": 50, "text": "Recalled as the man who called on Morrel on 5 June 1829 and wrote to Julie on 5 September; the Morrels believe he was their benefactor. Thomson & French deny the service, and Penelon saw him at Trieste four years ago boarding a yacht.", "ungrounded": "called only the Englishman, the confidential clerk of Thomson & French"}
+   {"ch": 50, "text": "Recalled as the man who called on Morrel on 5 June 1829 and wrote to Julie on 5 September; the Morrels believe he was their benefactor. Thomson & French deny the service, and Penelon saw him at Trieste four years ago boarding a yacht.", "ungrounded": "called only the Englishman, the confidential clerk of Thomson & French"},
+   {"ch": 89, "text": "Not on the page. The narrator reveals that the clerk of Thomson & French who paid M. de Boville 200,000 francs and took Danglars’s letter from the file was the Count of Monte Cristo.", "ungrounded": "called only a clerk from the house of Thomson & French"},
+   {"ch": 105, "text": "Not on the page. The count tells Maximilian that he is the man who saved their father and sent the purse to Julie and the Pharaon to old Morrel.", "ungrounded": "not named; the count speaks of himself as the one who sent the purse"}
   ]
  },
  {
@@ -1158,7 +1421,15 @@
    {"ch": 50, "text": "Took over Morrel’s business, made 250,000 francs in six years, then closed the house rather than sell the Morrel name to M. Delaunay. Bought the house in the Rue Meslay and lets the workshops and pavilions."},
    {"ch": 51, "text": "Not on the page. Maximilian tells Valentine he dearly loves his brother-in-law.", "ungrounded": "called only Maximilian’s brother-in-law"},
    {"ch": 62, "text": "Not on the page. Maximilian says he and Julie have a thousand things to tell the count."},
-   {"ch": 73, "text": "Maximilian says he would write his brother-in-law a farewell letter before taking his life.", "ungrounded": "called only Maximilian’s brother-in-law"}
+   {"ch": 73, "text": "Maximilian says he would write his brother-in-law a farewell letter before taking his life.", "ungrounded": "called only Maximilian’s brother-in-law"},
+   {"ch": 88, "text": "At the Opera in another box with his wife. The count asks him, through Maximilian, to be his second witness."},
+   {"ch": 89, "text": "Not on the page. Morrel promises to bring him to the count at seven next morning."},
+   {"ch": 90, "text": "Comes with Maximilian and goes with the count to the ground as his second. The count’s will says Maximilian may share his legacy with him and Julie."},
+   {"ch": 91, "text": "Leaves the ground in the count’s carriage."},
+   {"ch": 92, "text": "Openly delighted at the peaceful end of the affair, he asks to be set down at his door so that his wife need not worry."},
+   {"ch": 105, "text": "Embraces the count and asks why he hid himself so long from the family who revered their unknown benefactor. The count asks him to watch over Maximilian."},
+   {"ch": 112, "text": "Talks over the sudden catastrophes of Morcerf, Danglars and Villefort as the judgement of Providence, and calls the departing count an angel; the count says he is only a man."},
+   {"ch": 117, "text": "Not on the page. Maximilian says Emmanuel would tear the weapon from his hand."}
   ]
  },
  {
@@ -1193,7 +1464,8 @@
    {"ch": 29, "text": "Bronzed old seaman who was at the helm when the storm struck. He tells how the Pharaon sprang a leak and sank, how he threw the captain into the boat, and how La Gironde rescued the eight men after three days. He speaks for the crew in taking only fifty francs each, and the Englishman takes him aside in the courtyard."},
    {"ch": 30, "text": "Meets Morrel on Gaumard’s staircase in new clothes and is oddly embarrassed; Morrel supposes he has found another ship. He is on the deck of the new Pharaon making signals to Morrel."},
    {"ch": 40, "text": "Maximilian has heard from this old sailor tales of Monte Cristo like Albert’s."},
-   {"ch": 50, "text": "Now gardener to the family, still calling Julie “Mademoiselle Julie”. Four years ago at Trieste he saw the Englishman who had called on Morrel boarding a yacht, but did not speak to him."}
+   {"ch": 50, "text": "Now gardener to the family, still calling Julie “Mademoiselle Julie”. Four years ago at Trieste he saw the Englishman who had called on Morrel boarding a yacht, but did not speak to him."},
+   {"ch": 105, "text": "Busy as gardener grafting Bengal roses when the count arrives."}
   ]
  },
  {
@@ -1262,7 +1534,10 @@
    {"ch": 74, "text": "Rides with Villefort at the funeral and agrees to sign the marriage contract that day. Unmoved when Noirtier disinherits Valentine, he insists on answering Noirtier’s summons in person."},
    {"ch": 75, "text": "Reads aloud the account of his father’s death and begs to know the killer. Learns from Noirtier that it was Noirtier himself, and falls powerless into a chair."},
    {"ch": 76, "text": "Not on the page. Madame Danglars says he declined the marriage with the Villeforts’ daughter the previous morning, for no known reason."},
-   {"ch": 78, "text": "Leaves Noirtier’s room shaken and writes to Villefort that an alliance between the families is now impossible, reproaching him for not saying so first."}
+   {"ch": 78, "text": "Leaves Noirtier’s room shaken and writes to Villefort that an alliance between the families is now impossible, reproaching him for not saying so first."},
+   {"ch": 88, "text": "Not on the page. Albert sends word asking him to be at the Opera that evening."},
+   {"ch": 90, "text": "Comes to the ground with Debray at Albert’s request, having also been asked to the Opera to witness the challenge."},
+   {"ch": 91, "text": "Not on the page. Albert means to ask him for a small loan to live on."}
   ]
  },
  {
@@ -1297,7 +1572,9 @@
    {"ch": 34, "text": "Sent out by Albert to find a cart and oxen, comes back instead with the Count of Monte Cristo’s offer of his carriage and windows. Calls the count a very great nobleman, Maltese or Sicilian, noble as a Borghese and rich as a gold mine. Keeps the execution notices for his guests and leads the friends across the landing to the count’s rooms."},
    {"ch": 35, "text": "Not on the page. The count calls him a blockhead for never mentioning the young men’s difficulty, and sends to ask whether he has received the tavoletta."},
    {"ch": 36, "text": "Receives the friends at his hotel, finds them ready-made Roman peasant costumes for the next day, and passes on the count’s messages. His table compares badly with the count’s."},
-   {"ch": 37, "text": "Fusses over Franz at dinner, sends word to the ball when the messenger arrives, and is visibly alarmed by the letter. At Franz’s request he asks the count to receive him."}
+   {"ch": 37, "text": "Fusses over Franz at dinner, sends word to the ball when the messenger arrives, and is visibly alarmed by the letter. At Franz’s request he asks the count to receive him."},
+   {"ch": 114, "text": "Old Pastrini receives Danglars at his hotel door, hat in hand, and interprets for him with the postilion when he leaves for the Ancona road."},
+   {"ch": 115, "text": "Not on the page. Peppino has learnt his French from frequenting Signor Pastrini’s house."}
   ]
  },
  {
@@ -1349,7 +1626,15 @@
    {"ch": 57, "text": "Maximilian recalls that the count’s Nubian saved Madame de Villefort and her son.", "ungrounded": "called only his Nubian"},
    {"ch": 62, "text": "Follows the count to Auteuil.", "ungrounded": "named only by the short name Ali, which the data does not track as a form"},
    {"ch": 77, "text": "Answers the gong with two chibouques of latakia, carries messages to Haydée and stands guard at her door."},
-   {"ch": 78, "text": "Loads the count’s pistols at the shooting-gallery and brings him water and a towel."}
+   {"ch": 78, "text": "Loads the count’s pistols at the shooting-gallery and brings him water and a towel."},
+   {"ch": 82, "text": "Arms the count with a carbine and pistols, waits beside him with an Arabian hatchet and keeps watch on the man in the street. He fetches the cassock and hat for the count’s disguise, and runs out with his master when Caderousse cries for help."},
+   {"ch": 83, "text": "Helps carry Caderousse indoors and undress him, then is sent to fetch Villefort and to wake the porter to fetch a surgeon. He returns with the procureur."},
+   {"ch": 85, "text": "Drives the count’s carriage to Normandy at great speed, and saddles a horse for Albert when he leaves."},
+   {"ch": 89, "text": "Brings the count his pistols with the ivory cross."},
+   {"ch": 90, "text": "Answers the count’s bell and is sent to take his sealed will to his solicitor."},
+   {"ch": 111, "text": "Not on the page. Haydée has taken him away with her."},
+   {"ch": 112, "text": "Places the count’s letter before Noirtier and, imitating the old man, closes his eyes to show that he said yes. He rides with the count’s carriage out of Paris."},
+   {"ch": 117, "text": "Brings pipes and coffee, mute and attentive, after Maximilian swallows the substance, and disappears."}
   ]
  },
  {
@@ -1368,7 +1653,9 @@
    {"ch": 37, "text": "Had Albert lured out of Rome and held in the catacombs of St. Sebastian for a ransom of four thousand piastres, having himself driven the peasants’ carriage disguised as the coachman. Reads Cæsar’s Commentaries in his camp; when the count reminds him of his promise to respect the count’s friends, he threatens his men, apologises, frees Albert and lights the party out himself."},
    {"ch": 38, "text": "Talked about only. Franz recalls the count’s talk with him at the Colosseum, and Albert recalls being freed from his hands."},
    {"ch": 40, "text": "Held Albert in the Catacombs of Saint Sebastian for four thousand crowns and freed him at two words from the count. The count says he has known Vampa for over ten years, since he was a shepherd boy, once captured him with a dozen of his band and let them go on condition they respect him and his friends."},
-   {"ch": 53, "text": "Not on the page. The winning horse at the Jockey Club race is entered under his name."}
+   {"ch": 53, "text": "Not on the page. The winning horse at the Jockey Club race is entered under his name."},
+   {"ch": 114, "text": "The captain of the band, found reading Plutarch’s Life of Alexander in his crypt in the catacombs of St. Sebastian. He looks at Danglars and orders him taken to bed; Danglars recognises him as Luigi Vampa."},
+   {"ch": 116, "text": "Demands the whole five millions as ransom and says a higher chief forbids them to shed Danglars’s blood. When Danglars begs for his life he reminds him that some have died of hunger, then on the count’s orders feeds him and leaves him free by a road."}
   ]
  },
  {
@@ -1459,7 +1746,10 @@
   "roles": [
    {"ch": 33, "text": "A name Franz has heard in Rome"},
    {"ch": 34, "text": "Rich nobleman lodging on the same floor as Franz and Albert"},
-   {"ch": 40, "text": "Mysterious, immensely rich nobleman newly arrived in Paris"}
+   {"ch": 40, "text": "Mysterious, immensely rich nobleman newly arrived in Paris"},
+   {"ch": 89, "text": "Edmond Dantès under a new name, bent on revenge"},
+   {"ch": 112, "text": "Edmond Dantès under a new name, his work in Paris done"},
+   {"ch": 117, "text": "Gone from Monte Cristo with Haydée"}
   ],
   "notes": [
    {"ch": 33, "text": "Not on the page. Franz recalls that this name, heard the previous evening, stirred him as the name Sinbad the Sailor does now."},
@@ -1492,7 +1782,7 @@
    {"ch": 62, "text": "Arrives at Auteuil at five and walks through the transformed house without a word of praise. Receives his guests, tells Madame Danglars how his huge porcelain jars were raised from the sea, and tells Bertuccio his fright is a dream before calling for dinner."},
    {"ch": 63, "text": "Hosts an Oriental feast for his guests and shows off fish carried alive from Russia and Italy. Takes the company to the red room and its secret stair, then declares before the king’s attorney that a crime was committed in the house, watching Villefort and Madame Danglars as he speaks.", "ungrounded": "called the count and Monte Cristo"},
    {"ch": 64, "text": "Lets his guests leave as they arranged. Andrea tells Caderousse that it was the count who found the major for him."},
-   {"ch": 66, "text": "Receives Danglars after seeing the Abbé Busoni, sets out his three classes of fortune and offers to lend him money. Hints that Cavalcanti might give Andrea millions on marrying a banker’s daughter, and suggests Danglars ask his correspondent at Yanina what part Fernand Mondego played in the fall of Ali Tepelini.", "ungrounded": "called the count and Monte Cristo"},
+   {"ch": 66, "text": "Receives Danglars, sets out his three classes of fortune and offers to lend him money. Hints that Cavalcanti might give Andrea millions on marrying a banker’s daughter, and suggests Danglars ask his correspondent at Yanina what part Fernand Mondego played in the fall of Ali Tepelini.", "ungrounded": "called the count and Monte Cristo"},
    {"ch": 67, "text": "Not on the page. Villefort believes he knows the secret, since he spoke of a child dug up in the Auteuil garden; Madame Danglars noticed he touched nothing at his own table."},
    {"ch": 68, "text": "Tells Albert that Danglars would pay double to break off the match and seems taken with another. Turns pale when Albert praises his mother, accepts the invitation to the ball, and says he never saw Andrea until a few days ago and will not vouch for him.", "ungrounded": "called the count and Monte Cristo"},
    {"ch": 69, "text": "Said to be M. Zaccone, son of a Maltese shipbuilder. Disguised as an English lord who calls himself the count’s enemy, he gives the envoy another past, then takes the disguise off."},
@@ -1502,7 +1792,44 @@
    {"ch": 73, "text": "Receives Franz and Albert while Maximilian is visiting. Two days later he is more affectionate than ever towards Maximilian, who almost confides in him.", "ungrounded": "called the count and Monte Cristo"},
    {"ch": 76, "text": "Calls on the Danglars, advises the baroness to build a fortune of her own, and tells Danglars that he himself does not really know Andrea. Agrees to speak to Albert’s father for Danglars, and smiles at Andrea’s Corsican song, which reminds him of Benedetto.", "ungrounded": "called the count and Monte Cristo"},
    {"ch": 77, "text": "Has promised Danglars to urge the Comte de Morcerf towards a settlement. Presents Albert to Haydée, tells her in Greek to name neither the traitor nor the treason, and says he bought her from the Sultan Mahmoud for an emerald."},
-   {"ch": 78, "text": "Found shooting playing-cards into a perfect suit at Gosset’s gallery. He advises Albert to ask Haydée about Yanina and to see Beauchamp alone, but refuses to be his second or teach him to shoot or fence.", "ungrounded": "called the count and Monte Cristo"}
+   {"ch": 78, "text": "Found shooting playing-cards into a perfect suit at Gosset’s gallery. He advises Albert to ask Haydée about Yanina and to see Beauchamp alone, but refuses to be his second or teach him to shoot or fence.", "ungrounded": "called the count and Monte Cristo"},
+   {"ch": 81, "text": "Not on the page. Andrea says he refused to propose for him but will answer Danglars’ questions, gave him a draft for twenty thousand francs, and lives at No. 30 Champs-Élysées with a mahogany secretaire in his dressing-room; he will spend the next day and night at Auteuil."},
+   {"ch": 82, "text": "Warned by an anonymous letter, he empties his Champs-Élysées house and waits in the dark with Ali, wearing a tunic of steel mail. Recognising the burglar as Caderousse, he disguises himself as the Abbé Busoni, disarms him when he strikes with a knife, makes him write to Danglars that Andrea is an escaped convict, and lets him go by the window."},
+   {"ch": 83, "text": "Keeps the dying Caderousse alive with drops from a phial, writes his deposition against Benedetto and tells him he let the attack happen as God’s justice. He takes off his wig, says he is neither the abbé nor the Englishman Caderousse takes him for, swears by his father’s tomb and whispers a name too low to be heard; over the corpse he says “One!”", "ungrounded": "called the count and Monte Cristo"},
+   {"ch": 84, "text": "Not on the page. Tells everyone the attempted robbery happened while he was at Auteuil, and that he knows only what the Abbé Busoni told him. Albert loves him and goes with Beauchamp to call on him.", "ungrounded": "called the count and Monte Cristo"},
+   {"ch": 85, "text": "Says he has opposed the Cavalcanti match and sends the major’s papers to Danglars like Pilate, washing his hands. Takes Albert to his house by the sea in Normandy, tells him he holds the power of life and death over Bertuccio; when Albert collapses over Beauchamp’s letter, he murmurs that the sin of the father falls on the children, and after Albert leaves he reads the paragraph about the Count of Morcerf.", "ungrounded": "called the count and Monte Cristo"},
+   {"ch": 86, "text": "Not on the page. El-Kobbir’s record says he ransomed Haydée, aged eleven, with an emerald worth 800,000 francs. Haydée calls him her foster-father, says he has been in Normandy three days and knows nothing of her step."},
+   {"ch": 87, "text": "Not on the page, and absent from Paris. Danglars says the count told him to write to Yanina and knew both the answer and the name Fernand Mondego; Albert recalls Haydée’s story and the trip to Normandy and decides the count arranged it all."},
+   {"ch": 88, "text": "Coolly orders Albert out of his box, takes his glove as a challenge thrown and promises to return it wrapped round a bullet. Tells Maximilian it was through Haydée that the Chamber learned of the Count of Morcerf’s treason, that he will kill Albert, and that the true cause is known only to God and to him; he leaves Albert the choice of arms."},
+   {"ch": 89, "text": "Admits to Mercédès that he is Edmond and that he bought Danglars’s letter for 200,000 francs; the narrator reveals he took it from the file disguised as a clerk of Thomson & French. Swears his vengeance is on the fisherman Fernand, but at her plea promises to spare her son and resolves to die in the duel instead."},
+   {"ch": 90, "text": "Spends the night resolved to die in the duel, adds a codicil declaring his death his own choice, and leaves Maximilian twenty millions hidden in his grotto at Monte Cristo, wishing him to marry Haydée, already his heiress. Tells Morrel that Albert will kill him, then accepts Albert’s public apology and believes himself the emissary of God."},
+   {"ch": 91, "text": "Bows to the young men and leaves the ground with Maximilian and Emmanuel. His letter, brought by Bertuccio, offers Mercédès the hundred and fifty louis he buried twenty-four years ago under the fig-tree in his father’s garden on the Allées de Meilhan, and reminds Albert that his father let the count’s father die in poverty."},
+   {"ch": 92, "text": "Promises Maximilian his help if he meets any obstacle, then sends Bertuccio off with the letter for Mercédès and wonders whether he may love again as Haydée greets him. When Morcerf names his past and demands his real name, he changes into a sailor’s jacket and hat and stands before him as the man whose betrothed, Mercédès, Morcerf married."},
+   {"ch": 93, "text": "Not on the page. Morrel leaves him to keep his appointment; Eugénie says Albert challenged him at the Opera and apologised on the ground.", "ungrounded": "called Monte Cristo and the count"},
+   {"ch": 94, "text": "Tells Maximilian that Morcerf has shot himself, then names the Villefort house and its three deaths and says God’s justice should be left to run its course. Hearing that Maximilian loves Valentine he cries out like a wounded lion, says he is bitten by the serpent he was watching, and promises that if she is not dead by noon she will not die.", "ungrounded": "called Monte Cristo and the count"},
+   {"ch": 95, "text": "Not on the page. Danglars recalls a lecture from him on credit being a banker’s life.", "ungrounded": "called only M. de Monte Cristo"},
+   {"ch": 96, "text": "Refuses Andrea’s request to stand in for his father, saying he does not even know him, but agrees to sign the contract. At the signing he tells how Caderousse’s waistcoat was found with a letter to Danglars inside and says he sent both to the king’s attorney."},
+   {"ch": 97, "text": "Not on the page. Asked by Eugénie for letters to the theatre directors at Rome and Naples, he understood her fear of travelling as a woman and procured her a man’s passport.", "ungrounded": "called only M. de Monte Cristo"},
+   {"ch": 100, "text": "Enters Valentine’s room through the library door from the next house, which he has rented, and tastes her drink before letting her take it. Says he has watched for four nights for Maximilian’s sake, emptying the poison and giving her a red liquid instead, and that he has seen the person who pours it."},
+   {"ch": 101, "text": "Watches from the library door, then tastes the glass and finds a narcotic dissolved in alcohol. Explains Madame de Villefort’s motive, warns Valentine she may wake in a vault or coffin, gives her a pastille from his emerald box and empties most of the glass into the fireplace so it seems she drank it."},
+   {"ch": 102, "text": "Not on the page. Maximilian trusts his promise that Valentine would live; every night he has sent him news, confirmed next morning by Noirtier.", "ungrounded": "called only Monte Cristo and the count"},
+   {"ch": 104, "text": "Calls on Danglars, flatters his wealth and pockets five bonds of a million francs each, leaving a receipt for his six-million credit and waiving the balance. He leaves just as M. de Boville arrives for the same money, and drives straight to the bank."},
+   {"ch": 105, "text": "Joins the funeral on foot, watching only for Maximilian, then follows him home, breaks the glass of his door and takes his farewell letter from him. To stop him dying he reveals that he saved his father and sent the purse and the Pharaon, promises a cure within a month, and announces that he will leave the country within a week."},
+   {"ch": 106, "text": "Not on the page. The chapter opens the day after his call on Danglars.", "ungrounded": "called only Monte Cristo"},
+   {"ch": 107, "text": "Not on the page. Andrea hints that the very rich gentleman of the Champs-Élysées, whose house he robbed, is his father; Bertuccio says the man is too highly favoured by Heaven to be the father of such a wretch."},
+   {"ch": 108, "text": "Not on the page. The murder of Caderousse, like every affair he has touched, causes a great sensation in Paris."},
+   {"ch": 109, "text": "Not at the trial. Debray says he was duped by the Cavalcanti for 100,000 francs; Beauchamp says he is part of the case, since Caderousse was murdered leaving his house and the waistcoat was found there."},
+   {"ch": 111, "text": "Shown the bodies of Madame de Villefort and Edward, he turns pale, feels he has passed the bounds of vengeance and tries in vain for a quarter of an hour to revive the child. Seeing Villefort mad, he flees the house doubting his right to have done what he did, and tells Maximilian they leave Paris tomorrow."},
+   {"ch": 112, "text": "Takes Maximilian from his sister’s house, telling Julie and Emmanuel they will probably never see him again, and asks Julie whether she still trusts Sinbad the Sailor. On the hill of Villejuif he bids Paris farewell, his mission accomplished; at Marseilles he visits Mercédès, offers her half of Morcerf’s fortune if Albert agrees, and tells her he has been the instrument of God."},
+   {"ch": 113, "text": "Revisits the Château d’If to settle his doubts, hears his own story told as a legend, and takes the abbé’s manuscript as a sign; leaving, he murmurs Haydée’s name. At the cemetery he tells Maximilian he will expect him at the Island of Monte Cristo on 5 October, when a yacht called the Eurus will bring him from Bastia, and sails for Italy."},
+   {"ch": 114, "text": "Not on the page. Danglars draws five millions at Thomson & French in Rome on the receipt of the Count of Monte Cristo."},
+   {"ch": 116, "text": "The invisible chief, in a cloak, asks Danglars if he repents, forgives him and declares himself Edmond Dantès, whose father Danglars condemned to die of hunger. He tells him the five millions have been restored to the hospitals, lets him keep 50,000 francs and orders him freed."},
+   {"ch": 117, "text": "Receives Maximilian in the grotto, gives him what Maximilian takes for poison, then brings Valentine to him and says he has vanquished death in atonement. When Haydée confesses her love he accepts his fate and leaves with her; his letter, signed Edmond Dantès, Count of Monte Cristo, leaves the grotto, his Paris house and his château at Tréport to Maximilian."}
+  ],
+  "sameAs": [
+   {"ch": 82, "id": "p023"},
+   {"ch": 89, "id": "edmond"},
+   {"ch": 89, "id": "p032"}
   ]
  },
  {
@@ -1536,7 +1863,10 @@
    {"ch": 36, "text": "The count says he used the crowd’s attention on his companion to slip away, without thanking the priests who had accompanied him."},
    {"ch": 37, "text": "The cloaked messenger who brings Albert’s letter and will not come up to Franz’s rooms, but runs to the count’s whistle and kisses his hand: the count saved his life a week ago. He explains how Albert was taken and guides the count and Franz, dressed as a shepherd, past the sentries into the catacombs."},
    {"ch": 38, "text": "Talked about only. Franz tells Albert that the count promised Vampa to obtain his release, and the narrator confirms the promise was kept."},
-   {"ch": 40, "text": "Albert asks whether it was Peppino whose life the count bought from the Pope with an emerald; the count answers only that perhaps it was."}
+   {"ch": 40, "text": "Albert asks whether it was Peppino whose life the count bought from the Pope with an emerald; the count answers only that perhaps it was."},
+   {"ch": 114, "text": "Follows Danglars from Pastrini’s hotel to Thomson & French, confirms the sum with the clerk while telling his rosary, and rides behind the carriage. The next night he guides the captive down into the catacombs by torchlight and presents him to the captain as fine spoil."},
+   {"ch": 115, "text": "Mounts guard at Danglars’s door with chick-peas, grapes and Orvieto, and speaks good French from frequenting Pastrini’s house. He sells the banker food at a fixed price of 100,000 francs, knows his account with Thomson & French, and takes his signed draft for the band’s banker."},
+   {"ch": 116, "text": "Tells Danglars that water is scarcer than wine and every bottle of wine costs 25,000 francs and fetches the master; later he will not answer when Danglars offers 1,000 francs for a mouthful of bread."}
   ]
  },
  {
@@ -1619,7 +1949,9 @@
    {"ch": 48, "text": "The count’s slave"},
    {"ch": 49, "text": "Young Greek woman living in the count’s house"},
    {"ch": 71, "text": "Slave the count bought and adopted as his daughter"},
-   {"ch": 77, "text": "Daughter of Ali Tepelini, the count’s slave"}
+   {"ch": 77, "text": "Daughter of Ali Tepelini, the count’s slave"},
+   {"ch": 86, "text": "Ali Tepelini’s daughter, ransomed by the count"},
+   {"ch": 117, "text": "The count’s beloved, gone with him"}
   ],
   "notes": [
    {"ch": 34, "text": "Sits in Greek national dress at the front of a box opposite the countess, watching the ballet with childlike delight. Countess G. says she has been at Rome all season, never missing a performance, attended sometimes by a black servant and sometimes by the pale man now in shadow behind her. Nobody knows who she is or where she comes from.", "ungrounded": "called the Greek girl, the fair Albanian, the Albanian lady"},
@@ -1632,7 +1964,18 @@
    {"ch": 70, "text": "Not on the page. Was at the Opera with the count the night before; she does not come to the ball because her place in his household is not understood.", "ungrounded": "called only the Greek princess"},
    {"ch": 71, "text": "The young woman seen with the count at the Opera. He says she is a prince’s daughter whom he bought as a slave at Constantinople and has adopted as his daughter.", "ungrounded": "called only a young and lovely woman, a slave and the daughter of a prince"},
    {"ch": 77, "text": "Daughter of Ali Tepelini and Vasiliki. Tells Albert, in Italian, how at four she saw her father killed in his island refuge, lost her mother at Constantinople and was sold as a slave."},
-   {"ch": 78, "text": "The count suggests Albert ask her what part, if any, his father had in the vizier’s defeat and death; Albert refuses."}
+   {"ch": 78, "text": "The count suggests Albert ask her what part, if any, his father had in the vizier’s defeat and death; Albert refuses."},
+   {"ch": 85, "text": "Before leaving, the count tells her his plans and leaves everything in her care."},
+   {"ch": 86, "text": "Writes to the committee and appears veiled in Greek dress. She shows the registers of her birth and baptism and El-Kobbir’s record of her sale, says she has long sought to avenge her father, names Morcerf as Fernand Mondego, who betrayed him, stabbed Selim and sold her and her mother, and leaves calmly after the verdict."},
+   {"ch": 87, "text": "Not on the page. Albert recalls that the count let her tell of Ali’s death in front of Albert, and suspects he warned her in Romaic not to name Albert’s father."},
+   {"ch": 88, "text": "Not on the page. The count confirms to Maximilian that she is the daughter of Ali Pasha and that the Chamber learned of the treason through her."},
+   {"ch": 89, "text": "Not on the page. The count calls the affair of Yanina one between the French captain and the daughter of Vasiliki.", "ungrounded": "called only the daughter of Vasiliki"},
+   {"ch": 90, "text": "Found asleep by the count’s door at dawn, she reads his will, asks whether he means to die, tears it in four and faints. For the first time the count wonders whether she loves him otherwise than as a daughter."},
+   {"ch": 92, "text": "Runs down radiant to meet the count on his safe return and fears Morcerf’s visit. He swears to her by his father’s tomb that no misfortune will fall on him, and kisses her forehead."},
+   {"ch": 105, "text": "Not on the page. The count says she left the night before to wait for him, and offers Maximilian her apartment."},
+   {"ch": 111, "text": "Not on the page. She has taken Ali away with her."},
+   {"ch": 113, "text": "Not on the page. Passing the Catalans on his way back, the count murmurs her name with a tenderness close to love."},
+   {"ch": 117, "text": "Told she will be free tomorrow and restored to her father’s riches and name, she says she would die if he left her, and confesses she loves him as father, brother and husband. She leaves Monte Cristo with him."}
   ]
  },
  {
@@ -1664,7 +2007,18 @@
    {"ch": 63, "text": "Not on the page. The count says his steward handled the purchase of the house without telling him whom it was bought from.", "ungrounded": "called only the count’s steward"},
    {"ch": 67, "text": "Not named. Villefort speaks of the Corsican who declared a vendetta against him, followed him from Nîmes, stabbed him in the Auteuil garden and saw him bury the chest; he supposes this man took the child.", "ungrounded": "called only the Corsican"},
    {"ch": 68, "text": "Reports to the count that a woman went to the Palais and stayed an hour and a half. Sent that evening to find a small estate in Normandy."},
-   {"ch": 72, "text": "Villefort supposes that the Corsican told his story to a priest, who repeated it.", "ungrounded": "called only the Corsican"}
+   {"ch": 72, "text": "Villefort supposes that the Corsican told his story to a priest, who repeated it.", "ungrounded": "called only the Corsican"},
+   {"ch": 82, "text": "Back from Normandy, he reports that the house is ready and the sloop lies at anchor with a crew of six. He has already bought eight fresh horses and posted them on the road to Tréport."},
+   {"ch": 84, "text": "Not on the page. Turns pale whenever Benedetto’s name is mentioned."},
+   {"ch": 85, "text": "Sends couriers ahead to have relays ready on the road to Normandy. The count says he is alone in the world, uses his master’s money freely, and that the count holds the power of life and death over him."},
+   {"ch": 90, "text": "Not on the page. The count’s will says Bertuccio knows the secret of the grotto at Monte Cristo where twenty millions are hidden."},
+   {"ch": 91, "text": "Hands Albert a letter from the count at the door and disappears before Albert can speak to him."},
+   {"ch": 92, "text": "Waits for the count at the Barrière du Trône and again at the house, and reports that Mercédès is about to leave her home. The count gives him a letter to deliver."},
+   {"ch": 94, "text": "Not on the page. Has brought the count something in haste, which the count is reading with an angry look when Maximilian arrives."},
+   {"ch": 107, "text": "Visits Benedetto in La Force with an order for a private room, and says no one sent him; he recognised him riding in the Champs-Élysées. Forbids him to name the count as his father, warns him he has fallen into terrible hands, and promises to tell him who his father is, returning tomorrow."},
+   {"ch": 108, "text": "Not on the page. He has paid his second visit to Benedetto, at which Benedetto was to learn his father’s name."},
+   {"ch": 110, "text": "Not on the page. In Benedetto’s account, a man sworn to vengeance against his father stabbed him in the garden, dug up the child and took him to the foundling asylum.", "ungrounded": "called only a man who had sworn vengeance against Benedetto’s father"},
+   {"ch": 111, "text": "Not on the page. He stays behind with Noirtier when the count leaves Paris."}
   ]
  },
  {
@@ -1718,7 +2072,8 @@
   "groups": [{"ch": 39, "group": "g006"}],
   "roles": [
    {"ch": 39, "text": "Private secretary to the minister"},
-   {"ch": 46, "text": "Private secretary to the Minister of the Interior"}
+   {"ch": 46, "text": "Private secretary to the Minister of the Interior"},
+   {"ch": 106, "text": "Minister’s secretary, now rich from speculation"}
   ],
   "notes": [
    {"ch": 39, "text": "Tall, fair and supercilious, with an eye-glass; private secretary to a minister, with twenty-five thousand francs a year besides his place. Arrives early after a night writing despatches, wearing the new Spanish order of Charles III, and explains that Don Carlos is to be lodged at Bourges. Dined the night before at Villefort’s."},
@@ -1737,7 +2092,18 @@
    {"ch": 68, "text": "Not on the page. Among the count’s dinner guests."},
    {"ch": 74, "text": "Rides to the funeral with his friends, asks what the marquise died of, and asks Franz how Valentine is bearing it."},
    {"ch": 76, "text": "Not on the page. Neither the count nor Madame Danglars has seen him for three or four days; he once told the count she was the one who speculated."},
-   {"ch": 77, "text": "No longer seen at the Danglars house after a misunderstanding with the baron."}
+   {"ch": 77, "text": "No longer seen at the Danglars house after a misunderstanding with the baron."},
+   {"ch": 88, "text": "Not on the page. Albert asks him to be at the Opera; he has not yet arrived, though he seldom misses a scene there."},
+   {"ch": 90, "text": "Arrives with Franz, saying Albert sent that morning asking them to come; after the apology he asks Franz what it can mean."},
+   {"ch": 93, "text": "Not on the page. Madame Danglars heard of Albert’s apology from him, as he was present."},
+   {"ch": 96, "text": "Chats with Madame Danglars at the signing, admitted to the house on the same footing as everyone else."},
+   {"ch": 97, "text": "Not on the page. Eugénie fears she would be married off next to M. Debray, as was once proposed."},
+   {"ch": 99, "text": "Spends the evening at his club, where a friend urges him to marry Eugénie and her two millions; he half considers it but thinks her too proud. Madame Danglars waits for him in his rooms until nearly midnight."},
+   {"ch": 104, "text": "At the funeral he pities Valentine, looks in vain for the count and for Morrel, and shows slight uneasiness when asked whether Danglars is the count’s banker."},
+   {"ch": 105, "text": "At the funeral he thinks Maximilian is only cold, saying he scarcely knew Valentine."},
+   {"ch": 106, "text": "Coldly settles his speculation partnership with Madame Danglars, paying her 1,340,000 francs and advising her to travel; he keeps 1,060,000 and regrets that Mademoiselle de Villefort, whom he would have married, is dead. Shamed by meeting Albert and his mother on the stairs, he buys a house on the Boulevard de la Madeleine that night."},
+   {"ch": 109, "text": "Wins a good place from a sergeant-at-arms and repeats the president’s opinion of Benedetto. He colours when Beauchamp spots Madame Danglars and turns the talk; he says he likes Madame de Villefort, and that the count was cheated of 100,000 francs by the Cavalcanti."},
+   {"ch": 110, "text": "Recalls that he once thought of marrying Villefort’s daughter, and says she did well to die. He tips the sergeant-at-arms a louis for his opinion of the case."}
   ]
  },
  {
@@ -1768,7 +2134,15 @@
    {"ch": 68, "text": "Not on the page. Among the count’s dinner guests."},
    {"ch": 72, "text": "His full name, Raoul, is given when Valentine names him as the kind of noble suitor her grandmother would accept."},
    {"ch": 74, "text": "Saw the marquise in good health at Marseilles a year ago. Meets Morrel at the cemetery and, with Albert, acts as Franz’s witness at the contract signing."},
-   {"ch": 78, "text": "Seen by Maximilian going into Villefort’s house with Franz and Albert. Albert means to have him and Franz as his seconds."}
+   {"ch": 78, "text": "Seen by Maximilian going into Villefort’s house with Franz and Albert. Albert means to have him and Franz as his seconds."},
+   {"ch": 88, "text": "Waits in the orchestra at the Opera, renews his assurances of devotion to Albert and goes with him to the count’s box, where he helps hold him back."},
+   {"ch": 90, "text": "Albert’s other witness. Complains that Albert has come on horseback to a pistol duel, and calls his apology either very despicable or very noble."},
+   {"ch": 91, "text": "Says coolly that he could never have shown such restraint and agrees that a duel refused leads to serious ones. Leaves with Beauchamp."},
+   {"ch": 96, "text": "Among the guests at the signing, chatting with Madame Danglars."},
+   {"ch": 104, "text": "Attends the funeral; he met Valentine once or twice at Madame de Morcerf’s and thought her charming but melancholy. D’Avrigny attends his mother."},
+   {"ch": 105, "text": "Leaves his coupé to join the count at the funeral. He thinks Maximilian violently agitated, recalls that he danced three times with Valentine, and afterwards looks for him in vain."},
+   {"ch": 109, "text": "Mocks the prince’s “nobility of the rope” and says he hates Madame de Villefort from antipathy. He has called on Morrel three times without seeing him."},
+   {"ch": 110, "text": "Says he would rather end like M. de Morcerf, by a pistol-shot, than suffer such a catastrophe."}
   ]
  },
  {
@@ -1778,7 +2152,10 @@
    {"ch": 39, "name": "Beauchamp", "say": "boh-SHAHN (the p is silent, final n nasal)", "fr": "Beauchamp", "alias": ["beauchamp", "beecham", "bo-sham", "boshan", "beauchamps"], "forms": ["Beauchamp"]}
   ],
   "groups": [{"ch": 39, "group": "g006"}],
-  "roles": [{"ch": 39, "text": "Journalist, a leader of the political press"}],
+  "roles": [
+   {"ch": 39, "text": "Journalist, a leader of the political press"},
+   {"ch": 84, "text": "Journalist, Albert’s loyal friend"}
+  ],
   "notes": [
    {"ch": 39, "text": "A journalist whom Debray claims to detest without reading. Congratulates Debray on his new order, declines to join his party until a minister lasts six months, and must go on to the Chamber after breakfast."},
    {"ch": 40, "text": "Dreads having to report a speech by Danglars and says the Morcerf marriage will never happen because the count of Morcerf is too proud. Doubts the count exists until he walks in, then tries to catch him out over the pills and offers to open the theatres to him."},
@@ -1786,7 +2163,20 @@
    {"ch": 53, "text": "Not on the page. As a journalist he can go anywhere in the opera house; Albert has read about the count in his paper."},
    {"ch": 54, "text": "Imagined by Albert printing a denial in his paper of a false report."},
    {"ch": 74, "text": "Doubts that grief could give the slight marquise apoplexy. Jokes at the vault about death and about Franz’s wife being an heiress."},
-   {"ch": 78, "text": "Says he did not insert the Yanina paragraph and will neither retract nor confirm it until he has looked into it. He accepts Albert’s challenge but sets the meeting three weeks off, on 21 September."}
+   {"ch": 78, "text": "Says he did not insert the Yanina paragraph and will neither retract nor confirm it until he has looked into it. He accepts Albert’s challenge but sets the meeting three weeks off, on 21 September."},
+   {"ch": 84, "text": "Back from three weeks’ travel to Yanina, he tells Albert the paragraph was correct and shows him the attestation of four inhabitants against Fernand Mondego. He refuses to fight, gives Albert the only proofs to destroy, and swears to keep the secret."},
+   {"ch": 85, "text": "Declines the trip, saying he must stay in Paris to watch the paper. When another paper prints the Yanina story, he sends Albert’s valet to him with money, a horse, a letter and the paper."},
+   {"ch": 86, "text": "Learns from the editor of the government paper, his friend, that a man from Yanina brought the proofs. Through a young peer on the committee he watches the evening inquiry hidden behind a column, and tells Albert everything."},
+   {"ch": 87, "text": "Finishes his account and urges Albert to leave Paris for a few years. Reveals that the chief banker at Yanina had been asked about Albert’s father by Danglars, goes with Albert as his witness, and advises him that the count, not Danglars, must answer."},
+   {"ch": 88, "text": "Warns Albert that the count may be too strong for him and goes with him to the Opera. Returns alone to the count’s box to apologise on his own account and ask for an explanation; refused, he arranges the duel: pistols at eight o’clock in the Bois de Vincennes."},
+   {"ch": 90, "text": "One of Albert’s witnesses. Brings new pistols he bought for the duel, and after the apology says they cut a sorry figure."},
+   {"ch": 91, "text": "Ironically compliments Albert’s self-control, warns him he will have to fight others who misread his apology, and advises him to go abroad for a few years. Albert, lost in thought, does not notice his offered hand."},
+   {"ch": 96, "text": "Among the guests at the signing, chatting with Madame Danglars."},
+   {"ch": 104, "text": "At the funeral he says his paper has reported the death in an article not his own, which says the king’s attorney would have looked harder at four deaths in anyone else’s house. He met the count on the boulevard going to his banker."},
+   {"ch": 105, "text": "Joins the count at the funeral and points Maximilian out to Debray."},
+   {"ch": 107, "text": "Not on the page. Andrea borrows his word “pull” when asking what reputation he has to lose."},
+   {"ch": 109, "text": "Watches the crowd through his monocle and thinks he sees Madame Danglars under a veil. He repeats a tale from a servant just come from Villefort’s house that young Edward has poisoned four people, and points out the blood-stained waistcoat on the desk."},
+   {"ch": 110, "text": "After Villefort’s confession he remarks that no one can now call drama unnatural."}
   ]
  },
  {
@@ -1801,7 +2191,10 @@
   ],
   "roles": [
    {"ch": 40, "text": "Daughter of Baron Danglars"},
-   {"ch": 53, "text": "Daughter of Baron Danglars, a gifted musician"}
+   {"ch": 53, "text": "Daughter of Baron Danglars, a gifted musician"},
+   {"ch": 93, "text": "Engaged to Prince Cavalcanti"},
+   {"ch": 97, "text": "Fled Paris disguised as a man"},
+   {"ch": 98, "text": "Fled to Brussels with Mademoiselle d’Armilly"}
   ],
   "notes": [
    {"ch": 40, "text": "Parisian gossip marries her to Albert with a dowry of two millions. Albert says the match is still only projected but that his father is most anxious for it."},
@@ -1819,7 +2212,23 @@
    {"ch": 71, "text": "Albert wishes the marquis had been her grandfather too, so that his own marriage might also wait.", "ungrounded": "called only Mademoiselle Danglars"},
    {"ch": 76, "text": "Cold to Andrea’s glances and to Albert alike; slips away to sing and play the piano with Louise d’Armilly."},
    {"ch": 77, "text": "Albert says she barely answers him and that Andrea Cavalcanti aspires to her hand. Her full name is Claire-Marie-Eugénie."},
-   {"ch": 78, "text": "Morcerf asks for her hand for Albert; Danglars says she is only seventeen and there is no hurry."}
+   {"ch": 78, "text": "Morcerf asks for her hand for Albert; Danglars says she is only seventeen and there is no hurry."},
+   {"ch": 81, "text": "Not on the page. Andrea asks her father for her hand, and Danglars says she will have a dowry of 500,000 francs and is his sole heiress.", "ungrounded": "called only Mademoiselle Danglars and the daughter of Danglars"},
+   {"ch": 82, "text": "Not on the page. Caderousse confirms that Andrea is going to marry her.", "ungrounded": "called only Mademoiselle Danglars"},
+   {"ch": 84, "text": "Not on the page. Hating marriage, she tolerated Andrea to be rid of Albert, but now shows open dislike of him."},
+   {"ch": 85, "text": "Not on the page. The count says she seems little charmed by marriage and still likes him for not urging her to give up her liberty."},
+   {"ch": 87, "text": "Not on the page. Danglars says it was his duty to make inquiries before marrying her to Albert.", "ungrounded": "called only Danglars’s daughter"},
+   {"ch": 93, "text": "Says she has no fancy at all for her betrothed and wished to be a free artist, but is thankful to be released from Albert, whom she calls dishonoured for apologising on the ground."},
+   {"ch": 95, "text": "Refuses to marry Andrea Cavalcanti, saying she loves no one and means to live alone and free. On learning her father is ruined she says her talent will keep her, then agrees to the marriage if he leaves Cavalcanti’s money untouched and leaves her free in her person, but will not tell him what she intends."},
+   {"ch": 96, "text": "Dressed simply in white silk with a single white rose in her hair, she stays composed throughout the reading of the contract."},
+   {"ch": 97, "text": "Says she despises all men and will live as a free artist. Dresses in men’s clothes, cuts off her hair and, as Léon d’Armilly travelling with his sister, leaves Paris with Louise at midnight, planning a route through Brussels, the Rhine and Switzerland to Italy."},
+   {"ch": 98, "text": "Lodging at the Bell and Bottle as a young man travelling with his sister, she wakes to find Andrea fallen down the chimney and rings for help. She offers silence if he goes back the way he came, then urges him to kill himself; after his arrest she leaves in women’s clothes through a jeering crowd and reaches Brussels the next day."},
+   {"ch": 99, "text": "Not on the page. Her mother finds her door bolted and believes her asleep; the maid says she and Mademoiselle d’Armilly took tea and dismissed her."},
+   {"ch": 100, "text": "Not on the page. Valentine hears of her flight from Madame de Villefort."},
+   {"ch": 104, "text": "Not on the page. Danglars tells the count she left to travel with a relation, and tells M. de Boville she has gone with a nun to seek a strict convent in Italy or Spain."},
+   {"ch": 106, "text": "Not on the page. Danglars’s letter tells his wife she has lost him as she lost her daughter; Debray speaks of the scandal of her broken marriage contract.", "ungrounded": "called only Mademoiselle Danglars and the daughter"},
+   {"ch": 109, "text": "Not on the page. Ten days have passed since her flight from Paris."},
+   {"ch": 114, "text": "Not on the page. Danglars thinks of his daughter travelling with Mademoiselle d’Armilly; his scraps of Italian come from hearing her sing duets."}
   ]
  },
  {
@@ -1880,7 +2289,8 @@
   "notes": [
    {"ch": 44, "text": "Widow of Bertuccio’s brother. She goes to Paris with half of the marked linen, reclaims the child from the foundling hospital and brings him up as Benedetto, indulging him."},
    {"ch": 45, "text": "Loves Benedetto as her own child but, on Bertuccio’s advice, refuses him money. He and his companions torture her; she is found badly burnt and dies."},
-   {"ch": 67, "text": "Not named. Villefort says a woman claimed the child at the foundling hospital with the other half of the napkin; his agents traced her to Châlons and lost her there.", "ungrounded": "called only a woman who claimed the child"}
+   {"ch": 67, "text": "Not named. Villefort says a woman claimed the child at the foundling hospital with the other half of the napkin; his agents traced her to Châlons and lost her there.", "ungrounded": "called only a woman who claimed the child"},
+   {"ch": 110, "text": "Not on the page. Benedetto tells the court that a woman came from Rogliano to claim him as her son; his adopted mother tried to teach him virtue.", "ungrounded": "called only a woman from Rogliano and his adopted mother"}
   ]
  },
  {
@@ -1897,14 +2307,24 @@
   "roles": [
    {"ch": 44, "text": "Foundling raised by Assunta in Corsica"},
    {"ch": 45, "text": "Bertuccio’s adopted son, vanished from Rogliano"},
-   {"ch": 64, "text": "Bertuccio’s adopted son, now passing as Andrea Cavalcanti"}
+   {"ch": 64, "text": "Bertuccio’s adopted son, now passing as Andrea Cavalcanti"},
+   {"ch": 109, "text": "On trial for the murder of Caderousse"},
+   {"ch": 110, "text": "Accused murderer, Villefort’s acknowledged son"}
   ],
   "notes": [
    {"ch": 44, "text": "The new-born boy Villefort buried in a box at Auteuil, revived by Bertuccio and wrapped in linen marked H and N under a baron’s coronet. Raised in Rogliano, he steals, scorns Bertuccio as not his father and, at twelve, refuses to go to sea."},
    {"ch": 45, "text": "In Bertuccio’s story, he torments Assunta for money, then with two companions drags her towards a brazier to make her say where it is hidden. Her clothes catch fire; they rob the house and he is never seen at Rogliano again."},
    {"ch": 62, "text": "Bertuccio mutters his name with a cry of “fatality” on seeing one of the count’s guests."},
    {"ch": 64, "text": "Caderousse calls the young man known as Andrea Cavalcanti by this name, and he says he was brought up in Corsica."},
-   {"ch": 67, "text": "Not named. Villefort learned that on the night of 20 September a newborn wrapped in half a napkin marked H under a baron’s crown was brought to the foundling hospital, and claimed six months later by a woman. Madame Danglars knows the linen as hers.", "ungrounded": "called only the child"}
+   {"ch": 67, "text": "Not named. Villefort learned that on the night of 20 September a newborn wrapped in half a napkin marked H under a baron’s crown was brought to the foundling hospital, and claimed six months later by a woman. Madame Danglars knows the linen as hers.", "ungrounded": "called only the child"},
+   {"ch": 81, "text": "Caderousse calls Andrea by this name throughout their breakfast, and jokes that he might as well say Count Benedetto."},
+   {"ch": 82, "text": "Not on the page. Caderousse says he is a young Corsican foundling with no other name, No. 59 at Toulon, who escaped with him from Saint-Mandrier with a file from Lord Wilmore, and now passes as Andrea Cavalcanti."},
+   {"ch": 83, "text": "Not on the page. Caderousse names him as his murderer and says he gave him the plan of the house; the abbé adds that he warned the count by a note and hid at the angle of the wall to wait for him."},
+   {"ch": 84, "text": "Not on the page. The police search for him as the murderer, but after three weeks he has not been found."},
+   {"ch": 104, "text": "Not on the page. Villefort has drawn up the accusation against the assassin Benedetto, and Danglars blames him for the ridicule he now suffers."},
+   {"ch": 108, "text": "Not on the page. His trial for the murder of Caderousse is to be the first of the assizes; the proof rests on a few words written by the dying convict, but Villefort is sure he is guilty."},
+   {"ch": 109, "text": "Not on the page. “The Benedetto affair” is the sensation of Paris; Debray reports the president’s view that he is no master criminal but a commonplace, silly rascal."},
+   {"ch": 110, "text": "Calm and elegant in the dock, he calls himself a forger, thief and assassin, and names M. de Villefort as his father. He says he was born at Auteuil on 27 September 1817 at No. 28, Rue de la Fontaine, buried alive by his father, saved by a man who stabbed him, and fetched from the foundling asylum by a woman from Rogliano; his mother thought him dead and he does not know her name."}
   ]
  },
  {
@@ -1937,7 +2357,9 @@
   ],
   "notes": [
    {"ch": 44, "text": "Buys the diamond from the Caderousses for 45,000 francs, armed with two pistols; caught by the storm, he returns to the inn to sleep there."},
-   {"ch": 45, "text": "In Bertuccio’s story, the storm keeps him at Caderousse’s inn for the night. Bertuccio finds him stabbed in the upstairs room, and he dies as Bertuccio reaches him."}
+   {"ch": 45, "text": "In Bertuccio’s story, the storm keeps him at Caderousse’s inn for the night. Bertuccio finds him stabbed in the upstairs room, and he dies as Bertuccio reaches him."},
+   {"ch": 82, "text": "Not on the page. The abbé reminds Caderousse that he killed the jeweller, who had just paid him 45,000 francs for the diamond, to have both.", "ungrounded": "spelt Johannes in this chapter"},
+   {"ch": 83, "text": "Not on the page. Called only the Jew; the abbé reminds Caderousse that he doubled his fortune by murdering him.", "ungrounded": "called only the Jew"}
   ]
  },
  {
@@ -1976,7 +2398,15 @@
    {"ch": 62, "text": "Announces the Cavalcanti and the Villeforts."},
    {"ch": 63, "text": "Ordered by the count to bring in the spare live fish in their casks."},
    {"ch": 77, "text": "Brings tea the moment it is ordered. He is not allowed into Haydée’s part of the house."},
-   {"ch": 78, "text": "Tells Albert at the house that his master is truly out and expected back for breakfast at ten."}
+   {"ch": 78, "text": "Tells Albert at the house that his master is truly out and expected back for breakfast at ten."},
+   {"ch": 82, "text": "Arrives at Auteuil covered in dust with the urgent letter, then is sent back to Paris to bring all the servants to Auteuil, leaving only the porter. The count calls him a fool for objecting."},
+   {"ch": 85, "text": "Rides in front of the carriage to Normandy and attends the count on arrival."},
+   {"ch": 88, "text": "Tells Albert that his master is in his bath, will dine, sleep an hour and go to the Opera, with his horses ordered for eight o’clock."},
+   {"ch": 89, "text": "Enters the study followed by a veiled woman, and goes out at a sign from his master."},
+   {"ch": 90, "text": "Follows his master to the ground in terror and is first to see a carriage waiting under the trees."},
+   {"ch": 92, "text": "Announces M. de Morcerf and shows him into the drawing-room."},
+   {"ch": 94, "text": "Sent off running by Maximilian to ask after Valentine."},
+   {"ch": 111, "text": "Not on the page. The only servant who goes with the count and Maximilian when they leave Paris."}
   ]
  },
  {
@@ -1988,7 +2418,10 @@
   "groups": [{"ch": 47, "group": "law"}],
   "roles": [
    {"ch": 47, "text": "Wife of M. de Villefort"},
-   {"ch": 48, "text": "Villefort’s young second wife"}
+   {"ch": 48, "text": "Villefort’s young second wife"},
+   {"ch": 101, "text": "Villefort’s second wife, caught poisoning Valentine"},
+   {"ch": 108, "text": "Villefort’s second wife, accused by him of poisoning"},
+   {"ch": 111, "text": "Villefort’s second wife, dead by poison"}
   ],
   "notes": [
    {"ch": 47, "text": "Borrows Madame Danglars’s horses, which bolt with her and her son at Auteuil. Rescued by Ali and the count, she is fascinated by him, writes to Madame Danglars asking to meet him again, and makes her husband promise to call on him."},
@@ -2013,7 +2446,19 @@
    {"ch": 74, "text": "Pale and tired, she sits half hidden behind a curtain with Edward on her knees during the reading. Something like a smile crosses her face when Noirtier threatens to be carried down."},
    {"ch": 78, "text": "Tells the waiting guests that Noirtier’s fit has delayed the contract. She then asks Noirtier to restore his fortune to Valentine, saying she always opposed the marriage and gains nothing herself."},
    {"ch": 79, "text": "Comes down slowly with smelling-salts, looks first at Noirtier, asks whether Barrois has eaten and says lemonade was bad for him. Leaves, saying she cannot bear the sight of blood, and is on the back stairs to the kitchen when the doctor rushes past her."},
-   {"ch": 80, "text": "The servants tell her they are leaving. Villefort thinks he sees a slight, gloomy smile pass over her lips."}
+   {"ch": 80, "text": "The servants tell her they are leaving. Villefort thinks he sees a slight, gloomy smile pass over her lips."},
+   {"ch": 93, "text": "Receives Madame Danglars and Eugénie with formal solemnity, tells Valentine to retire and drink a glass of pure water, and says she fears the girl has some serious illness."},
+   {"ch": 94, "text": "Comes in with tears in her eyes, says Valentine had complained of feeling unwell, and has her put to bed."},
+   {"ch": 95, "text": "Not on the page. Madame Danglars’ visit to announce the marriage to her is recalled."},
+   {"ch": 96, "text": "Comes to the signing alone, Valentine still being an invalid, and lends Madame Danglars her arm."},
+   {"ch": 100, "text": "Tells Valentine of Eugénie’s flight and Benedetto’s arrest. The only way into Valentine’s room at night is through her room and Edward’s."},
+   {"ch": 101, "text": "Comes in by the door on Edward’s side at half past midnight in a white dressing-gown and empties a phial into Valentine’s glass. The count says she has poisoned the Saint-Mérans and Valentine so that the fortune will pass to her son, and that she questioned a man at Perugia about aqua tofana."},
+   {"ch": 102, "text": "Before dawn she empties Valentine’s glass into the ashes and rinses it, finds the girl cold and still, and flees in terror. In the morning she sees d’Avrigny testing a glass she thought empty, staggers out and is found lying senseless on her floor."},
+   {"ch": 103, "text": "Not on the page. The abbé bolts the door that leads from Valentine’s room to hers."},
+   {"ch": 104, "text": "Not on the page. Spends the day of the funeral with the wife of Villefort’s cousin."},
+   {"ch": 108, "text": "Sends Villefort a cup of chocolate and asks to go with him to the trial. Accused by her husband of poisoning four people, she begs for her life in the name of their child, then faints when he tells her she must not be alive when he returns."},
+   {"ch": 109, "text": "Not on the page, to the gossips’ surprise. Debray says she spends two or three thousand crowns a year distilling balms and cosmetics; in Beauchamp’s tale her son found his drug in her laboratory."},
+   {"ch": 111, "text": "Bolted in her room, she tells her husband “It is done” and falls dead, a crystal bottle with a golden stopper in her hand. Her note, found on Edward, says she became criminal for her son’s sake and that a good mother cannot depart without him."}
   ]
  },
  {
@@ -2025,7 +2470,8 @@
   "groups": [{"ch": 47, "group": "law"}],
   "roles": [
    {"ch": 47, "text": "Madame de Villefort’s young son"},
-   {"ch": 48, "text": "Villefort’s young son"}
+   {"ch": 48, "text": "Villefort’s young son"},
+   {"ch": 111, "text": "Villefort’s young son, dead"}
   ],
   "notes": [
    {"ch": 47, "text": "A spoiled, pale boy of seven or eight. Revived by the count after fainting in the runaway carriage, he pulls the corks from the count’s bottles and refuses to thank Ali, calling him too ugly."},
@@ -2039,7 +2485,16 @@
    {"ch": 63, "text": "Not on the page. The count once tested his red liquid on him."},
    {"ch": 74, "text": "Sits on his mother’s knees during the reading and asks whether Grandpapa Noirtier can speak now."},
    {"ch": 79, "text": "Unwell; the doctor is with him when Barrois collapses."},
-   {"ch": 80, "text": "D’Avrigny warns that death may yet strike Villefort’s son.", "ungrounded": "called only “your son”"}
+   {"ch": 80, "text": "D’Avrigny warns that death may yet strike Villefort’s son.", "ungrounded": "called only “your son”"},
+   {"ch": 93, "text": "Not on the page. Emptied the decanter from Valentine’s room to make a pond for his ducks."},
+   {"ch": 100, "text": "Not on the page. His room lies on the only way into Valentine’s sick-room."},
+   {"ch": 101, "text": "Not on the page. The count says the crimes are committed so that he, Villefort’s only son, will inherit; Valentine pities him."},
+   {"ch": 102, "text": "Not on the page. His mother passes through his room on her way to and from Valentine’s."},
+   {"ch": 108, "text": "Home from school for Sunday and Monday, he plays ball with his mother in the garden and tears up her newspapers. His father sends him out of the room, harshly and then with a kiss."},
+   {"ch": 109, "text": "Not on the page. Beauchamp repeats a servant’s story that the boy keeps a bottle of drug from his mother’s laboratory and gave three drops to the Saint-Mérans, Barrois and Valentine; his listeners laugh it off."},
+   {"ch": 111, "text": "Sent for by his mother half an hour before his father’s return, he is found dead on the boudoir sofa with her note on his breast. The count carries him away but cannot revive him, and lays him beside his mother."},
+   {"ch": 113, "text": "Not on the page. Since his death the count has been troubled by doubt."},
+   {"ch": 117, "text": "Not on the page. The count’s letter tells Valentine that her brother died last September with his mother.", "ungrounded": "called only her brother"}
   ]
  },
  {
@@ -2060,7 +2515,10 @@
    {"ch": 58, "text": "Villefort’s daughter, Noirtier’s devoted companion"},
    {"ch": 59, "text": "Villefort’s daughter, who nurses her grandfather"},
    {"ch": 74, "text": "Villefort’s daughter, heiress of the Saint-Méran fortune"},
-   {"ch": 78, "text": "Villefort’s daughter and Noirtier’s heir"}
+   {"ch": 78, "text": "Villefort’s daughter and Noirtier’s heir"},
+   {"ch": 102, "text": "Villefort’s daughter, pronounced dead"},
+   {"ch": 105, "text": "Villefort’s daughter, buried at Père-Lachaise"},
+   {"ch": 117, "text": "Alive, saved by the count"}
   ],
   "notes": [
    {"ch": 47, "text": "Not on the page. Madame de Villefort’s letter says she sends her remembrances to Eugénie Danglars."},
@@ -2083,7 +2541,24 @@
    {"ch": 76, "text": "Not on the page. Her marriage to Franz is reported broken off.", "ungrounded": "called only the Villeforts’ daughter"},
    {"ch": 78, "text": "Free of the marriage, she thanks her grandfather and runs to the gate to tell Maximilian they are saved, keeping back how it was done. Noirtier’s new will makes her heir to his whole fortune, on condition she never leaves him."},
    {"ch": 79, "text": "Speaks for her grandfather: she will move with him, and in about ten months, when she is of age and has her own fortune, she will keep her promise to Morrel. Pours Barrois the lemonade and is sent out of the room by the doctor."},
-   {"ch": 80, "text": "Accused by d’Avrigny of poisoning the Saint-Mérans and the lemonade, which he says was meant for Noirtier. She weeps as the departing servants praise her kindness."}
+   {"ch": 80, "text": "Accused by d’Avrigny of poisoning the Saint-Mérans and the lemonade, which he says was meant for Noirtier. She weeps as the departing servants praise her kindness."},
+   {"ch": 93, "text": "Says she has been unwell for a fortnight, takes four spoonfuls of her grandfather’s mixture each morning, and finds everything she drinks bitter. Her sight fails, she falls on the stairs, and after a forced laugh she stiffens and lies motionless in her chair."},
+   {"ch": 94, "text": "Lies unconscious while her father fetches the doctor. D’Avrigny finds her still alive and says she will not die this time; she revives enough to be carried to bed by her maid and Madame de Villefort."},
+   {"ch": 96, "text": "Not on the page. Still an invalid, so Madame de Villefort comes to the signing alone."},
+   {"ch": 99, "text": "Not on the page. Villefort says she has only escaped the deaths in his house by a miracle."},
+   {"ch": 100, "text": "Confined to bed and troubled each night by feverish visions. Learns from the count that someone in the house has been poisoning her drink, realises why her grandfather made her share his bitter beverages, and is told to feign sleep at midnight."},
+   {"ch": 101, "text": "Feigning sleep, she sees her stepmother pour a phial into her glass. She would rather die than denounce her, promises the count to fear nothing whatever happens, and swallows his pastille."},
+   {"ch": 102, "text": "Found by the nurse at eight lying rigid, with white lips and blue nails. D’Avrigny declares her dead."},
+   {"ch": 103, "text": "Lies dead on her bed. The doctor of the dead confirms the death, and the abbé from next door says he has already prayed for her."},
+   {"ch": 104, "text": "Her body is wrapped in a winding-sheet of cambric she had bought a fortnight before, and her funeral fills the Villefort house with guests."},
+   {"ch": 105, "text": "Not on the page. Buried at Père-Lachaise, followed by more than five hundred young people on foot; a speaker recalls that she asked her father to pardon criminals."},
+   {"ch": 106, "text": "Not on the page. Debray regrets her death, saying she suited him in every respect and he would have married her."},
+   {"ch": 108, "text": "Not on the page. Villefort accuses his wife of her murder, saying that after her death he had no more doubt."},
+   {"ch": 109, "text": "Not on the page. Beauchamp calls her death strange, the latest of the deaths in the Villefort house."},
+   {"ch": 110, "text": "Not on the page. Debray says Villefort’s daughter did well to die.", "ungrounded": "called only Villefort’s daughter"},
+   {"ch": 111, "text": "Not on the page. The abbé says he came to pray over her body; the count shuts himself in her room with Edward’s body."},
+   {"ch": 112, "text": "Not on the page. Maximilian says that to leave Paris, where she lies, is like losing her a second time."},
+   {"ch": 117, "text": "Alive: the count saved her by enabling her to simulate death, and has kept her with Haydée since they left France. She watches over Maximilian until he wakes, and weeps on learning from the count’s letter of her father’s madness and her brother’s death."}
   ]
  },
  {
@@ -2140,7 +2615,9 @@
   ],
   "notes": [
    {"ch": 49, "text": "The count asks Haydée never to speak her name.", "ungrounded": "called only Haydée’s ill-fated mother"},
-   {"ch": 77, "text": "Ali Tepelini’s Christian wife, whose name means royal. Hid with Haydée in the cavern, was handed over by Kourchid and sold, and fell dead at the gates of Constantinople on seeing her husband’s head."}
+   {"ch": 77, "text": "Ali Tepelini’s Christian wife, whose name means royal. Hid with Haydée in the cavern, was handed over by Kourchid and sold, and fell dead at the gates of Constantinople on seeing her husband’s head."},
+   {"ch": 86, "text": "Not on the page. Morcerf claims she and Haydée vanished. The record says she was sold with her daughter and died on reaching Constantinople; Haydée recalls her telling her to know the man who sold them by his wounded right hand."},
+   {"ch": 89, "text": "Not on the page. Named by the count when he speaks of her daughter."}
   ]
  },
  {
@@ -2168,14 +2645,22 @@
   "roles": [
    {"ch": 53, "text": "Eugénie’s music companion, a gifted singer"},
    {"ch": 57, "text": "Eugénie Danglars’ friend, an artist"},
-   {"ch": 76, "text": "Eugénie’s singing teacher and friend"}
+   {"ch": 76, "text": "Eugénie’s singing teacher and friend"},
+   {"ch": 97, "text": "Fled Paris with Eugénie"}
   ],
   "notes": [
    {"ch": 53, "text": "Not on the page. A schoolfellow of Eugénie without fortune, training as a singer; she practises with Eugénie by day, but Eugénie will not be seen with her in public."},
    {"ch": 57, "text": "Eugénie’s friend, an artist; Eugénie envies her independent life."},
    {"ch": 65, "text": "Heard but not seen: she is playing the piano in the Danglars house late at night while Eugénie is in bed."},
    {"ch": 76, "text": "First seen at the piano with Eugénie, the two playing one hand each: slight, with long curls and tired eyes, said to have a weak chest. The count has heard much of her but sees her now for the first time."},
-   {"ch": 77, "text": "Eugénie’s confidant; Albert says she does not speak to him at all.", "ungrounded": "called only Mademoiselle d’Armilly"}
+   {"ch": 77, "text": "Eugénie’s confidant; Albert says she does not speak to him at all.", "ungrounded": "called only Mademoiselle d’Armilly"},
+   {"ch": 85, "text": "Not on the page. The count understands she is going to Italy; Madame Danglars has asked him for letters to Italian impresari, and he has given her a few lines for the director of the Valle Theatre.", "ungrounded": "called only Mademoiselle d’Armilly"},
+   {"ch": 95, "text": "Plays the piano while Eugénie sings Brabantio’s curse on Desdemona after the interview.", "ungrounded": "called only Mademoiselle d’Armilly"},
+   {"ch": 96, "text": "Thanks the count for the letters of introduction for Italy, which she means to use at once."},
+   {"ch": 97, "text": "Has had the post-chaise sent ahead and counts out twenty-three thousand francs in bank-notes, which she is to carry. Timid and admiring, she follows Eugénie out of the house and leaves Paris with her as her ‘sister’."},
+   {"ch": 98, "text": "Seizes the bell from Eugénie and rings for help when Andrea falls into their room; as her fear passes, her pity returns and she urges him to fly. Travels on with Eugénie to the Hôtel de Flandre at Brussels.", "ungrounded": "called only Mademoiselle d’Armilly"},
+   {"ch": 99, "text": "Not on the page. Madame Danglars fears her influence over Eugénie.", "ungrounded": "called only Mademoiselle d’Armilly"},
+   {"ch": 114, "text": "Not on the page. Danglars thinks of his daughter travelling with her.", "ungrounded": "called only Mademoiselle d’Armilly"}
   ]
  },
  {
@@ -2193,7 +2678,8 @@
    {"ch": 54, "text": "Italian nobleman from Lucca, expected in Paris"},
    {"ch": 55, "text": "Italian ex-major from Lucca, sent by the Abbé Busoni"},
    {"ch": 56, "text": "Major from Lucca, posing as Andrea’s father"},
-   {"ch": 76, "text": "Hired to play Andrea’s father, now back in Lucca"}
+   {"ch": 76, "text": "Hired to play Andrea’s father, now back in Lucca"},
+   {"ch": 84, "text": "Hired to play Andrea’s father, now in Parma"}
   ],
   "notes": [
    {"ch": 54, "text": "Expected at the count’s that evening with his son. The count calls him an Italian noble of ancient family, met at Florence, Bologna and Lucca, who passed through Paris on the way to Moscow under the Empire."},
@@ -2205,7 +2691,14 @@
    {"ch": 66, "text": "Calls on Danglars at the hour agreed and draws 40,000 francs on a bond signed by Busoni. Opens an account for his son of 5,000 francs a month; the count calls him a miser and says he owns a palace in Lucca."},
    {"ch": 68, "text": "Not on the page. Dined at the count’s with his son; will have left Paris by the day of the ball.", "ungrounded": "called the marquis, Count Cavalcanti’s father"},
    {"ch": 69, "text": "Not on the page. The abbé says he recommended him to the count six months ago.", "ungrounded": "called only the father"},
-   {"ch": 76, "text": "Not on the page. Has returned to the gaming-table at the baths of Lucca and spent all the money he was paid for playing Andrea’s father.", "ungrounded": "called only the Marquis Bartolomeo"}
+   {"ch": 76, "text": "Not on the page. Has returned to the gaming-table at the baths of Lucca and spent all the money he was paid for playing Andrea’s father.", "ungrounded": "called only the Marquis Bartolomeo"},
+   {"ch": 81, "text": "Not on the page. Andrea tells Danglars his father left a letter promising 150,000 livres a year on his marriage; to Caderousse he says old Cavalcanti is not his true father and was paid fifty thousand francs to act as one.", "ungrounded": "called only old Cavalcanti, M. Cavalcanti and Andrea’s father"},
+   {"ch": 84, "text": "Not on the page. Writes approving the marriage, regrets that he cannot leave Parma, and promises a wedding gift of 150,000 livres.", "ungrounded": "called M. Cavalcanti"},
+   {"ch": 85, "text": "Not on the page. At the Danglars’ request the count has written to the major for his son’s papers, which have arrived.", "ungrounded": "called only the major"},
+   {"ch": 96, "text": "Not on the page. The count says he is old, covered with wounds and suffers in travelling, so will not come to Paris; a representative signs the contract for him.", "ungrounded": "called only Andrea’s father and M. Cavalcanti, senior (the form is split across a line break)"},
+   {"ch": 99, "text": "Not on the page. Asked about the man who brought Andrea from Lucca, Villefort calls him another rascal, perhaps an accomplice.", "ungrounded": "called only the man who brought him from Lucca"},
+   {"ch": 107, "text": "Not on the page. Andrea says someone manufactured an Italian gentleman to be his father.", "ungrounded": "called only an Italian gentleman manufactured for Andrea’s father"},
+   {"ch": 109, "text": "Not on the page. Many recall the worthy bearing of M. Cavalcanti, Andrea’s supposed father, who played the nobleman well so long as he said nothing and did no sums; some expect him to reappear.", "ungrounded": "called only M. Cavalcanti, the accused's father"}
   ]
  },
  {
@@ -2225,7 +2718,13 @@
    {"ch": 55, "text": "Son the major is said to have lost"},
    {"ch": 56, "text": "Young man presented as Count Andrea Cavalcanti"},
    {"ch": 64, "text": "Calls himself Andrea Cavalcanti; once Benedetto"},
-   {"ch": 76, "text": "Rising in Paris society, courting Eugénie Danglars"}
+   {"ch": 76, "text": "Rising in Paris society, courting Eugénie Danglars"},
+   {"ch": 81, "text": "Accepted by Danglars as Eugénie’s suitor"},
+   {"ch": 84, "text": "Received at the Danglars house as Eugénie’s betrothed"},
+   {"ch": 96, "text": "Escaped galley-slave, wanted for murder, now fled"},
+   {"ch": 98, "text": "Escaped galley-slave, arrested at Compiègne"},
+   {"ch": 107, "text": "Prisoner in La Force, awaiting trial"},
+   {"ch": 110, "text": "Prisoner who named Villefort as his father"}
   ],
   "notes": [
    {"ch": 54, "text": "About Albert’s age and a viscount; the count says he is entering Paris society on his father’s millions, and will be placed in the count’s care."},
@@ -2240,7 +2739,23 @@
    {"ch": 70, "text": "At the ball; Danglars goes to talk with him and does not want him to hear of the Frankfurt losses.", "ungrounded": "called only Andrea and Cavalcanti"},
    {"ch": 76, "text": "Has his papers and a good position in Paris within a fortnight, called count and said to have 50,000 livres a year. Courts Eugénie, sings a Corsican song with her, and is called Prince Cavalcanti by Danglars."},
    {"ch": 77, "text": "Albert calls him his rival, sure from his looks and tones that he is courting Eugénie. The count denies being his patron in that quarter."},
-   {"ch": 78, "text": "Stays in Danglars’ drawing-room with the ladies that evening and is the last to leave.", "ungrounded": "called only M. Cavalcanti"}
+   {"ch": 78, "text": "Stays in Danglars’ drawing-room with the ladies that evening and is the last to leave.", "ungrounded": "called only M. Cavalcanti"},
+   {"ch": 81, "text": "Asks Danglars for his daughter’s hand, claiming 150,000 livres a year from his father and two millions from his mother, and cashes a draft from the count. Disguised in his servant’s livery he breakfasts with Caderousse, tells him he believes the count is his true father and has left him 500,000 livres by will, draws him a plan of the count’s house and hands over his diamond."},
+   {"ch": 82, "text": "Not on the page. Caderousse names Andrea Cavalcanti to the abbé as Benedetto, and the count has Caderousse write to Danglars that the man he means to marry to his daughter is an escaped felon."},
+   {"ch": 83, "text": "Not on the page. Caderousse’s dying statement says Benedetto calls himself Andrea Cavalcanti and lodges at the Hôtel des Princes."},
+   {"ch": 84, "text": "Not on the page. Received at the banker’s as the betrothed; his three millions are to be entrusted to Danglars to invest, and he refuses to listen to warnings about the baron’s losses."},
+   {"ch": 85, "text": "Not on the page. The count says Cavalcanti is to marry Mademoiselle Danglars soon, that he himself does not trust him, and that his father lost sight of him for more than ten years.", "ungrounded": "called Cavalcanti"},
+   {"ch": 87, "text": "At the banker’s when Albert bursts in. Albert offers him a meeting too, as almost one of the family, and he looks at Danglars, stupefied."},
+   {"ch": 93, "text": "Not on the page. Madame Danglars announces his marriage to Eugénie, to take place in a week with a betrothal festival in three days; Danglars keeps up his title of prince.", "ungrounded": "called only Prince Cavalcanti"},
+   {"ch": 95, "text": "Not on the page. Danglars says he is to bring a fortune of three million livres and receive a dowry of 500,000 francs; Eugénie grants he is as good a specimen as any man."},
+   {"ch": 96, "text": "Asks the count to take his father’s part at the wedding and is refused. Turns pale as the count tells of the waistcoat and slips away before his turn to sign; a commissary of police comes to arrest him as an escaped galley-slave from Toulon accused of murdering Caderousse."},
+   {"ch": 97, "text": "Not on the page. Louise is horrified that he is a murderer and escaped convict; Eugénie says she escaped the Morcerf only to fall into the Cavalcanti."},
+   {"ch": 98, "text": "Flees the Danglars house with the most valuable jewels from the trousseau, reaches Compiègne by cab and hired horse, and plans to cross the frontier disguised as a woodcutter. Trapped by gendarmes at the Bell and Bottle, he climbs the chimney, falls into Eugénie’s room, gives himself up with the words “one has friends”, and is locked in the Conciergerie the following evening."},
+   {"ch": 99, "text": "Not on the page. Villefort calls him M. Andrea Cavalcanti, or rather M. Benedetto, an assassin sentenced at sixteen to five years in the galleys for forgery, a Corsican of unknown parents. A despatch reports his arrest at Compiègne."},
+   {"ch": 100, "text": "Not on the page. Valentine hears of the arrest of Andrea Cavalcanti, or rather Benedetto, accused of murder."},
+   {"ch": 107, "text": "Keeps up his fine clothes in the Lions’ Den, boasts of being a Cavalcanti, and silences the other prisoners with a bandits’ sign Caderousse taught him. Believes an unknown protector made his fortune; when Bertuccio visits, he guesses that the rich gentleman of the Champs-Élysées is his father and demands to know the truth.", "ungrounded": "called only Andrea, Benedetto and a prince of the Cavalcanti"},
+   {"ch": 109, "text": "Not on the page. Those who knew Prince Andrea Cavalcanti remember him as amiable, handsome and generous, and many think him the victim of some conspiracy."},
+   {"ch": 114, "text": "Not on the page. Danglars learned the words mio caro from hearing his daughter sing Italian duets with Cavalcanti.", "ungrounded": "called only Cavalcanti"}
   ],
   "sameAs": [
    {"ch": 64, "id": "p070"}
@@ -2267,7 +2782,8 @@
   "id": "p086",
   "ch": 55,
   "names": [
-   {"ch": 55, "name": "Marchesa Oliva Corsinari", "say": "oh-LEE-vah kor-see-NAH-ree", "fr": "Oliva Corsinari", "alias": ["oliva", "olivia", "corsinari", "corsinary", "marchesa"], "forms": ["Oliva Corsinari", "Marchesa Corsinari"]}
+   {"ch": 55, "name": "Marchesa Oliva Corsinari", "say": "oh-LEE-vah kor-see-NAH-ree", "fr": "Oliva Corsinari", "alias": ["oliva", "olivia", "corsinari", "corsinary", "marchesa"], "forms": ["Oliva Corsinari", "Marchesa Corsinari"]},
+   {"ch": 81, "name": "Marchesa Oliva Corsinari", "say": "o-LEE-vah kor-see-NAH-ree", "fr": "Oliva Corsinari", "alias": ["oliva", "leonora", "corsinari", "corsinary"], "forms": ["Oliva Corsinari", "Marchesa Corsinari", "Leonora Corsinari"]}
   ],
   "groups": [{"ch": 55, "group": "off"}],
   "roles": [
@@ -2277,7 +2793,8 @@
   "notes": [
    {"ch": 55, "text": "Named by the count as a marchioness of a noble family of Fiesole whom the major married against her family’s wishes. Dead ten years."},
    {"ch": 56, "text": "Both letters name her as the mother of the son the major is to claim."},
-   {"ch": 76, "text": "Not on the page. Named in Andrea’s papers as his mother, the Marchioness Oliva Corsinari."}
+   {"ch": 76, "text": "Not on the page. Named in Andrea’s papers as his mother, the Marchioness Oliva Corsinari."},
+   {"ch": 81, "text": "Not on the page. Asked about his mother’s fortune, Andrea names her to Danglars as Leonora Corsinari and guesses it at two millions at least."}
   ]
  },
  {
@@ -2300,7 +2817,12 @@
    {"ch": 74, "text": "Announces firmly that Noirtier wishes to speak to Franz at once, and will have himself carried to the drawing-room if refused."},
    {"ch": 75, "text": "Knows the secret spring of Noirtier’s secretaire and opens it to bring out the packet of papers."},
    {"ch": 79, "text": "Fetches Morrel, then drinks a glass of his master’s lemonade, which he had made and left in the pantry. Seized with convulsions, he says it tasted bitter and that Mademoiselle Valentine brought it in, and dies."},
-   {"ch": 80, "text": "Dead from the poisoned lemonade, which d’Avrigny says was meant for Noirtier. The doctor tells the household he died of apoplexy."}
+   {"ch": 80, "text": "Dead from the poisoned lemonade, which d’Avrigny says was meant for Noirtier. The doctor tells the household he died of apoplexy."},
+   {"ch": 93, "text": "Not on the page. A new servant has taken his place with Noirtier."},
+   {"ch": 94, "text": "Not on the page. Noirtier signals to d’Avrigny that Barrois was poisoned by a dose not meant for him, from the same hand that has now struck Valentine."},
+   {"ch": 100, "text": "Not on the page. The count names him among the poisoner’s victims."},
+   {"ch": 108, "text": "Not on the page. Villefort names him among his wife’s victims."},
+   {"ch": 109, "text": "Not on the page. In Beauchamp’s tale the old servant died of the same dose because he sometimes rebuffed Edward."}
   ]
  },
  {
@@ -2374,7 +2896,14 @@
    {"ch": 73, "text": "Watches Madame de Saint-Méran die and tells Villefort in private that she was poisoned with brucine or strychnine. He has been giving Noirtier brucine as a remedy; he agrees to keep silent but warns Villefort to watch."},
    {"ch": 74, "text": "Not on the page. On a walk at night he told Villefort a terrible secret that no one at the funeral suspects."},
    {"ch": 79, "text": "Calls on Saturdays and gives Noirtier a dose every Sunday. Tests the lemonade on syrup of violets, which turns green, and tells Villefort that Barrois was poisoned with the same poison he found in Madame de Saint-Méran."},
-   {"ch": 80, "text": "Tells Villefort the deaths are crimes, reveals he has given Noirtier brucine for a year, and accuses Valentine of poisoning. Agrees to stay silent but refuses ever to return; publicly blames Barrois’s death on apoplexy."}
+   {"ch": 80, "text": "Tells Villefort the deaths are crimes, reveals he has given Noirtier brucine for a year, and accuses Valentine of poisoning. Agrees to stay silent but refuses ever to return; publicly blames Barrois’s death on apoplexy."},
+   {"ch": 94, "text": "Comes back to the house he had sworn to leave, finds Valentine still alive and, alone with Noirtier, learns that the brucine in his mixture has protected her. Forbids anyone to give her anything he has not ordered and tastes the new medicine himself."},
+   {"ch": 99, "text": "Not on the page. The concierge says no one enters the house without an order from him or without speaking to the procureur."},
+   {"ch": 100, "text": "Brings Valentine’s night draught himself at eight each evening and chooses the nurse who sits with her."},
+   {"ch": 102, "text": "Arriving for his usual visit, he declares Valentine dead, tastes the remains of her drink and turns it blood-red with nitric acid, saying it is no longer brucine. He alone sees Madame de Villefort flee and finds her lying on her floor."},
+   {"ch": 103, "text": "Joins Maximilian in demanding justice, regretting that his cowardly concession encouraged a murderer, but in the end gives Villefort a feeble promise of secrecy. Fetches the doctor of the dead and then the Italian abbé from next door."},
+   {"ch": 104, "text": "Returns at eight, finds Noirtier asleep and puts it down to grief. Villefort asks him to come back at eleven for the funeral."},
+   {"ch": 108, "text": "Not on the page. Villefort says d’Avrigny warned him after the death of the Marquise de Saint-Méran that a poisoner lived in his house.", "ungrounded": "names the marquise as Madame de Saint-Méran"}
   ]
  },
  {
@@ -2424,7 +2953,8 @@
   "groups": [{"ch": 77, "group": "g012"}],
   "roles": [{"ch": 77, "text": "Ali Tepelini’s favourite, guardian of the powder"}],
   "notes": [
-   {"ch": 77, "text": "A young soldier who kept watch over the gold and gunpowder in the cavern with a lighted lance, ready to blow it all up. Taking the ring he was shown for his master’s, he put out the match and was stabbed to death."}
+   {"ch": 77, "text": "A young soldier who kept watch over the gold and gunpowder in the cavern with a lighted lance, ready to blow it all up. Taking the ring he was shown for his master’s, he put out the match and was stabbed to death."},
+   {"ch": 86, "text": "Not on the page. Haydée calls him the fire-keeper and says Fernand Mondego gained authority over him with the pasha’s ring and stabbed him."}
   ]
  },
  {
@@ -2448,7 +2978,8 @@
   "groups": [{"ch": 77, "group": "g012"}],
   "roles": [{"ch": 77, "text": "Sultan at Constantinople"}],
   "notes": [
-   {"ch": 77, "text": "Bought Haydée from an Armenian when she was thirteen; the count bought her from him for an emerald."}
+   {"ch": 77, "text": "Bought Haydée from an Armenian when she was thirteen; the count bought her from him for an emerald."},
+   {"ch": 86, "text": "Not on the page. El-Kobbir bought Haydée and her mother on his account for 400,000 francs, and his seal is on the record of her ransom.", "ungrounded": "called only the emperor, the sublime emperor and his highness"}
   ]
  },
  {
@@ -2458,9 +2989,13 @@
    {"ch": 77, "name": "The French officer", "say": "", "fr": "l’officier français", "alias": ["french officer", "frenchman", "officer", "envoy"], "forms": []}
   ],
   "groups": [{"ch": 77, "group": "g012"}],
-  "roles": [{"ch": 77, "text": "Ali Tepelini’s trusted envoy to the sultan"}],
+  "roles": [
+   {"ch": 77, "text": "Ali Tepelini’s trusted envoy to the sultan"},
+   {"ch": 86, "text": "Fernand Mondego, envoy who brought a false pardon"}
+  ],
   "notes": [
-   {"ch": 77, "text": "A Frenchman Ali Tepelini trusted and sent to the sultan at Constantinople. The Palikares cheer his name as bringing a favourable answer; Haydée, after a glance from the count, says she cannot recall it.", "ungrounded": "called only the French officer or the Frenchman"}
+   {"ch": 77, "text": "A Frenchman Ali Tepelini trusted and sent to the sultan at Constantinople. The Palikares cheer his name as bringing a favourable answer; Haydée, after a glance from the count, says she cannot recall it.", "ungrounded": "called only the French officer or the Frenchman"},
+   {"ch": 86, "text": "Haydée names him as Fernand Mondego, who was sent to Constantinople to treat for her father’s life and brought back a false pardon."}
   ]
  },
  {
@@ -2470,9 +3005,13 @@
    {"ch": 77, "name": "The messenger in the cavern", "say": "", "fr": "le messager", "alias": ["messenger", "envoy", "ring"], "forms": []}
   ],
   "groups": [{"ch": 77, "group": "g012"}],
-  "roles": [{"ch": 77, "text": "Bearer of the pasha’s ring"}],
+  "roles": [
+   {"ch": 77, "text": "Bearer of the pasha’s ring"},
+   {"ch": 86, "text": "Fernand Mondego, who took the pasha’s ring"}
+  ],
   "notes": [
-   {"ch": 77, "text": "A man Haydée and Selim recognise as a friend. He lays down a ring that Selim takes for his master’s, then claps his hands as the signal for Kourchid’s soldiers to kill Selim.", "ungrounded": "called only the messenger or the envoy"}
+   {"ch": 77, "text": "A man Haydée and Selim recognise as a friend. He lays down a ring that Selim takes for his master’s, then claps his hands as the signal for Kourchid’s soldiers to kill Selim.", "ungrounded": "called only the messenger or the envoy"},
+   {"ch": 86, "text": "Haydée names him as Fernand Mondego, who used the false mandate to obtain the pasha’s ring and stabbed Selim."}
   ]
  },
  {
@@ -2482,9 +3021,98 @@
    {"ch": 77, "name": "The new master", "say": "", "fr": "le nouveau maître", "alias": ["new master"], "forms": []}
   ],
   "groups": [{"ch": 77, "group": "g012"}],
-  "roles": [{"ch": 77, "text": "Man given Ali’s widow and daughter"}],
+  "roles": [
+   {"ch": 77, "text": "Man given Ali’s widow and daughter"},
+   {"ch": 86, "text": "Fernand Mondego, who sold Vasiliki and Haydée"}
+  ],
   "notes": [
-   {"ch": 77, "text": "Pointed out by Kourchid as Vasiliki’s new master; Haydée says he did more than any to bring about her father’s death. He did not dare keep mother and daughter and sold them to slave-merchants.", "ungrounded": "called only the new master"}
+   {"ch": 77, "text": "Pointed out by Kourchid as Vasiliki’s new master; Haydée says he did more than any to bring about her father’s death. He did not dare keep mother and daughter and sold them to slave-merchants.", "ungrounded": "called only the new master"},
+   {"ch": 86, "text": "El-Kobbir’s record and Haydée name him as Fernand Mondego, the French colonel who sold Vasiliki and Haydée for 400,000 francs."}
+  ]
+ },
+ {
+  "id": "p101",
+  "ch": 82,
+  "names": [
+   {"ch": 82, "name": "The man in the street", "say": "", "fr": "", "alias": ["man in the street", "watcher", "assassin", "lookout"], "forms": []}
+  ],
+  "groups": [{"ch": 82, "group": "g003"}],
+  "roles": [{"ch": 82, "text": "Unknown man who stabs Caderousse"}],
+  "notes": [
+   {"ch": 82, "text": "Keeps watch in the street while Caderousse breaks in, his eyes on the dressing-room. When Caderousse comes down the garden wall he stabs him three times, takes him for dead and disappears.", "ungrounded": "called only the man in the street, the assassin and the murderer"}
+  ]
+ },
+ {
+  "id": "p102",
+  "ch": 85,
+  "names": [
+   {"ch": 85, "name": "Florentin", "say": "flo-rahn-TAN (final n nasal)", "fr": "Florentin", "alias": ["florentin", "florentine", "florenton", "florian"], "forms": ["Florentin"]}
+  ],
+  "groups": [{"ch": 85, "group": "g006"}],
+  "roles": [{"ch": 85, "text": "Albert’s valet de chambre"}],
+  "notes": [
+   {"ch": 85, "text": "Albert’s valet, sent by Beauchamp to Normandy in fifteen hours with a letter and a newspaper. He reports that Albert’s mother was in tears and told him to go."},
+   {"ch": 92, "text": "Not on the page. Bertuccio reports that Florentin thinks Albert is going to leave the house too."}
+  ]
+ },
+ {
+  "id": "p103",
+  "ch": 86,
+  "names": [
+   {"ch": 86, "name": "El-Kobbir", "say": "el-ko-BEER", "fr": "El-Kobbir", "alias": ["el kobir", "kobbir", "el cobbir", "kobir", "slave merchant"], "forms": ["El-Kobbir"]}
+  ],
+  "groups": [{"ch": 86, "group": "g012"}],
+  "roles": [{"ch": 86, "text": "Armenian slave-merchant at Constantinople"}],
+  "notes": [
+   {"ch": 86, "text": "Not on the page. An Armenian slave-merchant and purveyor to the sultan’s harem. His signed record says he bought Haydée and her mother from Fernand Mondego for 400,000 francs, and later received the count’s emerald as her ransom."}
+  ]
+ },
+ {
+  "id": "p104",
+  "ch": 91,
+  "names": [
+   {"ch": 91, "name": "Herrera", "say": "eh-RAIR-ah", "fr": "Herrera", "alias": ["herrera", "errera", "herera", "ferrera"], "forms": ["Herrera"]}
+  ],
+  "groups": [{"ch": 91, "group": "off"}],
+  "roles": [{"ch": 91, "text": "Mercédès’s father"}],
+  "notes": [
+   {"ch": 91, "text": "Not on the page. Mercédès tells Albert to take her father’s name, Herrera, in place of Morcerf."}
+  ]
+ },
+ {
+  "id": "p105",
+  "ch": 110,
+  "names": [
+   {"ch": 110, "name": "The president of the court", "say": "", "fr": "le président", "alias": ["president", "judge", "presiding judge"], "forms": []}
+  ],
+  "groups": [{"ch": 110, "group": "law"}],
+  "roles": [{"ch": 110, "text": "Presiding judge at Benedetto’s trial"}],
+  "notes": [
+   {"ch": 110, "text": "Questions Benedetto, rebukes him for his cynicism and demands proofs of his charge against Villefort. After Villefort’s confession he adjourns the case to the next session, to be tried by another magistrate.", "ungrounded": "called only the president"}
+  ]
+ },
+ {
+  "id": "p106",
+  "ch": 113,
+  "names": [
+   {"ch": 113, "name": "The concierge of the Château d’If", "say": "", "fr": "le concierge", "alias": ["concierge", "guide", "jailer", "keeper"], "forms": []}
+  ],
+  "groups": [{"ch": 113, "group": "prison"}],
+  "roles": [{"ch": 113, "text": "Shows visitors round the Château d’If"}],
+  "notes": [
+   {"ch": 113, "text": "There only since 1830, he shows the count the dungeons and tells the story of the mad priest and No. 34 as he had it from the jailer Antoine. He found a rope-ladder and tools under the floor of the abbé’s cell and sold them to visitors, but brings the count the manuscript and is rewarded with gold and ten thousand francs.", "ungrounded": "called only the concierge or the guide"}
+  ]
+ },
+ {
+  "id": "p107",
+  "ch": 114,
+  "names": [
+   {"ch": 114, "name": "The clerk at Thomson & French", "say": "", "fr": "", "alias": ["clerk", "bank clerk", "thomson clerk"], "forms": []}
+  ],
+  "groups": [{"ch": 114, "group": "g007"}],
+  "roles": [{"ch": 114, "text": "Bank clerk in league with Vampa’s band"}],
+  "notes": [
+   {"ch": 114, "text": "A confidential clerk at Thomson & French in Rome who passes word to Peppino about rich clients. He finds out that Danglars is drawing five millions on the Count of Monte Cristo’s receipt.", "ungrounded": "called only the clerk"}
   ]
  }
 ]

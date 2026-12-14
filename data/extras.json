@@ -32,7 +32,10 @@
     {"ch":21,"type":"place","at":[43.19865,5.23012],"name":"Planier","forms":["Planier"],"note":"Its light guides Dantès through the night: keeping it on his right brings him to Tiboulen.","pos":"e"},
     {"ch":21,"type":"place","at":[43.1767,5.3852],"name":"Rion","forms":["Island of Rion"],"note":"With Dantès at the helm, the tartan clears it by twenty fathoms.","pos":"s"},
     {"ch":21,"type":"route","path":[[43.2785,5.3262],[43.262,5.3255],[43.24,5.3245],[43.216,5.3262]],"name":"Dantès’ swim","note":"Thrown into the sea, Dantès swims for more than an hour against the wind, steering by the Planier light, to Tiboulen.","style":"swim"},
-    {"ch":21,"type":"route","path":[[43.2944,5.3625],[43.2945,5.3608],[43.2952,5.3595],[43.2958,5.355],[43.293,5.3515],[43.285,5.342],[43.276,5.333],[43.269,5.318],[43.255,5.285],[43.24,5.315],[43.228,5.28],[43.218,5.318],[43.205,5.322],[43.199,5.345],[43.19,5.36],[43.1918,5.3768],[43.186,5.379],[43.1832,5.39],[43.1832,5.4],[43.179,5.41],[43.175,5.454]],"name":"The Genoese tartan","note":"Out of Marseilles for Leghorn, she tacks between the Château d’If and Planier, takes Dantès aboard off Tiboulen, then passes between Jaros and Calaseraigne and close by Rion.","style":"sea"}
+    {"ch":21,"type":"route","path":[[43.2944,5.3625],[43.2945,5.3608],[43.2952,5.3595],[43.2958,5.355],[43.293,5.3515],[43.285,5.342],[43.276,5.333],[43.269,5.318],[43.255,5.285],[43.24,5.315],[43.228,5.28],[43.218,5.318],[43.205,5.322],[43.199,5.345],[43.19,5.36],[43.1918,5.3768],[43.186,5.379],[43.1832,5.39],[43.1832,5.4],[43.179,5.41],[43.175,5.454]],"name":"The Genoese tartan","note":"Out of Marseilles for Leghorn, she tacks between the Château d’If and Planier, takes Dantès aboard off Tiboulen, then passes between Jaros and Calaseraigne and close by Rion.","style":"sea"},
+    {"ch":113,"type":"route","path":[[43.29515,5.3645],[43.2945,5.3608],[43.2952,5.3595],[43.2958,5.3545],[43.293,5.3515],[43.2885,5.3495],[43.285,5.34],[43.2812,5.327]],"name":"The count goes back to the Château d’If","note":"In a hired pleasure-boat at sunset, from the spot where he was put aboard twenty-four years before. Coming back, he passes the Catalans.","style":"sea"},
+    {"ch":113,"type":"place","at":[43.27979,5.32614],"name":"Château d’If","forms":["Château d’If"],"note":"No prisoners since the July revolution; a concierge shows visitors round. The count sees his old dungeon and the abbé’s, hears his own story told, and is given the abbé’s manuscript.","pos":"s"},
+    {"ch":114,"type":"place","at":[43.20132,5.45133],"name":"Cape Morgiou","forms":["Cape Morgiou"],"note":"The count’s steamer for Italy disappears behind it.","pos":"w"}
    ]},
   {"id":"x02","ch":1,"kind":"map","base":"m04",
    "labels": [
@@ -86,7 +89,16 @@
     {"ch":30,"type":"place","at":[43.2992,5.3895],"name":"Allées de Meilhan","forms":["Allées de Meilhan"],"note":"At No. 15, as a letter told her, Julie finds a purse netted in red silk on a fifth-floor mantelpiece.","pos":"ne","approx":true},
     {"ch":30,"type":"place","at":[43.29545,5.36181],"name":"Fort Saint-Jean","forms":["tower of Saint-Jean"],"note":"A new Pharaon, the double of the lost one, anchors in front of its tower before the whole city.","pos":"n"},
     {"ch":30,"type":"route","path":[[43.2961,5.3799],[43.2971,5.3801],[43.2977,5.3825],[43.2987,5.3865],[43.2992,5.3893]],"name":"Julie’s errand","note":"Julie leaves Emmanuel at the corner of the Rue du Musée and goes on to No. 15, Allées de Meilhan.","style":"foot"},
-    {"ch":67,"type":"place","at":[43.299,5.3772],"name":"Rue du Grand Cours","forms":["Rue du Cours"],"note":"Villefort reminds the baroness of his betrothal night, when they all sat round one table in this street.","pos":"w","approx":true}
+    {"ch":67,"type":"place","at":[43.299,5.3772],"name":"Rue du Grand Cours","forms":["Rue du Cours"],"note":"Villefort reminds the baroness of his betrothal night, when they all sat round one table in this street.","pos":"w","approx":true},
+    {"ch":91,"type":"place","at":[43.2992,5.3895],"name":"Allées de Meilhan","forms":["Allées de Meilhan"],"note":"The count writes that he buried a hundred and fifty louis in the little garden of his father’s house here, under a fig-tree, and has lately dug them up again.","pos":"ne","approx":true},
+    {"ch":106,"type":"place","at":[43.2992,5.3895],"name":"Allées de Meilhan","forms":["Allées de Meilhan"],"note":"Albert says their 3,000 francs are buried in the garden of the little house here, and decides his mother shall live in Marseilles.","pos":"ne","approx":true},
+    {"ch":112,"type":"place","at":[43.2922,5.3637],"name":"Fort Saint Nicolas","forms":["Fort Saint-Nicolas"],"note":"One of the old sights that stir memories as the count and Maximilian come into Marseilles.","pos":"s"},
+    {"ch":112,"type":"place","at":[43.29605,5.3699],"name":"City Hall","forms":["City Hall"],"note":"Designed by Puget. Another landmark the travellers see on arriving.","pos":"e"},
+    {"ch":112,"type":"place","at":[43.2966,5.377],"name":"La Canebière","forms":["Canebière"],"note":"The travellers stop here. Maximilian points out where his father met the Pharaon; the count says he was there. They watch Albert, in a lieutenant’s uniform, sail for Algiers.","pos":"se"},
+    {"ch":112,"type":"place","at":[43.2992,5.3895],"name":"Allées de Meilhan","forms":["Allées de Meilhan"],"note":"The count has given old Dantès’ house to Mercédès. She has found his buried money in the little garden, and here they talk for the last time.","pos":"ne","approx":true},
+    {"ch":113,"type":"route","path":[[43.2992,5.3895],[43.2975,5.3812],[43.2966,5.377],[43.2958,5.3735],[43.2962,5.3695],[43.29705,5.367],[43.29659,5.36434],[43.29515,5.3645]],"name":"The count walks to the Consigne","note":"Down the Rue de la Caisserie and the Rue Saint-Laurent to the quay, the way he was driven by night twenty-four years before.","style":"foot"},
+    {"ch":113,"type":"place","at":[43.29705,5.367],"name":"Rue Caisserie","forms":["Rue de la Caisserie"],"note":"Dark and shut on the night of his arrest; now smiling and busy in daylight.","pos":"s"},
+    {"ch":113,"type":"place","at":[43.29515,5.3645],"name":"La Consigne","forms":["Consigne"],"note":"Where he was put aboard for the Château d’If. The count hires a pleasure-boat here.","pos":"s"}
    ]},
   {"id":"x03","ch":1,"kind":"map","base":"m01",
    "labels": [
@@ -187,7 +199,19 @@
     {"ch":71,"type":"place","at":[35.9,14.42],"name":"Malta","forms":["Malta"],"note":"The count tells Madame de Morcerf he once loved a young girl here and was about to marry her when war carried him away. When he returned she was married, and he says he has never been back.","pos":"e"},
     {"ch":76,"type":"place","at":[43.8429,10.5027],"name":"Lucca","forms":["Lucca"],"note":"Cavalcanti the elder is back at the gaming-tables of the baths here, having spent all the money he was paid for keeping up his assumed character of father.","pos":"n"},
     {"ch":76,"type":"place","at":[43.9946,10.2276],"name":"Saravezza","forms":["Saravezza"],"note":"In Paris the talk is of the great riches Andrea’s father keeps buried in the quarries here. A learned man says he has seen them.","pos":"nw"},
-    {"ch":76,"type":"place","at":[45.4642,9.19],"name":"Milan","forms":["Milan"],"note":"Danglars loses three or four hundred thousand francs by a failure here, and hides the loss.","pos":"e"}
+    {"ch":76,"type":"place","at":[45.4642,9.19],"name":"Milan","forms":["Milan"],"note":"Danglars loses three or four hundred thousand francs by a failure here, and hides the loss.","pos":"e"},
+    {"ch":84,"type":"place","at":[45.4642,9.19],"name":"Milan","forms":["Milan"],"note":"Beauchamp’s passport is stamped here on his way to Yanina.","pos":"e"},
+    {"ch":84,"type":"place","at":[45.4371,12.3326],"name":"Venice","forms":["Venice"],"note":"Another visa on Beauchamp’s passport on his way to Yanina.","pos":"s"},
+    {"ch":84,"type":"place","at":[44.8015,10.3279],"name":"Parma","forms":["Parma"],"note":"M. Cavalcanti writes from here that he cannot leave for the wedding, and promises a gift of 150,000 livres.","pos":"e"},
+    {"ch":97,"type":"label","at":[45.35,9.75],"text":"Lombardy","forms":["Lombardy"],"size":"land"},
+    {"ch":101,"type":"place","at":[43.112,12.389],"name":"Perugia","forms":["Perugia"],"note":"The count reminds Valentine of the man in a brown cloak whom her stepmother questioned here about aqua tofana.","pos":"e"},
+    {"ch":106,"type":"place","at":[36.776,3.059],"name":"Algiers","forms":["Algeria"],"note":"Albert has enlisted in the Spahis for Africa, and means to tell his story to the governor of Algeria.","pos":"s"},
+    {"ch":110,"type":"place","at":[42.958,9.416],"name":"Rogliano","forms":["Rogliano"],"note":"Benedetto tells the court a woman came from here to Paris to claim him from the foundling asylum, and brought him up in Corsica.","pos":"e"},
+    {"ch":112,"type":"route","path":[[43.295,5.365],[43.2,5.35],[42.5,5.2],[40.5,5],[38.5,4],[37.2,3.2],[36.8,3.07]],"name":"Albert sails for Algiers","note":"A lieutenant now, he waves from the deck while a veiled woman watches from the quay.","style":"sea"},
+    {"ch":114,"type":"route","path":[[43.77,11.256],[43.318,11.331],[42.896,11.768],[42.7445,11.8653],[42.42,12.107],[41.993,12.373],[41.893,12.483]],"name":"Danglars’ road to Rome","note":"Travelling post from Florence by way of Aquapendente, calling “Allegro!” on every climb.","style":"road"},
+    {"ch":114,"type":"place","at":[42.7445,11.8653],"name":"Aquapendente","forms":["Aquapendente"],"note":"A Frenchman travelling post from Florence to Rome passes the little town.","pos":"w"},
+    {"ch":114,"type":"place","at":[43.6158,13.5189],"name":"Ancona","forms":["Ancona"],"note":"Danglars leaves Rome by the Ancona road.","pos":"e"},
+    {"ch":114,"type":"place","at":[45.4371,12.3326],"name":"Venice","forms":["Venice"],"note":"Danglars means to collect part of his fortune here, then go on to Vienna for the rest.","pos":"s"}
    ]},
   {"id":"x04","ch":1,"kind":"map","base":"m02",
    "labels": [
@@ -252,7 +276,12 @@
     {"ch":41,"type":"place","at":[42.332,10.309],"name":"Monte Cristo","forms":["Monte Cristo"],"note":"Albert tells his mother the count bought this island in the Tuscan archipelago and founded a commandery. He calls it an island without inhabitants or garrison, a haunt of smugglers and pirates.","pos":"e"},
     {"ch":44,"type":"place","at":[42.9572,9.4206],"name":"Rogliano","forms":["Rogliano"],"note":"Bertuccio’s village at the tip of Cap Corse, where he lives with his brother’s wife Assunta and later brings up Benedetto.","pos":"e"},
     {"ch":44,"type":"place","at":[42.697,9.45],"name":"Bastia","forms":["Bastia"],"note":"Bertuccio once worked as an assistant at the hospital here. By the age of eleven Benedetto runs with the worst young men of the town.","pos":"w"},
-    {"ch":45,"type":"place","at":[42.9572,9.4206],"name":"Rogliano","forms":["Rogliano"],"note":"Freed from prison, Bertuccio finds a house of mourning. Benedetto and two companions have burnt Assunta to make her give up her money; she dies, and Benedetto is not seen here again.","pos":"e"}
+    {"ch":45,"type":"place","at":[42.9572,9.4206],"name":"Rogliano","forms":["Rogliano"],"note":"Freed from prison, Bertuccio finds a house of mourning. Benedetto and two companions have burnt Assunta to make her give up her money; she dies, and Benedetto is not seen here again.","pos":"e"},
+    {"ch":113,"type":"place","at":[42.697,9.45],"name":"Bastia","forms":["Bastia"],"note":"On 4 October a yacht called the Eurus is to wait here for Maximilian and take him to the count.","pos":"w"},
+    {"ch":113,"type":"place","at":[42.332,10.309],"name":"Monte Cristo","forms":["Monte Cristo"],"note":"The count tells Maximilian he will expect him here on 5 October.","pos":"e"},
+    {"ch":117,"type":"route","path":[[42.697,9.47],[42.62,9.75],[42.48,10.05],[42.36,10.26],[42.34,10.29]],"name":"To the island","note":"As arranged, a light yacht brings Maximilian to Monte Cristo as the sun goes down on 5 October.","style":"sea"},
+    {"ch":117,"type":"place","at":[42.332,10.309],"name":"Monte Cristo","forms":["Monte Cristo"],"note":"Maximilian lands in the little harbour and is taken to the grotto. He swallows what the count gives him and wakes to find Valentine alive. At dawn the count’s sail is on the horizon.","pos":"e"},
+    {"ch":117,"type":"place","at":[43.551,10.305],"name":"Leghorn","forms":["Leghorn"],"note":"The count’s letter says Noirtier waits here for Valentine, and Jacopo will take them there by felucca.","pos":"e"}
    ]},
   {"id":"x05","ch":9,"kind":"map","base":"m05",
    "labels": [
@@ -354,7 +383,30 @@
     {"ch":69,"type":"place","at":[43.065,0.149],"name":"Bagnères","forms":["Bagnères"],"note":"Lord Wilmore claims the count hopes to find a mineral spring at Auteuil equal to those of this spa, Luchon and Cauterets.","pos":"e"},
     {"ch":69,"type":"place","at":[42.7895,0.5934],"name":"Luchon","forms":["Luchon"],"note":"A Pyrenean spa named in the same breath.","pos":"e"},
     {"ch":69,"type":"place","at":[42.8887,-0.1156],"name":"Cauterets","forms":["Cauterets"],"note":"The third spa Lord Wilmore names.","pos":"w"},
-    {"ch":72,"type":"place","at":[43.5297,5.4474],"name":"Aix","forms":["Aix"],"note":"Six leagues out of Marseilles, after taking his usual lozenges, M. de Saint-Méran falls into a heavy sleep and dies in the carriage. His widow arrives here beside the body; a doctor calls it an apoplectic stroke.","pos":"e"}
+    {"ch":72,"type":"place","at":[43.5297,5.4474],"name":"Aix","forms":["Aix"],"note":"Six leagues out of Marseilles, after taking his usual lozenges, M. de Saint-Méran falls into a heavy sleep and dies in the carriage. His widow arrives here beside the body; a doctor calls it an apoplectic stroke.","pos":"e"},
+    {"ch":82,"type":"place","at":[43.0795,5.9295],"name":"Saint-Mandrier","forms":["Saint-Mandrier"],"note":"Caderousse and Benedetto were working here, near Toulon, when they filed their fetters and swam away.","pos":"s"},
+    {"ch":82,"type":"place","at":[43.1204,6.1286],"name":"Hyères","forms":["Hyères"],"note":"Caderousse claims he and Benedetto parted here after their escape.","pos":"se"},
+    {"ch":84,"type":"place","at":[46.2044,6.1432],"name":"Geneva","forms":["Geneva"],"note":"The first visa on Beauchamp’s passport on his way to Yanina.","pos":"e"},
+    {"ch":84,"type":"route","path":[[48.8566,2.3522],[48.197,3.283],[47.322,5.041],[46.9,5.95],[46.2044,6.1432]],"name":"Beauchamp’s road to Yanina","note":"Then by Milan, Venice, Trieste and Delvino: a week each way and four days of quarantine.","style":"road"},
+    {"ch":85,"type":"place","at":[49.0507,2.1008],"name":"Pontoise","forms":["Pontoise"],"note":"The first stage on the count’s road to Normandy, where his own horses wait.","pos":"n"},
+    {"ch":96,"type":"place","at":[43.1242,5.928],"name":"Toulon","forms":["Toulon"],"note":"A commissary of police says Andrea Cavalcanti is a galley-slave escaped from confinement here.","pos":"sw"},
+    {"ch":97,"type":"place","at":[48.4047,2.7016],"name":"Fontainebleau","forms":["Fontainebleau"],"note":"Eugénie tells the postilion to drive here, to put any pursuer off the scent, meaning to change direction soon after.","pos":"e"},
+    {"ch":97,"type":"place","at":[48.5734,7.7521],"name":"Strasbourg","forms":["Strasbourg"],"note":"Eugénie plans to go by Brussels, Liège and Aix-la-Chapelle, then up the Rhine to here, across Switzerland and down into Italy by the Saint-Gothard.","pos":"w"},
+    {"ch":97,"type":"label","at":[48.95,8.08],"text":"Rhine","forms":["Rhine"]},
+    {"ch":97,"type":"label","at":[46.75,7.35],"text":"Switzerland","forms":["Switzerland"],"size":"land"},
+    {"ch":98,"type":"place","at":[49.0441,2.5056],"name":"Louvres","forms":["Louvres"],"note":"Andrea pays off his cab here, pretends to go to the Cheval Rouge inn, and walks on.","pos":"e"},
+    {"ch":98,"type":"place","at":[49.1286,2.5333],"name":"Chapelle-en-Serval","forms":["Chapelle-en-Serval"],"note":"Two leagues on, Andrea hires a horse and a boy to bring it back from the only inn, with a story of a fall on the way to Senlis.","pos":"e"},
+    {"ch":98,"type":"place","at":[49.4179,2.8261],"name":"Compiègne","forms":["Compiègne"],"note":"Andrea sleeps at the Bell and Bottle, next to the Hôtel de Ville. Gendarmes warned by telegraph surround it at seven; he climbs the chimney, comes down into the room of Eugénie and Louise, and is taken.","pos":"e"},
+    {"ch":98,"type":"route","path":[[48.8566,2.3522],[48.889,2.38],[48.9346,2.4256],[49.0441,2.5056],[49.1286,2.5333],[49.207,2.586],[49.31,2.73],[49.4179,2.8261]],"name":"Andrea’s flight","note":"By cab through La Villette and Bourget to Louvres, on foot to Chapelle-en-Serval, then nine leagues on a hired horse to Compiègne, arriving at four in the morning.","style":"road"},
+    {"ch":98,"type":"route","path":[[48.8566,2.3522],[48.889,2.39],[48.9346,2.436],[49.0441,2.516],[49.1286,2.543],[49.207,2.596],[49.31,2.74],[49.4179,2.836],[49.44,3]],"name":"Eugénie and Louise make for Brussels","note":"By post-chaise on the road to the Low Countries, passing Andrea’s cab. They spend the night at the Bell and Bottle in Compiègne and reach Brussels the next day.","style":"road"},
+    {"ch":106,"type":"place","at":[48.4047,2.7016],"name":"Fontainebleau","forms":["Fontainebleau"],"note":"Danglars tells his valet he is going here when he takes the post-chaise at night.","pos":"e"},
+    {"ch":106,"type":"route","path":[[48.8566,2.3522],[48.4047,2.7016],[48.1975,3.2833],[47.7982,3.5673],[47.49,3.908],[47.2805,4.229],[46.7809,4.8539]],"name":"Mercédès goes to Marseilles","note":"Albert’s reckoning: the coupé of the diligence to Châlons, thirty-five francs. She leaves the next day at five in the afternoon.","style":"road"},
+    {"ch":106,"type":"route","path":[[46.7809,4.8539],[46.5617,4.9094],[46.3069,4.8287],[45.9405,4.7731],[45.764,4.8357],[45.7406,4.8186],[45.59,4.77],[45.5253,4.8744],[45.18,4.82],[45.07,4.84],[44.9334,4.8924],[44.8,4.79],[44.5581,4.7509],[44.2565,4.649],[44.05,4.78],[43.9493,4.8055]],"name":"By steamboat to Avignon","note":"From Châlons to Lyons by steamboat for six francs, and on to Avignon for sixteen.","style":"sea"},
+    {"ch":106,"type":"route","path":[[43.9493,4.8055],[43.7915,5.0395],[43.6405,5.098],[43.5297,5.4474],[43.2965,5.37]],"name":"Avignon to Marseilles","note":"The last stage, seven francs.","style":"road"},
+    {"ch":112,"type":"route","path":[[48.8566,2.3522],[48.7922,2.3634],[48.4047,2.7016],[48.1975,3.2833],[47.7982,3.5673],[47.49,3.908],[47.2805,4.229],[46.7809,4.8539]],"name":"The count leaves Paris","note":"With Maximilian, by post-chaise over the hill of Villejuif at night. They reach Châlons the next morning.","style":"road"},
+    {"ch":112,"type":"route","path":[[46.7809,4.8539],[46.5617,4.9094],[46.3069,4.8287],[45.9405,4.7731],[45.764,4.8357],[45.7406,4.8186],[45.59,4.77],[45.5253,4.8744],[45.18,4.82],[45.07,4.84],[44.9334,4.8924],[44.8,4.79],[44.5581,4.7509],[44.2565,4.649],[44.05,4.78],[43.9493,4.8055],[43.8083,4.6439],[43.6766,4.6278],[43.45,4.7],[43.33,4.84],[43.3,4.95],[43.3,5.3],[43.2965,5.36]],"name":"The count’s steamboat","note":"The carriage is put aboard a paddle-steamer built for speed, and before long Marseilles comes into view.","style":"sea"},
+    {"ch":112,"type":"place","at":[48.7922,2.3634],"name":"Villejuif","forms":["Villejuif"],"note":"From the top of the hill the count looks back on Paris by starlight and bids it farewell.","pos":"e"},
+    {"ch":112,"type":"place","at":[46.7809,4.8539],"name":"Châlons","forms":["Châlons"],"note":"The count’s steamboat waits here; the carriage goes on board.","pos":"e"}
    ]},
   {"id":"x06","ch":10,"kind":"map","base":"m06",
    "labels": [
@@ -480,7 +532,62 @@
     {"ch":78,"type":"place","at":[48.87005,2.3245],"name":"Madeleine","forms":["the Madeleine"],"note":"Leaving Beauchamp’s office, Albert sees Morrel on the boulevard, walking fast this way from the Porte Saint-Martin.","pos":"e"},
     {"ch":79,"type":"route","path":[[48.868,2.359],[48.8692,2.3581],[48.8697,2.3531],[48.8706,2.348],[48.8714,2.343],[48.8718,2.34],[48.8713,2.336],[48.8707,2.332],[48.8702,2.328],[48.87005,2.3252],[48.8693,2.3237],[48.869,2.3228],[48.8705,2.3195],[48.8722,2.3165]],"name":"Maximilian answers Noirtier’s summons","note":"Sent for by Noirtier, he goes on foot from the Rue Meslay rather than wait for a cab, along the boulevards past the Chinese Baths, with old Barrois struggling behind.","style":"foot"},
     {"ch":79,"type":"place","at":[48.8722,2.3165],"name":"Faubourg Saint-Honoré","forms":["Faubourg Saint-Honoré"],"note":"Barrois dies after drinking from Noirtier’s lemonade. D’Avrigny tests what is left with syrup of violets, which turns green: Barrois was poisoned.","pos":"s","approx":true},
-    {"ch":80,"type":"place","at":[48.8722,2.3165],"name":"Faubourg Saint-Honoré","forms":["Faubourg Saint-Honoré"],"note":"D’Avrigny tells Villefort he believes Valentine is the poisoner and denounces her; Villefort refuses to give her up. The doctor gives out that Barrois died of apoplexy, and that evening every servant leaves the house.","pos":"s","approx":true}
+    {"ch":80,"type":"place","at":[48.8722,2.3165],"name":"Faubourg Saint-Honoré","forms":["Faubourg Saint-Honoré"],"note":"D’Avrigny tells Villefort he believes Valentine is the poisoner and denounces her; Villefort refuses to give her up. The doctor gives out that Barrois died of apoplexy, and that evening every servant leaves the house.","pos":"s","approx":true},
+    {"ch":81,"type":"place","at":[48.8732,2.3329],"name":"Rue de la Chaussée d’Antin","forms":["Rue de la Chaussée d’Antin"],"note":"Andrea asks Danglars for Eugénie’s hand. The banker treats it as settled and cashes the count’s draft for him.","pos":"w"},
+    {"ch":81,"type":"place","at":[48.8698,2.3387],"name":"Hôtel des Princes","forms":["Hôtel des Princes"],"note":"Caderousse leaves a sealed note here for Andrea, who slips out that night in his servant’s livery.","pos":"e"},
+    {"ch":81,"type":"place","at":[48.8445,2.3965],"name":"Picpus","forms":["Picpus","Cheval Rouge"],"note":"Andrea, disguised, spends the night at the Cheval Rouge inn here.","pos":"e","approx":true},
+    {"ch":81,"type":"label","at":[48.8502,2.3835],"text":"Faubourg Saint-Antoine","forms":["Faubourg Saint-Antoine"],"size":"land"},
+    {"ch":81,"type":"place","at":[48.8637,2.3688],"name":"Rue Ménilmontant","forms":["Rue Ménilmontant"],"note":"Caderousse lodges in the third house on the left as Monsieur Pailletin, a retired baker, on the third floor at the end of the yard.","pos":"se","approx":true},
+    {"ch":81,"type":"route","path":[[48.8445,2.3965],[48.8487,2.3925],[48.8508,2.38],[48.8532,2.3691],[48.8575,2.3672],[48.8622,2.3665],[48.8637,2.3688]],"name":"Andrea walks to Caderousse’s","note":"Next morning, still in livery, down the Faubourg Saint-Antoine and along the boulevard.","style":"foot"},
+    {"ch":81,"type":"place","at":[48.8705,2.304],"name":"Champs-Élysées","forms":["Champs-Élysées"],"note":"The count’s house at No. 30 stands alone between a courtyard and a garden. Andrea draws Caderousse a plan of it.","pos":"n","approx":true},
+    {"ch":82,"type":"place","at":[48.8508,2.2725],"name":"Rue de la Fontaine","forms":["Rue de la Fontaine"],"note":"The count comes to Auteuil for a day or two and brings his whole household. Here an unsigned letter warns him of a burglary at his Paris house that night.","pos":"e"},
+    {"ch":82,"type":"place","at":[48.8705,2.304],"name":"Champs-Élysées","forms":["Champs-Élysées"],"note":"Caderousse breaks into the empty house and finds the count waiting as the Abbé Busoni. Climbing back over the garden wall, he is stabbed by the man who kept watch in the street.","pos":"n","approx":true},
+    {"ch":82,"type":"place","at":[48.855,2.3125],"name":"Invalides","forms":["Invalides"],"note":"Its clock strikes a quarter to twelve, then one, on the night of the burglary.","pos":"s"},
+    {"ch":84,"type":"place","at":[48.8537,2.347],"name":"Morgue","forms":["morgue"],"note":"Caderousse’s body is taken here.","pos":"s"},
+    {"ch":84,"type":"place","at":[48.8725,2.335],"name":"Rue du Helder","forms":["Rue du Helder"],"note":"Back from Yanina, Beauchamp brings Albert proof that the paragraph was true. Albert burns it.","pos":"nw"},
+    {"ch":86,"type":"place","at":[48.8483,2.3372],"name":"Luxembourg","forms":["Luxembourg"],"note":"Seat of the House of Peers. At an evening hearing Haydée testifies against the Count of Morcerf, and the committee finds him guilty of felony and treason.","pos":"s"},
+    {"ch":87,"type":"place","at":[48.8483,2.3372],"name":"Luxembourg","forms":["Rue de Vaugirard"],"note":"After the hearing Beauchamp leaves by a private entrance into the Rue de Vaugirard.","pos":"s"},
+    {"ch":87,"type":"place","at":[48.8732,2.3329],"name":"Rue de la Chaussée d’Antin","forms":["Rue de la Chaussée d’Antin"],"note":"Albert forces his way into Danglars’ study and learns that it was the count who advised the banker to write to Yanina.","pos":"w"},
+    {"ch":88,"type":"place","at":[48.8735,2.3375],"name":"Opera","forms":["Opera"],"note":"During William Tell Albert insults the count in his box. The duel is fixed for eight next morning.","pos":"ne"},
+    {"ch":89,"type":"place","at":[48.8705,2.304],"name":"Champs-Élysées","forms":["Champs-Élysées"],"note":"Late that night Mercédès comes to the count and begs for her son’s life. He promises it.","pos":"n","approx":true},
+    {"ch":91,"type":"place","at":[48.8545,2.3306],"name":"Rue des Saints-Pères","forms":["Rue des Saints-Pères"],"note":"Albert remembers a small furnished house to let here and means to take his mother to it.","pos":"w","approx":true},
+    {"ch":92,"type":"place","at":[48.8484,2.3958],"name":"Barrière du Trône","forms":["Barrière du Trône"],"note":"Bertuccio waits here for the count on his way back from the Bois de Vincennes, takes his orders and disappears.","pos":"w"},
+    {"ch":92,"type":"place","at":[48.8556,2.3655],"name":"Place Royale","forms":["Place Royale"],"note":"At the end of it Emmanuel asks to be set down at his door, so that Julie need not worry.","pos":"w"},
+    {"ch":92,"type":"route","path":[[48.8484,2.3958],[48.8502,2.3835],[48.8532,2.3691],[48.8556,2.3655],[48.8622,2.3665],[48.868,2.359],[48.8705,2.345],[48.871,2.3338],[48.87005,2.3245],[48.8685,2.317],[48.8705,2.304]],"name":"Back from Vincennes","note":"The count drives Emmanuel and Maximilian back into Paris and sets Maximilian down in the Champs-Élysées.","style":"road"},
+    {"ch":92,"type":"route","path":[[48.8725,2.335],[48.8733,2.329],[48.87005,2.3245],[48.8695,2.3165],[48.8705,2.304]],"name":"Morcerf’s drive","note":"In black, with two swords wrapped in his cloak, the general drives to the count’s door in five minutes, and is driven home again.","style":"road"},
+    {"ch":94,"type":"route","path":[[48.8722,2.3165],[48.8726,2.3127],[48.8692,2.3107],[48.8705,2.304]],"name":"Maximilian runs for help","note":"When Valentine falls ill he runs down the Rue Matignon to the count’s house in the Avenue des Champs-Élysées.","style":"foot"},
+    {"ch":96,"type":"place","at":[48.8732,2.3329],"name":"Rue de la Chaussée d’Antin","forms":["Rue de la Chaussée d’Antin"],"note":"At nine in the evening half Paris gathers at Danglars’ to sign the marriage contract. Police come to arrest Andrea for the murder of Caderousse, but he has gone.","pos":"w"},
+    {"ch":97,"type":"place","at":[48.8757,2.3368],"name":"Rue de la Victoire","forms":["Rue de la Victoire"],"note":"At midnight Eugénie, dressed as a man, and Louise carry their portmanteau to No. 36, where a laundress has the post-chaise waiting.","pos":"ne","approx":true},
+    {"ch":97,"type":"place","at":[48.8838,2.3695],"name":"Barrière Saint-Martin","forms":["Barrière Saint-Martin"],"note":"The two friends leave Paris by this gate.","pos":"w"},
+    {"ch":97,"type":"label","at":[48.891,2.381],"text":"La Villette","forms":["La Villette"],"size":"land"},
+    {"ch":97,"type":"route","path":[[48.8732,2.3329],[48.8757,2.3368],[48.8762,2.3455],[48.8775,2.355],[48.88,2.361],[48.8838,2.3695],[48.888,2.379]],"name":"Eugénie and Louise leave Paris","note":"On foot behind a porter to the Rue de la Victoire, then by post-chaise through the Barrière Saint-Martin and over the pavement of La Villette.","style":"road"},
+    {"ch":98,"type":"place","at":[48.8775,2.3515],"name":"Rue La Fayette","forms":["Rue La Fayette"],"note":"Andrea stops for breath at the end of it, the empty ground of the Saint-Lazare on one side, and hires a cab.","pos":"w","approx":true},
+    {"ch":98,"type":"route","path":[[48.8732,2.3329],[48.8745,2.3325],[48.8765,2.334],[48.877,2.343],[48.8775,2.3515]],"name":"Andrea escapes on foot","note":"Out of a window of Danglars’ house with the bride’s jewels, by the Rue du Mont-Blanc.","style":"foot"},
+    {"ch":98,"type":"route","path":[[48.8775,2.3515],[48.8745,2.357],[48.876,2.3615],[48.8838,2.3695],[48.8895,2.383]],"name":"Andrea’s cab","note":"Through the Faubourg Saint-Denis and along the Faubourg Saint-Martin, across the barrier and through La Villette, on the road to Louvres.","style":"road"},
+    {"ch":98,"type":"place","at":[48.8557,2.3452],"name":"Palais de Justice","forms":["Conciergerie"],"note":"Brought back from Compiègne, Andrea is locked up in the Conciergerie the same evening.","pos":"e"},
+    {"ch":99,"type":"route","path":[[48.8732,2.3329],[48.8743,2.3318],[48.8735,2.3245],[48.8722,2.3165]],"name":"Madame Danglars goes to Villefort","note":"Next morning she walks to the Rue de Provence, takes a cab, and drives to his house.","style":"road"},
+    {"ch":104,"type":"place","at":[48.8722,2.3165],"name":"Faubourg Saint-Honoré","forms":["Rue du Faubourg Saint-Honoré"],"note":"At eleven the mourning-coaches roll into Villefort’s paved court, and a crowd of idlers fills the street.","pos":"s","approx":true},
+    {"ch":104,"type":"place","at":[48.8732,2.3329],"name":"Rue de la Chaussée d’Antin","forms":["Rue de la Chaussée d’Antin"],"note":"The count takes five millions from Danglars in bonds on the bank of France. Danglars puts off the receiver-general of the charities, burns papers and gets out his passport.","pos":"w"},
+    {"ch":105,"type":"route","path":[[48.8722,2.3165],[48.87005,2.3245],[48.871,2.3338],[48.8705,2.345],[48.8695,2.3555],[48.8675,2.3635],[48.87,2.371],[48.8718,2.377],[48.8665,2.384],[48.8625,2.388],[48.8595,2.3893]],"name":"Valentine’s funeral","note":"Twenty mourning-coaches, fifty carriages and five hundred people on foot cross Paris, pass through the Faubourg du Temple and leave the exterior boulevards for the cemetery.","style":"road"},
+    {"ch":105,"type":"place","at":[48.87,2.371],"name":"Faubourg du Temple","forms":["Faubourg du Temple"],"note":"The funeral procession passes through it on the way to Père-Lachaise.","pos":"ne","approx":true},
+    {"ch":105,"type":"place","at":[48.86155,2.39335],"name":"Père-Lachaise","forms":["Père-Lachaise"],"note":"Valentine is laid in the vault of the Saint-Méran and Villefort families. Maximilian watches from a rise among the yew-trees, then prays alone at the tomb.","pos":"s"},
+    {"ch":105,"type":"place","at":[48.8572,2.3795],"name":"Rue de la Roquette","forms":["Rue de la Roquette"],"note":"Maximilian walks slowly down it on his way home from the cemetery.","pos":"n","approx":true},
+    {"ch":105,"type":"route","path":[[48.8595,2.3893],[48.8572,2.3795],[48.8545,2.3715],[48.8552,2.369],[48.86,2.3668],[48.864,2.366],[48.8665,2.364],[48.8685,2.361],[48.868,2.359]],"name":"Maximilian walks home","note":"Down the Rue de la Roquette, across the canal and along the boulevards to the Rue Meslay. The count follows a hundred paces behind.","style":"foot"},
+    {"ch":105,"type":"place","at":[48.868,2.359],"name":"Rue Meslay","forms":["Rue Meslay"],"note":"The count breaks the glass of Maximilian’s door to stop him shooting himself, and tells him he is Edmond Dantès. Julie and Emmanuel learn who their benefactor was.","pos":"n","approx":true},
+    {"ch":106,"type":"place","at":[48.8548,2.3342],"name":"Rue Saint-Germain-des-Prés","forms":["Rue Saint-Germain-des-Prés"],"note":"On the first floor of a quiet house Debray divides his gains with Madame Danglars. On the floor above, Mercédès and Albert live in one bare room.","pos":"n","approx":true},
+    {"ch":106,"type":"route","path":[[48.8732,2.3329],[48.871,2.3338],[48.8705,2.345],[48.8695,2.3555],[48.8665,2.3655],[48.8556,2.3655],[48.8532,2.3691],[48.849,2.376],[48.843,2.385],[48.8385,2.3915]],"name":"Danglars leaves Paris","note":"At ten at night his horses take him to the barrier of Charenton, where a post-chaise is waiting.","style":"road"},
+    {"ch":106,"type":"place","at":[48.8385,2.3915],"name":"Barrier of Charenton","forms":["barrier of Charenton"],"note":"Danglars leaves his own carriage here for a post-chaise, with his valet.","pos":"s","approx":true},
+    {"ch":106,"type":"place","at":[48.87005,2.3245],"name":"Madeleine","forms":["Boulevard de la Madeleine"],"note":"The same night Debray buys a fine house on the boulevard here, with an income of 50,000 livres.","pos":"e"},
+    {"ch":107,"type":"place","at":[48.8567,2.3598],"name":"La Force","forms":["La Force"],"note":"The prison where Andrea is held, in the court of Saint-Bernard, called the Lions’ Den. Bertuccio visits him there.","pos":"nw"},
+    {"ch":109,"type":"place","at":[48.8557,2.3452],"name":"Palais de Justice","forms":["Palais"],"note":"The assizes open with the Benedetto affair. A crowd waits at the iron gates from seven in the morning.","pos":"e"},
+    {"ch":110,"type":"place","at":[48.8557,2.3452],"name":"Palais de Justice","forms":["Palais"],"note":"Benedetto tells the court that his father is Villefort. Villefort admits it and leaves the hall, and the case is put off to the next session.","pos":"e"},
+    {"ch":110,"type":"place","at":[48.8508,2.2725],"name":"Rue de la Fontaine","forms":["Rue de la Fontaine"],"note":"Benedetto says he was born at No. 28, in a room hung with red damask, and that his father buried him alive in the garden.","pos":"e","approx":true},
+    {"ch":111,"type":"route","path":[[48.8557,2.3452],[48.8562,2.3437],[48.8565,2.3425],[48.857,2.3415],[48.8562,2.3405],[48.8553,2.341]],"name":"Villefort leaves the Palais","note":"He staggers out, throwing off his robe, as far as the Rue Dauphine.","style":"foot"},
+    {"ch":111,"type":"route","path":[[48.8553,2.341],[48.8566,2.3391],[48.8582,2.3345],[48.8588,2.3297],[48.8612,2.3302],[48.8646,2.3288],[48.8675,2.3225],[48.8722,2.3165]],"name":"Villefort drives home","note":"He wakes his coachman and points towards the Faubourg Saint-Honoré, crying “Faster!”","style":"road"},
+    {"ch":111,"type":"place","at":[48.8553,2.341],"name":"Rue Dauphine","forms":["Rue Dauphine"],"note":"Villefort finds his carriage waiting here.","pos":"s"},
+    {"ch":111,"type":"place","at":[48.8722,2.3165],"name":"Faubourg Saint-Honoré","forms":["Faubourg Saint-Honoré"],"note":"Villefort finds his wife dead and his son dead beside her. In Noirtier’s room the Abbé Busoni reveals himself as Edmond Dantès. Villefort loses his reason and digs in the garden.","pos":"s","approx":true},
+    {"ch":111,"type":"place","at":[48.8705,2.304],"name":"Champs-Élysées","forms":["Champs-Élysées"],"note":"The count comes home and tells Maximilian they leave Paris tomorrow.","pos":"n","approx":true},
+    {"ch":112,"type":"place","at":[48.868,2.359],"name":"Rue Meslay","forms":["Rue Meslay"],"note":"The count calls for Maximilian and takes leave of Julie and Emmanuel, saying they will probably never see him again.","pos":"n","approx":true}
    ]},
   {"id":"x07","ch":31,"kind":"map","base":"m07",
    "labels": [
@@ -556,7 +663,14 @@
     {"ch":37,"type":"route","path":[[41.875,12.4815],[41.8705,12.4822],[41.8668,12.4835],[41.8662,12.49],[41.8658,12.4975],[41.8663,12.504],[41.8625,12.5082],[41.8588,12.5124],[41.85593,12.5158]],"name":"Along the Almo","note":"The bandits march Albert along the river to the catacombs.","style":"foot"},
     {"ch":37,"type":"route","path":[[41.9067,12.4813],[41.90575,12.48213],[41.90512,12.48045],[41.90456,12.47892],[41.90373,12.47927],[41.90244,12.47982],[41.90147,12.48023],[41.90055,12.48064],[41.89925,12.48114],[41.89822,12.48155],[41.89668,12.48221],[41.896,12.4828],[41.8945,12.484],[41.8937,12.4847],[41.893,12.485],[41.892,12.4865],[41.8912,12.4878],[41.8907,12.4886],[41.8902,12.4898],[41.89007,12.49068],[41.88867,12.49043],[41.88631,12.48968],[41.88526,12.48938],[41.884,12.4893],[41.8815,12.4925],[41.87943,12.49623],[41.87872,12.49722],[41.878,12.49819],[41.87717,12.49919],[41.87636,12.49991],[41.87528,12.50072],[41.87437,12.50122],[41.87347,12.5014],[41.87325,12.50158],[41.87284,12.50175],[41.87134,12.50198],[41.86977,12.50211],[41.86841,12.50249],[41.86695,12.50306],[41.86611,12.50445],[41.86521,12.50588],[41.86408,12.50717],[41.86294,12.50844],[41.86004,12.51172],[41.85895,12.51294],[41.85593,12.5158]],"name":"Drive to the catacombs","note":"The count and Franz drive down the Corso, across the Campo Vaccino and up the Strada San Gregorio, out through the gate of St. Sebastian and along the Appian Way. The last stretch, across the Campagna, is on foot.","style":"road"},
     {"ch":38,"type":"place","at":[41.8902,12.4924],"name":"Colosseum","forms":["Colosseum"],"note":"Franz tells Albert that the talk he overheard here was between the count and Vampa.","pos":"e"},
-    {"ch":40,"type":"place","at":[41.8975,12.4749],"name":"Teatro Valle","forms":["Valle"],"note":"Albert remembers seeing the Greek woman in the count’s box here as well as at the Argentina.","pos":"n"}
+    {"ch":40,"type":"place","at":[41.8975,12.4749],"name":"Teatro Valle","forms":["Valle"],"note":"Albert remembers seeing the Greek woman in the count’s box here as well as at the Argentina.","pos":"n"},
+    {"ch":85,"type":"place","at":[41.8975,12.4749],"name":"Teatro Valle","forms":["Valle"],"note":"The count gives Madame Danglars a few lines for its director, for Mademoiselle d’Armilly, who is going to Italy.","pos":"n"},
+    {"ch":114,"type":"place","at":[41.91155,12.47585],"name":"Porta del Popolo","forms":["Porta del Popolo"],"note":"Danglars’ post-chaise enters Rome by this gate.","pos":"w"},
+    {"ch":114,"type":"place","at":[41.9058,12.4808],"name":"Hôtel d’Espagne","forms":["Hôtel d’Espagne"],"note":"Old Pastrini’s hotel, where Danglars stays the night. Peppino watches its door from a bench.","pos":"w","approx":true},
+    {"ch":114,"type":"place","at":[41.8995,12.4675],"name":"Thomson & French","forms":["Via dei Banchi"],"note":"The bank in the Via dei Banchi, near St. Peter’s. Danglars draws five millions here on the count’s receipt, and a clerk tells Peppino the sum.","pos":"e","approx":true},
+    {"ch":114,"type":"place","at":[41.8645,12.5068],"name":"Appian Way","forms":["Appian Way"],"note":"After a long circle in the dark, Danglars’ carriage is brought onto the ancient road.","pos":"e"},
+    {"ch":114,"type":"place","at":[41.8535,12.5225],"name":"Caracalla’s circus","forms":["Caracalla’s circus"],"note":"A circular hollow in a valley left of the Appian Way. The bandits stop the carriage here.","pos":"s"},
+    {"ch":114,"type":"place","at":[41.85593,12.5158],"name":"Catacombs of St. Sebastian","forms":["catacombs of St. Sebastian"],"note":"Peppino leads Danglars down through a cleft in the rock to Vampa, and he is locked in the cell where Albert was held.","pos":"e"}
    ]},
   {"id":"x08","ch":33,"kind":"map","base":"m08",
    "labels": [
@@ -598,7 +712,9 @@
     {"ch":40,"type":"label","at":[42.33,11.86],"text":"Maremma","forms":["Maremma"],"size":"land"},
     {"ch":40,"type":"label","at":[41.42,12.98],"text":"Pontine Marshes","forms":["Pontine Marshes"],"size":"land"},
     {"ch":40,"type":"label","at":[41.4,12.1],"text":"Mediterranean","forms":["Mediterranean"],"size":"big"},
-    {"ch":63,"type":"place","at":[41.756,12.296],"name":"Ostia","forms":["Ostia"],"note":"The count says that, by Pliny’s account, slaves carried live fish from here to Rome on their heads.","pos":"w"}
+    {"ch":63,"type":"place","at":[41.756,12.296],"name":"Ostia","forms":["Ostia"],"note":"The count says that, by Pliny’s account, slaves carried live fish from here to Rome on their heads.","pos":"w"},
+    {"ch":114,"type":"place","at":[41.993,12.373],"name":"La Storta","forms":["La Storta"],"note":"Where Rome first comes into sight. Danglars only checks a paper in his pocket-book.","pos":"w"},
+    {"ch":114,"type":"route","path":[[41.9115,12.476],[41.9356,12.4669],[41.97,12.48],[42,12.5],[41.99,12.6],[41.92,12.64],[41.86,12.6],[41.84,12.55],[41.855,12.52]],"name":"Danglars carried off","note":"Out by the Ancona road; after dark the carriage turns in a wide circle past the broken aqueducts, skirts the ramparts and comes onto the Appian Way. The exact way is not given.","style":"road"}
    ]},
   {"id":"x09","ch":1,"kind":"timeline",
    "labels": [
@@ -684,7 +800,40 @@
     {"ch":78,"type":"event","date":"21 September 1838","when":"1838-09-21","text":"The end of Beauchamp’s three weeks: he is to retract the paragraph or fight."},
     {"ch":79,"type":"event","date":"29 August 1838","when":"1838-08-29","text":"At about noon Barrois drinks from Noirtier’s lemonade and dies. D’Avrigny shows Villefort that it was poisoned."},
     {"ch":80,"type":"event","date":"27 August 1838","when":"1838-08-27","text":"Noirtier tears up his first will and makes a second, leaving his whole fortune to Valentine on condition that she never leaves him."},
-    {"ch":80,"type":"event","date":"29 August 1838","when":"1838-08-29","text":"D’Avrigny denounces Valentine to her father as the poisoner. Villefort will not give her up, and the doctor says he will not come to the house again."}
+    {"ch":80,"type":"event","date":"29 August 1838","when":"1838-08-29","text":"D’Avrigny denounces Valentine to her father as the poisoner. Villefort will not give her up, and the doctor says he will not come to the house again."},
+    {"ch":84,"type":"event","date":"September 1838","when":"1838-09","text":"Three weeks after leaving, Beauchamp returns from Yanina with an attestation by four of its notable inhabitants that Colonel Fernand Mondego surrendered the castle for two million crowns. Albert burns it."},
+    {"ch":85,"type":"event","date":"September 1838","when":"1838-09","text":"Two days after Albert leaves for Normandy with the count, another paper prints that the French officer of Yanina now calls himself the Count of Morcerf."},
+    {"ch":86,"type":"event","date":"1247 of the Hegira (1831-32)","when":"1831","text":"At Constantinople the merchant El-Kobbir receives from the Count of Monte Cristo an emerald worth 800,000 francs as the ransom of Haydée, then eleven."},
+    {"ch":86,"type":"event","date":"September 1838","when":"1838-09","text":"The same day the House of Peers orders an inquiry. That evening Haydée testifies before its committee, which finds the Count of Morcerf guilty of felony and treason."},
+    {"ch":88,"type":"event","date":"17 April 1837","when":"1837-04-17","text":"The tenor Gilbert Duprez first sings at the Paris Opera, as Arnold in Rossini’s William Tell.","history":true},
+    {"ch":90,"type":"event","date":"September 1838","when":"1838-09","text":"At eight in the morning, in the Bois de Vincennes, Albert apologises publicly to the count instead of fighting."},
+    {"ch":91,"type":"event","date":"September 1838","when":"1838-09","text":"Back from the Bois de Vincennes, Albert and Mercédès leave the house in the Rue du Helder, taking nothing. The count sends them the hundred and fifty louis he once buried at Marseilles."},
+    {"ch":92,"type":"event","date":"September 1838","when":"1838-09","text":"The same morning the Count of Morcerf challenges the count, who shows himself as Edmond Dantès. As his wife and son drive away, Morcerf shoots himself."},
+    {"ch":94,"type":"event","date":"September 1838","when":"1838-09","text":"At noon Valentine collapses from poison but lives, because Noirtier has accustomed her to brucine. That afternoon an Italian priest rents the house next to Villefort’s."},
+    {"ch":95,"type":"event","date":"1720","when":"1720","text":"John Law’s Mississippi scheme collapses, ruining the Parisians who bought into it.","history":true},
+    {"ch":95,"type":"event","date":"September 1838","when":"1838-09","text":"The same morning Danglars tells Eugénie he is near ruin. She agrees to sign the contract with Andrea Cavalcanti in three days."},
+    {"ch":96,"type":"event","date":"September 1838","when":"1838-09","text":"Three days later, at nine in the evening, the contract is being signed at Danglars’ when police come to arrest Andrea for the murder of Caderousse. He escapes."},
+    {"ch":97,"type":"event","date":"September 1838","when":"1838-09","text":"At midnight Eugénie, dressed as a man, leaves Paris with Louise d’Armilly by post-chaise."},
+    {"ch":98,"type":"event","date":"September 1838","when":"1838-09","text":"At seven the next morning Andrea is taken at Compiègne; that evening he is in the Conciergerie. The day after, Eugénie and Louise reach Brussels."},
+    {"ch":100,"type":"event","date":"September 1838","when":"1838-09","text":"Four days after Valentine’s collapse, the count comes to her bedside at night and tells her she is being poisoned."},
+    {"ch":101,"type":"event","date":"September 1838","when":"1838-09","text":"At half-past midnight Valentine sees her stepmother pour a new poison into her glass. The count gives her a pill and she falls asleep."},
+    {"ch":102,"type":"event","date":"September 1838","when":"1838-09","text":"At eight in the morning the nurse finds Valentine cold, and d’Avrigny declares her dead. The servants flee the house."},
+    {"ch":103,"type":"event","date":"September 1838","when":"1838-09","text":"Noirtier names the poisoner to Villefort alone. Villefort swears Maximilian and d’Avrigny to silence and promises revenge within three days."},
+    {"ch":104,"type":"event","date":"September 1838","when":"1838-09","text":"On the morning of the funeral the count takes five millions from Danglars in bonds, just before the receiver-general of the charities calls for the same sum."},
+    {"ch":105,"type":"event","date":"5 September 1838","when":"1838-09-05","text":"Valentine is buried at Père-Lachaise. The count stops Maximilian from shooting himself, makes himself known to the Morrels, and asks Maximilian to wait a month, ten years to the day since he saved his father."},
+    {"ch":106,"type":"event","date":"5 September 1838","when":"1838-09-05","text":"At ten at night Danglars leaves Paris by the barrier of Charenton, leaving a letter for his wife."},
+    {"ch":106,"type":"event","date":"6 September 1838","when":"1838-09-06","text":"Debray pays Madame Danglars her share of their gains and parts from her. Albert has enlisted in the Spahis."},
+    {"ch":106,"type":"event","date":"7 September 1838","when":"1838-09-07","text":"At about five in the afternoon Mercédès leaves Paris for Marseilles by diligence."},
+    {"ch":110,"type":"event","date":"27 September 1817","when":"1817-09-27","text":"Benedetto, by his own account, is born at Auteuil that night. His father buries him alive in the garden; a man who stabs the father digs him up and takes him to the foundling asylum."},
+    {"ch":110,"type":"event","date":"September 1838","when":"1838-09","text":"On a Monday the assizes open with the Benedetto affair. Benedetto names Villefort as his father, and Villefort admits it before the court."},
+    {"ch":111,"type":"event","date":"September 1838","when":"1838-09","text":"Villefort drives home from the assizes to find his wife and son dead. The count, at Noirtier’s as the Abbé Busoni, tells him he is Edmond Dantès. Villefort goes mad."},
+    {"ch":112,"type":"event","date":"September 1838","when":"1838-09","text":"The next night the count and Maximilian leave Paris by post-chaise, and by the count’s steamboat from Châlons reach Marseilles, where Albert sails for Algiers. The count visits Mercédès in old Dantès’ house."},
+    {"ch":113,"type":"event","date":"September 1838","when":"1838-09","text":"The count revisits the Château d’If and is given the abbé’s manuscript. He bids Maximilian come to Monte Cristo on 5 October, and leaves Marseilles by steamer for Italy."},
+    {"ch":114,"type":"event","date":"Autumn 1838","when":"1838-09","text":"That evening Danglars reaches Rome and draws five millions from Thomson & French. Leaving next afternoon by the Ancona road, he is carried off by Vampa’s men to the catacombs of St. Sebastian."},
+    {"ch":115,"type":"event","date":"Autumn 1838","when":"1838-09","text":"Next day Peppino charges Danglars 100,000 francs for a fowl, paid by a draft on Thomson & French."},
+    {"ch":116,"type":"event","date":"Autumn 1838","when":"1838-10","text":"In twelve days Danglars spends all but 50,000 francs on food. After five days of hunger he repents, and the count forgives him and has him set free. His hair has turned white."},
+    {"ch":117,"type":"event","date":"5 October 1838","when":"1838-10-05","text":"At six in the evening a yacht brings Maximilian to Monte Cristo. Before midnight he takes what the count gives him, and wakes to find Valentine alive."},
+    {"ch":117,"type":"event","date":"6 October 1838","when":"1838-10-06","text":"At daybreak Jacopo gives Maximilian and Valentine the count’s letter. The count and Haydée have sailed away."}
    ]},
   {"id":"x10","ch":4,"kind":"document",
    "labels": [
@@ -692,7 +841,8 @@
    ],
    "items": [
     {"ch":4,"type":"page","view":"As written","hand":"left","verbatim":true,"note":"Written with the left hand in a reversed script, folded and addressed “To the king’s attorney”, then crumpled and thrown into a corner of the arbour, where it is picked up again.","lines":["The honorable, the king’s attorney, is informed by a friend of the","throne and religion, that one Edmond Dantès, mate of the ship","Pharaon, arrived this morning from Smyrna, after having touched at","Naples and Porto-Ferrajo, has been intrusted by Murat with a letter for","the usurper, and by the usurper with a letter for the Bonapartist","committee in Paris. Proof of this crime will be found on arresting him,","for the letter will be found upon him, or at his father’s, or in his","cabin on board the Pharaon."]},
-    {"ch":6,"type":"page","view":"As read aloud","hand":"left","verbatim":true,"note":"The letter as the deputy reads it out in company; the king’s attorney being absent, his secretary had opened it.","lines":["The king’s attorney is informed by a friend to the throne and the","religious institutions of his country, that one named Edmond Dantès,","mate of the ship Pharaon, this day arrived from Smyrna, after having","touched at Naples and Porto-Ferrajo, has been the bearer of a letter","from Murat to the usurper, and again taken charge of another letter","from the usurper to the Bonapartist club in Paris. Ample corroboration","of this statement may be obtained by arresting the above-mentioned","Edmond Dantès, who either carries the letter for Paris about with him,","or has it at his father’s abode. Should it not be found in the","possession of father or son, then it will assuredly be discovered in","the cabin belonging to the said Dantès on board the Pharaon."]}
+    {"ch":6,"type":"page","view":"As read aloud","hand":"left","verbatim":true,"note":"The letter as the deputy reads it out in company; the king’s attorney being absent, his secretary had opened it.","lines":["The king’s attorney is informed by a friend to the throne and the","religious institutions of his country, that one named Edmond Dantès,","mate of the ship Pharaon, this day arrived from Smyrna, after having","touched at Naples and Porto-Ferrajo, has been the bearer of a letter","from Murat to the usurper, and again taken charge of another letter","from the usurper to the Bonapartist club in Paris. Ample corroboration","of this statement may be obtained by arresting the above-mentioned","Edmond Dantès, who either carries the letter for Paris about with him,","or has it at his father’s abode. Should it not be found in the","possession of father or son, then it will assuredly be discovered in","the cabin belonging to the said Dantès on board the Pharaon."]},
+    {"ch":89,"type":"page","view":"As kept by the count","hand":"faded","verbatim":true,"note":"The original, taken from the prisoner’s file and kept in a secret drawer. Its paper has lost its colour and the ink has turned a rusty hue. The count shows it to Mercédès.","lines":["The king’s attorney is informed by a friend to the throne and religion","that one Edmond Dantès, second in command on board the Pharaon, this","day arrived from Smyrna, after having touched at Naples and","Porto-Ferrajo, is the bearer of a letter from Murat to the usurper, and","of another letter from the usurper to the Bonapartist club in Paris.","Ample corroboration of this statement may be obtained by arresting the","above-mentioned Edmond Dantès, who either carries the letter for Paris","about with him, or has it at his father’s abode. Should it not be found","in possession of either father or son, then it will assuredly be","discovered in the cabin belonging to the said Dantès on board the","Pharaon."]}
    ]},
   {"id":"x11","ch":14,"kind":"document",
    "labels": [
@@ -731,7 +881,9 @@
     {"ch":17,"type":"place","xy":[244,380],"name":"No. 27","forms":[],"pos":"c","note":"The passage opens under a paving stone in the darkest corner. The old hearth and a hollow behind the bed hide his writings, tools and rope ladder. His window gives only on an inner court."},
     {"ch":17,"type":"route","path":[[384,276],[384,470]],"name":"The new level","style":"tunnel","note":"Driven from the passage to run beneath the gallery, so that a loosened flagstone gives way under the sentry. They mean to leave by a gallery window and climb down the outer wall on the rope ladder."},
     {"ch":17,"type":"label","xy":[500,553],"text":"outer wall","forms":[],"size":"land"},
-    {"ch":20,"type":"route","path":[[200,340],[120,340],[60,300],[60,470],[74,596]],"name":"Carried out in the sack","style":"foot","note":"Up the stairs into the night air, twenty paces, fifty more to a door, a few steps higher, and then the throw from the rocks into the sea."}
+    {"ch":20,"type":"route","path":[[200,340],[120,340],[60,300],[60,470],[74,596]],"name":"Carried out in the sack","style":"foot","note":"Up the stairs into the night air, twenty paces, fifty more to a door, a few steps higher, and then the throw from the rocks into the sea."},
+    {"ch":113,"type":"place","xy":[686,400],"name":"No. 34","forms":[],"pos":"c","note":"Empty now. New stones behind where the bed stood mark the breach. The count finds the marks of his shoulders and blood, the figures of his reckonings, and the prayer he wrote on the wall."},
+    {"ch":113,"type":"place","xy":[244,380],"name":"No. 27","forms":[],"pos":"c","note":"The abbé’s meridian is still on the wall, the remains of his bed beside it, the opening unclosed. Under the floor the concierge found a rope-ladder, tools and the manuscript."}
    ]},
   {"id":"x13","ch":18,"kind":"document",
    "labels": [
@@ -869,7 +1021,10 @@
     {"ch":41,"type":"place","xy":[500,395],"name":"The main house","forms":[],"note":"The Count of Morcerf’s apartments: an antechamber with the family arms over the door, and a salon with his portrait in a general’s uniform. Here the count meets him and the countess.","pos":"c"},
     {"ch":68,"type":"place","xy":[500,76],"name":"Carriage gate","forms":[],"note":"Back from Tréport, Mercédès and Albert drive in through the gateway of No. 27 in a travelling-carriage and stop in the yard.","pos":"s"},
     {"ch":70,"type":"place","xy":[500,395],"name":"The main house","forms":[],"note":"The summer ball: waltzes and galops in the ground-floor rooms behind Venetian blinds. Mercédès sees the count come in, in a looking-glass opposite the door, and later has the blinds thrown open.","pos":"c"},
-    {"ch":70,"type":"place","xy":[500,530],"name":"The garden","forms":[],"note":"Great trees, coloured lanterns and supper laid under a long tent on the lawn. Mercédès takes the count’s arm and leads the way down the steps, lined with rhododendrons and camellias.","pos":"c"}
+    {"ch":70,"type":"place","xy":[500,530],"name":"The garden","forms":[],"note":"Great trees, coloured lanterns and supper laid under a long tent on the lawn. Mercédès takes the count’s arm and leads the way down the steps, lined with rhododendrons and camellias.","pos":"c"},
+    {"ch":91,"type":"place","xy":[912,230],"name":"Pavilion","forms":[],"note":"Albert leaves his rooms in order, the keys in the cupboards and an inventory on the table, and takes only his mother’s portrait.","pos":"c"},
+    {"ch":91,"type":"place","xy":[500,395],"name":"The main house","forms":[],"note":"Mercédès leaves her jewels, linen and money arranged in the drawers and collects the keys. She and Albert go downstairs together to a waiting carriage.","pos":"c"},
+    {"ch":92,"type":"place","xy":[500,395],"name":"The main house","forms":[],"note":"From a glass door Morcerf overhears his wife; from a window over the court he watches Albert come home. Back from the count’s, he hides in an alcove as they leave. As their hackney-coach passes the gateway a shot breaks a window-pane.","pos":"c"}
    ]},
   {"id":"x22","ch":23,"kind":"plan","w":1000,"h":560,
    "labels": [
@@ -935,7 +1090,8 @@
     {"ch":67,"type":"place","xy":[770,330],"name":"Plane-tree","forms":["plane-tree"],"note":"Villefort digs in the thicket by lantern, then again at dawn over more than twenty feet square. The chest is gone.","pos":"s","approx":true},
     {"ch":67,"type":"place","xy":[720,318],"name":"Laburnum","forms":["laburnum"],"note":"He was leaning on it, filling in the grave, when he was stabbed. It helps him find the spot again.","pos":"w","approx":true},
     {"ch":67,"type":"place","xy":[800,352],"name":"Rockery","forms":["artificial rockery"],"note":"An artificial rockery meant as a resting-place. As he fell, his hand touched its cold stone.","pos":"e","approx":true},
-    {"ch":67,"type":"place","xy":[930,200],"name":"Little gate","forms":[],"note":"By daylight Villefort searches the path to this gate, in case the chest was thrown aside. He finds nothing.","pos":"w","approx":true}
+    {"ch":67,"type":"place","xy":[930,200],"name":"Little gate","forms":[],"note":"By daylight Villefort searches the path to this gate, in case the chest was thrown aside. He finds nothing.","pos":"w","approx":true},
+    {"ch":110,"type":"place","xy":[165,250],"name":"The house","forms":[],"note":"Benedetto tells the court he was born here, in a room hung with red damask."}
    ]},
   {"id":"x24","ch":42,"kind":"document",
    "labels": [
@@ -1013,7 +1169,15 @@
     {"ch":73,"type":"route","path":[[330,500],[330,428],[420,428],[410,335],[470,280],[500,245]],"name":"Maximilian’s way in","note":"Over the wall from the clover-field, a short way along under it, into the clump of trees, then across the flower-garden to the steps.","style":"foot"},
     {"ch":73,"type":"route","path":[[600,240],[560,330],[440,420],[345,428],[345,500]],"name":"Maximilian’s way out","note":"From Noirtier’s room by a dark passage to a little door on the garden, then back over the wall by his ladder.","style":"foot"},
     {"ch":78,"type":"place","xy":[200,440],"name":"Iron gate","forms":[],"note":"Valentine slips out by a small door at the end of the gallery and tells Maximilian through the planks that her grandfather has saved them: the marriage to Franz is off.","pos":"e"},
-    {"ch":79,"type":"place","xy":[500,195],"name":"The house","forms":[],"note":"Maximilian is let in to Noirtier’s study by a private entrance and leaves by a back staircase. Barrois drinks from his master’s lemonade, falls in a fit at Noirtier’s feet and dies within the hour.","pos":"c"}
+    {"ch":79,"type":"place","xy":[500,195],"name":"The house","forms":[],"note":"Maximilian is let in to Noirtier’s study by a private entrance and leaves by a back staircase. Barrois drinks from his master’s lemonade, falls in a fit at Noirtier’s feet and dies within the hour.","pos":"c"},
+    {"ch":93,"type":"place","xy":[500,195],"name":"The house","forms":[],"note":"Valentine’s room is on a level with Madame de Villefort’s, with Edward’s between them. A little staircase leads from both down to Noirtier’s; Valentine falls on it, three steps from the bottom.","pos":"c"},
+    {"ch":94,"type":"shape","shape":"rect","pts":[[700,150],[880,240]],"style":"room"},
+    {"ch":94,"type":"place","xy":[790,195],"name":"House next door","forms":[],"note":"An Italian priest, Signor Giacomo Busoni, rents it the same day, paying six months in advance. Its foundations are then reported unsafe, and that night workmen repair its lower part.","pos":"c","approx":true},
+    {"ch":100,"type":"place","xy":[790,195],"name":"House next door","forms":[],"note":"The count has rented it. A door in the recess by the chimney-piece of Valentine’s library leads into it, and he has watched her from behind it for four nights.","pos":"c","approx":true},
+    {"ch":103,"type":"place","xy":[790,195],"name":"House next door","forms":[],"note":"The doctor of the dead fetches the Italian abbé who lives here to watch by Valentine. He bolts both doors of her room and stays with Noirtier."},
+    {"ch":108,"type":"place","xy":[200,440],"name":"Iron gate","forms":[],"note":"Villefort walks the avenue of rose-trees to the boarded gate and back, striking the dying branches with his cane."},
+    {"ch":108,"type":"place","xy":[640,320],"name":"Linden-trees","forms":["linden-trees"],"note":"Madame de Villefort sits reading under them and plays ball with Edward, while Noirtier glares at her from his open window."},
+    {"ch":108,"type":"place","xy":[500,195],"name":"The house","forms":[],"note":"Before leaving for the assizes Villefort confronts his wife in her room. If she is alive when he returns, he says, she will sleep in the Conciergerie."}
    ]},
   {"id":"x30","ch":55,"kind":"document",
    "labels": [
@@ -1160,10 +1324,12 @@
    ]},
   {"id":"x45","ch":78,"kind":"document",
    "labels": [
-    {"ch":78,"title":"We hear from Yanina","desc":"A paragraph in L’Impartial, the paper Beauchamp edits, printed among its miscellaneous news."}
+    {"ch":78,"title":"We hear from Yanina","desc":"A paragraph in L’Impartial, the paper Beauchamp edits, printed among its miscellaneous news."},
+    {"ch":85,"title":"We hear from Yanina","desc":"Two paragraphs: the first in L’Impartial, the paper Beauchamp edits; the second, three weeks later, in another paper."}
    ],
    "items": [
-    {"ch":78,"type":"page","view":"The paragraph","hand":"print","verbatim":true,"note":"Danglars reads it with a malicious smile. Albert takes it as a slander on his father, whose Christian name is Fernand; Beauchamp points out that the paper nowhere names the Count of Morcerf.","lines":["We hear from Yanina.","","A correspondent at Yanina informs us of a fact of which until now we","had remained in ignorance. The castle which formed the protection of","the town was given up to the Turks by a French officer named Fernand,","in whom the grand vizier, Ali Tepelini, had reposed the greatest","confidence."]}
+    {"ch":78,"type":"page","view":"The paragraph","hand":"print","verbatim":true,"note":"Danglars reads it with a malicious smile. Albert takes it as a slander on his father, whose Christian name is Fernand; Beauchamp points out that the paper nowhere names the Count of Morcerf.","lines":["We hear from Yanina.","","A correspondent at Yanina informs us of a fact of which until now we","had remained in ignorance. The castle which formed the protection of","the town was given up to the Turks by a French officer named Fernand,","in whom the grand vizier, Ali Tepelini, had reposed the greatest","confidence."]},
+    {"ch":85,"type":"page","view":"The second paragraph","hand":"print","verbatim":true,"note":"Printed in another paper two days after Albert left for Normandy. Beauchamp sends it to him there by Albert’s valet.","lines":["The French officer in the service of Ali Pasha of Yanina alluded to","three weeks since in l’Impartial, who not only surrendered the castle","of Yanina, but sold his benefactor to the Turks, styled himself truly","at that time Fernand, as our esteemed contemporary states; but he has","since added to his Christian name a title of nobility and a family","name. He now calls himself the Count of Morcerf, and ranks among the","peers."]}
    ]},
   {"id":"x46","ch":78,"kind":"document",
    "labels": [
@@ -1171,5 +1337,156 @@
    ],
    "items": [
     {"ch":78,"type":"page","view":"The letter","hand":"script","verbatim":true,"note":"It ends the marriage between Valentine and Franz. Villefort had always believed General de Quesnel was assassinated, not killed fairly in a duel: his father had never told him.","lines":["After all the disclosures which were made this morning, M. Noirtier de","Villefort must see the utter impossibility of any alliance being formed","between his family and that of M. Franz d’Épinay. M. d’Épinay must say","that he is shocked and astonished that M. de Villefort, who appeared to","be aware of all the circumstances detailed this morning, should not","have anticipated him in this announcement."]}
+   ]},
+  {"id":"x47","ch":81,"kind":"document",
+   "labels": [
+    {"ch":81,"title":"Caderousse’s papers","desc":"Notes written or signed by Caderousse."}
+   ],
+   "items": [
+    {"ch":81,"type":"page","view":"The summons","hand":"script","verbatim":true,"note":"Left, already sealed, with the porter at the Hôtel des Princes, in place of the two hundred francs Caderousse refused. Andrea reads it by his carriage-lamp and burns it.","lines":["You know where I live; I expect you tomorrow morning at nine","o’clock."]},
+    {"ch":82,"type":"page","view":"The note to Danglars","hand":"script","verbatim":true,"note":"Written and signed by Caderousse at the dictation of the Abbé Busoni, who keeps it.","lines":["Sir, - The man whom you are receiving at your house, and to whom you","intend to marry your daughter, is a felon who escaped with me from","confinement at Toulon. He was No. 59, and I No. 58. He was called","Benedetto, but he is ignorant of his real name, having never known his","parents.","","To monsieur the Baron Danglars, banker, Rue de la","Chaussée d’Antin."]},
+    {"ch":83,"type":"page","view":"The deposition","hand":"script","verbatim":true,"note":"Written by the abbé at the dying man’s bedside and signed by Caderousse with his last strength.","lines":["I die, murdered by the Corsican Benedetto, my comrade in the galleys","at Toulon, No. 59."]}
+   ]},
+  {"id":"x48","ch":82,"kind":"document",
+   "labels": [
+    {"ch":82,"title":"The warning","desc":"An unsigned letter brought to the count at Auteuil, marked important and urgent."}
+   ],
+   "items": [
+    {"ch":82,"type":"page","view":"As delivered","hand":"script","verbatim":true,"note":"Baptistin brings it, covered in dust, on a silver waiter. The count first takes it for a trick, then decides to keep watch himself.","lines":["M. de Monte Cristo is apprised that this night a man will enter his","house in the Champs-Élysées with the intention of carrying off some","papers supposed to be in the secretaire in the dressing-room. The","count’s well-known courage will render unnecessary the aid of the","police, whose interference might seriously affect him who sends this","advice. The count, by any opening from the bedroom, or by concealing","himself in the dressing-room, would be able to defend his property","himself. Many attendants or apparent precautions would prevent the","villain from the attempt, and M. de Monte Cristo would lose the","opportunity of discovering an enemy whom chance has revealed to him who","now sends this warning to the count, - a warning he might not be able to","send another time, if this first attempt should fail and another be","made."]}
+   ]},
+  {"id":"x49","ch":86,"kind":"document",
+   "labels": [
+    {"ch":86,"title":"Before the House of Peers","desc":"Papers read to the committee inquiring into the Count of Morcerf’s conduct at Yanina."}
+   ],
+   "items": [
+    {"ch":86,"type":"page","view":"The witness’s letter","hand":"script","verbatim":true,"note":"Brought to the president as the count begins his defence. Its writer is waiting in the lobby: Haydée, daughter of Ali Tepelini.","lines":["Mr. President, - I can furnish the committee of inquiry into the","conduct of the Lieutenant-General the Count of Morcerf in Epirus and in","Macedonia with important particulars.","","I was on the spot at the death of Ali Pasha. I was present during his","last moments. I know what is become of Vasiliki and Haydée. I am at the","command of the committee, and even claim the honor of being heard. I","shall be in the lobby when this note is delivered to you."]},
+    {"ch":86,"type":"page","view":"The record of sale","hand":"script","verbatim":true,"note":"Written in Arabic and read aloud by the House’s interpreter. It bears the sultan’s seal beside the merchant’s signature.","lines":["I, El-Kobbir, a slave-merchant, and purveyor of the harem of his","highness, acknowledge having received for transmission to the sublime","emperor, from the French lord, the Count of Monte Cristo, an emerald","valued at eight hundred thousand francs; as the ransom of a young","Christian slave of eleven years of age, named Haydée, the acknowledged","daughter of the late lord Ali Tepelini, pasha of Yanina, and of","Vasiliki, his favorite; she having been sold to me seven years","previously, with her mother, who had died on arriving at","Constantinople, by a French colonel in the service of the Vizier Ali","Tepelini, named Fernand Mondego. The above-mentioned purchase was made","on his highness’s account, whose mandate I had, for the sum of four","hundred thousand francs.","","Given at Constantinople, by authority of his highness, in the year","1247 of the Hegira.","","Signed, El-Kobbir.","","That this record should have all due authority, it shall bear the","imperial seal, which the vendor is bound to have affixed to it."]}
+   ]},
+  {"id":"x50","ch":90,"kind":"document",
+   "labels": [
+    {"ch":90,"title":"The count’s will","desc":"Lines the count adds to his will at dawn on the day of the duel."}
+   ],
+   "items": [
+    {"ch":90,"type":"page","view":"The bequest","hand":"script","verbatim":true,"note":"Written on pale blue paper under a codicil explaining his death. Haydée reads it and tears it in four; he copies it again, seals it with three seals and sends it to his solicitor.","lines":["I bequeath to Maximilian Morrel, captain of Spahis, - and son of my","former patron, Pierre Morrel, shipowner at Marseilles, - the sum of","twenty millions, a part of which may be offered to his sister Julie and","brother-in-law Emmanuel, if he does not fear this increase of fortune","may mar their happiness. These twenty millions are concealed in my","grotto at Monte Cristo, of which Bertuccio knows the secret. If his","heart is free, and he will marry Haydée, the daughter of Ali Pasha of","Yanina, whom I have brought up with the love of a father, and who has","shown the love and tenderness of a daughter for me, he will thus","accomplish my last wish. This will has already constituted Haydée","heiress of the rest of my fortune, consisting of lands, funds in","England, Austria, and Holland, furniture in my different palaces and","houses, and which without the twenty millions and the legacies to my","servants, may still amount to sixty millions."]}
+   ]},
+  {"id":"x51","ch":81,"kind":"plan","w":1000,"h":640,
+   "labels": [
+    {"ch":81,"title":"The count’s house in the Champs-Élysées","desc":"The property as Andrea draws it for Caderousse, with the first floor of the house. Not to scale; positions are guesses."}
+   ],
+   "items": [
+    {"ch":81,"type":"shape","shape":"rect","pts":[[0,0],[1000,56]],"style":"path"},
+    {"ch":81,"type":"shape","shape":"rect","pts":[[40,70],[960,610]],"style":"ground"},
+    {"ch":81,"type":"shape","shape":"line","pts":[[40,70],[470,70]],"style":"wall"},
+    {"ch":81,"type":"shape","shape":"line","pts":[[530,70],[960,70]],"style":"wall"},
+    {"ch":81,"type":"shape","shape":"line","pts":[[40,70],[40,610],[960,610],[960,70]],"style":"wall"},
+    {"ch":81,"type":"shape","shape":"rect","pts":[[340,70],[465,130]],"style":"room"},
+    {"ch":81,"type":"shape","shape":"rect","pts":[[535,70],[660,130]],"style":"room"},
+    {"ch":81,"type":"shape","shape":"rect","pts":[[840,140],[960,290]],"style":"room"},
+    {"ch":81,"type":"shape","shape":"rect","pts":[[200,340],[280,400]],"style":"room"},
+    {"ch":81,"type":"shape","shape":"rect","pts":[[280,300],[400,400]],"style":"room"},
+    {"ch":81,"type":"shape","shape":"rect","pts":[[400,300],[470,400]],"style":"room"},
+    {"ch":81,"type":"shape","shape":"rect","pts":[[470,300],[570,400]],"style":"room"},
+    {"ch":81,"type":"shape","shape":"rect","pts":[[570,300],[670,400]],"style":"room"},
+    {"ch":81,"type":"shape","shape":"rect","pts":[[670,300],[770,400]],"style":"room"},
+    {"ch":81,"type":"shape","shape":"line","pts":[[200,355],[200,375]],"style":"window"},
+    {"ch":81,"type":"shape","shape":"line","pts":[[230,400],[250,400]],"style":"window"},
+    {"ch":81,"type":"shape","shape":"line","pts":[[280,312],[280,330]],"style":"window"},
+    {"ch":81,"type":"shape","shape":"rect","pts":[[252,346],[274,362]],"style":"furniture"},
+    {"ch":81,"type":"shape","shape":"rect","pts":[[300,180],[316,196]],"style":"furniture"},
+    {"ch":81,"type":"shape","shape":"rect","pts":[[684,180],[700,196]],"style":"furniture"},
+    {"ch":81,"type":"shape","shape":"rect","pts":[[300,250],[316,266]],"style":"furniture"},
+    {"ch":81,"type":"shape","shape":"rect","pts":[[684,250],[700,266]],"style":"furniture"},
+    {"ch":81,"type":"label","xy":[500,30],"text":"Champs-Élysées","forms":["Champs-Élysées"]},
+    {"ch":81,"type":"place","xy":[500,70],"name":"Gate","forms":[],"pos":"s"},
+    {"ch":81,"type":"place","xy":[402,100],"name":"Stable","forms":[],"pos":"c"},
+    {"ch":81,"type":"place","xy":[597,100],"name":"Stable","forms":[],"pos":"c"},
+    {"ch":81,"type":"place","xy":[500,215],"name":"The court","forms":[],"note":"Orange-trees in pots, turf and clumps of flowers.","pos":"c"},
+    {"ch":81,"type":"place","xy":[900,215],"name":"Coach-house","forms":[],"note":"On the right-hand side, where the ladders are kept. Over it are the servants’ rooms, with bells to the different apartments.","pos":"c"},
+    {"ch":81,"type":"place","xy":[520,300],"name":"The house","forms":[],"note":"Ground floor: dining-room, two drawing-rooms, billiard-room, a staircase in the hall and a little back staircase. The windows are very large, and the shutters of the first floor are never closed. The first floor is drawn here.","pos":"n"},
+    {"ch":81,"type":"place","xy":[240,400],"name":"Dressing-room","forms":[],"note":"A small square added to the bedroom, with two windows. The mahogany secretaire stands here, its key always in the lock.","pos":"s"},
+    {"ch":81,"type":"place","xy":[340,350],"name":"Bedroom","forms":[],"pos":"c"},
+    {"ch":81,"type":"place","xy":[435,350],"name":"Anteroom","forms":[],"pos":"c"},
+    {"ch":81,"type":"place","xy":[520,350],"name":"Drawing-room","forms":[],"pos":"c"},
+    {"ch":81,"type":"place","xy":[620,350],"name":"Library","forms":[],"pos":"c"},
+    {"ch":81,"type":"place","xy":[720,350],"name":"Study","forms":[],"pos":"c"},
+    {"ch":81,"type":"place","xy":[500,520],"name":"The garden","forms":[],"note":"The walls round the property are no more than eight or ten feet high.","pos":"c"},
+    {"ch":82,"type":"shape","shape":"rect","pts":[[680,76],[740,116]],"style":"room"},
+    {"ch":82,"type":"place","xy":[710,96],"name":"Lodge","forms":[],"note":"The porter’s lodge, about forty paces from the house. Its one feeble light goes out long before midnight.","pos":"c"},
+    {"ch":82,"type":"place","xy":[40,470],"name":"Side-gate","forms":[],"note":"The count and Ali slip in here unseen at twilight and go up by the servants’ staircase, to which he has the key.","pos":"e"},
+    {"ch":82,"type":"place","xy":[340,350],"name":"Bedroom","forms":[],"note":"The count and Ali wait here in the dark, armed, from half-past nine, watching the dressing-room through a sliding panel. From a window they see a second man keeping watch in the street.","pos":"c"},
+    {"ch":82,"type":"place","xy":[240,400],"name":"Dressing-room","forms":[],"note":"Caderousse cuts out a pane with a diamond, opens the window, bolts both doors and sets to work on the secretaire. The count comes in on him dressed as the Abbé Busoni.","pos":"s"},
+    {"ch":82,"type":"route","path":[[215,405],[170,470],[110,540],[52,598]],"name":"Caderousse’s way out","note":"Down his ladder, to the end of the garden, and over the wall at another place.","style":"foot"},
+    {"ch":82,"type":"place","xy":[40,610],"name":"Angle of the wall","forms":[],"note":"Caderousse climbs over here. The watcher, waiting in the angle of the wall, stabs him three times as he reaches the ground.","pos":"ne"},
+    {"ch":89,"type":"place","xy":[720,350],"name":"Study","forms":[],"note":"The count is trying his pistols at an iron plate when Mercédès, veiled, comes in and begs for her son’s life.","pos":"c"},
+    {"ch":90,"type":"place","xy":[720,350],"name":"Study","forms":[],"note":"At dawn the count adds to his will here. Haydée, who has fallen asleep in a chair by the drawing-room door, reads it and tears it up; he writes it again.","pos":"c"},
+    {"ch":92,"type":"place","xy":[720,350],"name":"Study","forms":[],"note":"The count writes his letter to Albert here and sends Bertuccio with it.","pos":"c"},
+    {"ch":92,"type":"place","xy":[520,350],"name":"Drawing-room","forms":[],"note":"Morcerf comes here to challenge the count. The count goes out, puts on a sailor’s jacket and hat, and comes back to show him who he is.","pos":"c"},
+    {"ch":94,"type":"place","xy":[720,350],"name":"Study","forms":[],"note":"At noon Maximilian rushes in, tells the count he loves Valentine, and begs him to save her. The count promises she will live.","pos":"c"}
+   ]},
+  {"id":"x52","ch":91,"kind":"document",
+   "labels": [
+    {"ch":91,"title":"The letter to Albert","desc":"The letter Bertuccio hands to Albert at the door, which Mercédès reads."}
+   ],
+   "items": [
+    {"ch":91,"type":"page","view":"The letter","hand":"script","verbatim":true,"note":"Written in the count’s study as soon as Bertuccio reports that mother and son are leaving. Mercédès accepts the money as a dowry to take to a convent.","lines":["Albert, - While showing you that I have discovered your plans, I hope","also to convince you of my delicacy. You are free, you leave the","count’s house, and you take your mother to your home; but reflect,","Albert, you owe her more than your poor noble heart can pay her. Keep","the struggle for yourself, bear all the suffering, but spare her the","trial of poverty which must accompany your first efforts; for she","deserves not even the shadow of the misfortune which has this day","fallen on her, and Providence is not willing that the innocent should","suffer for the guilty. I know you are going to leave the Rue du Helder","without taking anything with you. Do not seek to know how I discovered","it; I know it - that is sufficient.","","Now, listen, Albert. Twenty-four years ago I returned, proud and","joyful, to my country. I had a betrothed, Albert, a lovely girl whom I","adored, and I was bringing to my betrothed a hundred and fifty louis,","painfully amassed by ceaseless toil. This money was for her; I destined","it for her, and, knowing the treachery of the sea I buried our treasure","in the little garden of the house my father lived in at Marseilles, on","the Allées de Meilhan. Your mother, Albert, knows that poor house well.","A short time since I passed through Marseilles, and went to see the old","place, which revived so many painful recollections; and in the evening","I took a spade and dug in the corner of the garden where I had","concealed my treasure. The iron box was there - no one had touched","it - under a beautiful fig-tree my father had planted the day I was born,","which overshadowed the spot. Well, Albert, this money, which was","formerly designed to promote the comfort and tranquillity of the woman","I adored, may now, through strange and painful circumstances, be","devoted to the same purpose.","","Oh, feel for me, who could offer millions to that poor woman, but who","return her only the piece of black bread forgotten under my poor roof","since the day I was torn from her I loved. You are a generous man,","Albert, but perhaps you may be blinded by pride or resentment; if you","refuse me, if you ask another for what I have a right to offer you, I","will say it is ungenerous of you to refuse the life of your mother at","the hands of a man whose father was allowed by your father to die in","all the horrors of poverty and despair."]}
+   ]},
+  {"id":"x53","ch":97,"kind":"document",
+   "labels": [
+    {"ch":97,"title":"The passport","desc":"The printed passport Eugénie reads out before the flight from her father’s house."}
+   ],
+   "items": [
+    {"ch":97,"type":"page","view":"As issued","hand":"print","verbatim":true,"note":"A man’s passport, procured by the count two days after he was asked for letters to the directors of the theatres at Rome and Naples.","lines":["M. Léon d’Armilly, twenty years of age; profession, artist; hair","black, eyes black;"]},
+    {"ch":97,"type":"page","view":"As altered","hand":"script","verbatim":true,"note":"The last words are added by hand, so that the two friends can travel together as brother and sister.","lines":["M. Léon d’Armilly, twenty years of age; profession, artist; hair","black, eyes black; travelling with his sister."]}
+   ]},
+  {"id":"x54","ch":98,"kind":"document",
+   "labels": [
+    {"ch":98,"title":"The note at the inn","desc":"What Andrea leaves on the table of his room at the Bell and Bottle, Compiègne."}
+   ],
+   "items": [
+    {"ch":98,"type":"page","view":"The note","hand":"script","verbatim":true,"note":"Written when he sees the gendarmes in the court, and left with the pin from his cravat, the door ajar, before he climbs the chimney. The brigadier is not deceived.","lines":["I have no money to pay my bill, but I am not a dishonest man; I leave","behind me as a pledge this pin, worth ten times the amount. I shall be","excused for leaving at daybreak, for I was ashamed."]}
+   ]},
+  {"id":"x55","ch":104,"kind":"document",
+   "labels": [
+    {"ch":104,"title":"Danglars’ bonds","desc":"One of the five bonds the count takes from Danglars, and the receipt he leaves in their place."}
+   ],
+   "items": [
+    {"ch":104,"type":"page","view":"The bond","hand":"script","verbatim":true,"note":"Five of these, each for a million, payable to bearer at sight. The count reads one, then keeps all five.","lines":["To the Governor of the Bank. Please pay to my","order, from the fund deposited by me, the sum of","a million, and charge the same to my account.","","Baron Danglars."]},
+    {"ch":104,"type":"page","view":"The receipt","hand":"script","verbatim":true,"note":"Prepared beforehand and given in full for the six millions of his credit. Danglars shows it to M. de Boville.","lines":["Received of Baron Danglars the sum of five million","one hundred thousand francs, to be repaid on demand","by the house of Thomson & French of Rome."]}
+   ]},
+  {"id":"x56","ch":106,"kind":"document",
+   "labels": [
+    {"ch":106,"title":"Danglars’ letter to his wife","desc":"Left for Madame Danglars on the night he goes."}
+   ],
+   "items": [
+    {"ch":106,"type":"page","view":"The letter","hand":"script","verbatim":true,"note":"She brings it to Debray the next morning and has him read it.","lines":["Madame and most faithful wife.","","When you receive this, you will no longer have a husband. Oh, you","need not be alarmed, you will only have lost him as you have lost your","daughter; I mean that I shall be travelling on one of the thirty or","forty roads leading out of France. I owe you some explanations for my","conduct, and as you are a woman that can perfectly understand me, I","will give them. Listen, then. I received this morning five millions","which I paid away; almost directly afterwards another demand for the","same sum was presented to me; I put this creditor off till tomorrow and","I intend leaving today, to escape that tomorrow, which would be rather","too unpleasant for me to endure. You understand this, do you not, my","most precious wife? I say you understand this, because you are as","conversant with my affairs as I am; indeed, I think you understand them","better, since I am ignorant of what has become of a considerable","portion of my fortune, once very tolerable, while I am sure, madame,","that you know perfectly well. For women have infallible instincts; they","can even explain the marvellous by an algebraic calculation they have","invented; but I, who only understand my own figures, know nothing more","than that one day these figures deceived me. Have you admired the","rapidity of my fall? Have you been slightly dazzled at the sudden","fusion of my ingots? I confess I have seen nothing but the fire; let us","hope you have found some gold among the ashes. With this consoling","idea, I leave you, madame, and most prudent wife, without any","conscientious reproach for abandoning you; you have friends left, and","the ashes I have already mentioned, and above all the liberty I hasten","to restore to you. And here, madame, I must add another word of","explanation. So long as I hoped you were working for the good of our","house and for the fortune of our daughter, I philosophically closed my","eyes; but as you have transformed that house into a vast ruin I will","not be the foundation of another man’s fortune. You were rich when I","married you, but little respected. Excuse me for speaking so very","candidly, but as this is intended only for ourselves, I do not see why","I should weigh my words. I have augmented our fortune, and it has","continued to increase during the last fifteen years, till extraordinary","and unexpected catastrophes have suddenly overturned it, - without any","fault of mine, I can honestly declare. You, madame, have only sought to","increase your own, and I am convinced that you have succeeded. I leave","you, therefore, as I took you, - rich, but little respected. Adieu! I","also intend from this time to work on my own account. Accept my","acknowledgments for the example you have set me, and which I intend","following.","","Your very devoted husband,","","Baron Danglars."]}
+   ]},
+  {"id":"x57","ch":106,"kind":"document",
+   "labels": [
+    {"ch":106,"title":"Albert’s reckoning","desc":"What Albert writes down for his mother’s journey to Marseilles."}
+   ],
+   "items": [
+    {"ch":106,"type":"page","view":"The journey","hand":"script","verbatim":true,"note":"He rounds it up to 120 francs, and keeps eighty for himself.","lines":["Frs.","Coupé, thirty-five francs ⋯ 35.","From Châlons to Lyons you will go on by the steamboat ⋯ 6.","From Lyons to Avignon (still by steamboat) ⋯ 16.","From Avignon to Marseilles, seven francs ⋯ 7.","Expenses on the road, about fifty francs ⋯ 50.","Total ⋯ 114 frs."]}
+   ]},
+  {"id":"x58","ch":111,"kind":"document",
+   "labels": [
+    {"ch":111,"title":"The note on Edward’s breast","desc":"Found by Villefort when he takes up his son."}
+   ],
+   "items": [
+    {"ch":111,"type":"page","view":"The note","hand":"script","verbatim":true,"note":"Villefort knows his wife’s writing at once.","lines":["You know that I was a good mother, since it was for my son’s sake I","became criminal. A good mother cannot depart without her son."]}
+   ]},
+  {"id":"x59","ch":113,"kind":"document",
+   "labels": [
+    {"ch":113,"title":"Words in the dungeons","desc":"What the count reads on his return to the Château d’If."}
+   ],
+   "items": [
+    {"ch":113,"type":"page","view":"On the wall","hand":"faded","note":"White letters, still visible on the green wall of his old dungeon. In the end it was his only prayer.","lines":["Oh, God! preserve my memory!"]},
+    {"ch":113,"type":"page","view":"The epigraph","hand":"script","verbatim":true,"note":"At the head of the abbé’s great work on the kingdoms of Italy, written on strips of cloth. The concierge found it under the floor of the abbé’s cell.","lines":["Thou shalt tear out the dragons’ teeth, and shall trample the lions","under foot, saith the Lord."]}
+   ]},
+  {"id":"x60","ch":117,"kind":"document",
+   "labels": [
+    {"ch":117,"title":"The letter to Maximilian","desc":"Given to Maximilian by Jacopo at daybreak on the island."}
+   ],
+   "items": [
+    {"ch":117,"type":"page","view":"The letter","hand":"script","verbatim":true,"note":"Valentine learns from it, for the first time, what has become of her father and her brother.","lines":["My Dear Maximilian,","","There is a felucca for you at anchor. Jacopo will carry you to","Leghorn, where Monsieur Noirtier awaits his granddaughter, whom he","wishes to bless before you lead her to the altar. All that is in this","grotto, my friend, my house in the Champs-Élysées, and my château at","Tréport, are the marriage gifts bestowed by Edmond Dantès upon the son","of his old master, Morrel. Mademoiselle de Villefort will share them","with you; for I entreat her to give to the poor the immense fortune","reverting to her from her father, now a madman, and her brother who","died last September with his mother. Tell the angel who will watch over","your future destiny, Morrel, to pray sometimes for a man, who, like","Satan, thought himself for an instant equal to God, but who now","acknowledges with Christian humility that God alone possesses supreme","power and infinite wisdom. Perhaps those prayers may soften the remorse","he feels in his heart. As for you, Morrel, this is the secret of my","conduct towards you. There is neither happiness nor misery in the","world; there is only the comparison of one state with another, nothing","more. He who has felt the deepest grief is best able to experience","supreme happiness. We must have felt what it is to die, Morrel, that we","may appreciate the enjoyments of living.","","Live, then, and be happy, beloved children of my heart, and never","forget that until the day when God shall deign to reveal the future to","man, all human wisdom is summed up in these two words, - ‘Wait and","hope.’ - Your friend,","","Edmond Dantès, Count of Monte Cristo."]}
    ]}
 ]

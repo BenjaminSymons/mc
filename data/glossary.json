@@ -14,7 +14,8 @@
  ]},
  {"ch": 1, "term": "Château d’If", "say": "sha-TOH DEEF", "forms": ["Château d’If"], "notes": [
   {"ch": 1, "text": "Fortress on a small rock in the sea off Marseilles."},
-  {"ch": 8, "text": "Used as a prison for political prisoners."}
+  {"ch": 8, "text": "Used as a prison for political prisoners."},
+  {"ch": 113, "text": "Since the revolution of July it has held no prisoners; only a guard against smuggling lives there, and a concierge shows visitors round."}
  ]},
  {"ch": 1, "term": "Monte Cristo", "say": "MON-tay KREE-stoh", "forms": ["Monte Cristo"], "notes": [
   {"ch": 1, "text": "A small island. Edmond once proposed stopping there with Danglars to settle a quarrel."},
@@ -38,10 +39,14 @@
   {"ch": 2, "text": "French money. A franc is 20 sous; a louis is a gold coin worth 20 francs."},
   {"ch": 8, "text": "A crown is three francs, so Edmond’s offer of a hundred crowns to the jailer is 300 francs."},
   {"ch": 24, "text": "The crowns in the coffer are old papal gold coins, each worth about eighty francs of the narrator’s day."},
-  {"ch": 64, "text": "Andrea gives Caderousse ten gold louis, two hundred francs; Caderousse calls them napoleons, the same twenty-franc gold coin under the emperor’s name."}
+  {"ch": 64, "text": "Andrea gives Caderousse ten gold louis, two hundred francs; Caderousse calls them napoleons, the same twenty-franc gold coin under the emperor’s name."},
+  {"ch": 115, "text": "Peppino’s 5,000 louis for a fowl equals 100,000 francs, a louis being twenty francs. Danglars guesses a fowl in Rome is worth twelve sous."}
  ]},
  {"ch": 2, "term": "Allées de Meilhan", "say": "a-LAY duh may-YAHN", "forms": ["Allées de Meilhan"], "notes": [
-  {"ch": 2, "text": "Street in Marseilles where Old Dantès lives."}
+  {"ch": 2, "text": "Street in Marseilles where Old Dantès lives."},
+  {"ch": 91, "text": "The count’s letter places his father’s house and garden here, where he buried a hundred and fifty louis for his betrothed under a fig-tree."},
+  {"ch": 105, "text": "Julie keeps the purse given by the unknown of the Allées de Meilhan under a crystal globe in the drawing-room, as a relic."},
+  {"ch": 112, "text": "The small house of old Dantès still stands under the lime-trees of the avenue, now placed wholly at Mercédès’s disposal by the count."}
  ]},
  {"ch": 4, "term": "Bonapartist", "say": "", "forms": ["Bonapartist"], "notes": [
   {"ch": 4, "text": "A supporter of Napoleon. With the Bourbon king back on the throne, being thought one is dangerous; the king’s supporters are royalists."},
@@ -49,7 +54,8 @@
  ]},
  {"ch": 4, "term": "Procureur du roi", "say": "pro-kew-RUR dew RWAH", "forms": ["procureur"], "notes": [
   {"ch": 4, "text": "The crown prosecutor, called “the king’s attorney” in this translation. Danglars addresses his letter to him."},
-  {"ch": 6, "text": "Villefort is his deputy in Marseilles."}
+  {"ch": 6, "text": "Villefort is his deputy in Marseilles."},
+  {"ch": 103, "text": "Maximilian calls on Villefort to act as procureur rather than as a grieving father, and to seek the assassin."}
  ]},
  {"ch": 6, "term": "Girondin", "say": "zhee-rohn-DAN", "forms": ["Girondin"], "notes": [
   {"ch": 6, "text": "Member of a moderate republican faction in the French Revolution. Many were sent to the guillotine in the Terror."}
@@ -258,7 +264,9 @@
  ]},
  {"ch": 28, "term": "Thomson & French", "say": "", "forms": ["Thomson & French"], "notes": [
   {"ch": 28, "text": "A banking house of Rome, said to have lent Morrel & Son about 100,000 francs. The Englishman says he acts in its name."},
-  {"ch": 40, "text": "The count names them as his bankers in Rome. Maximilian says the house once did his family a great service and has always denied it, and asks the count’s help in finding out why."}
+  {"ch": 40, "text": "The count names them as his bankers in Rome. Maximilian says the house once did his family a great service and has always denied it, and asks the count’s help in finding out why."},
+  {"ch": 89, "text": "The count posed as a clerk of this house when he paid M. de Boville and took Danglars’s letter from the prison files."},
+  {"ch": 104, "text": "The count’s receipt is repayable by this Rome house; M. de Boville once had a 200,000-franc transaction with it."}
  ]},
  {"ch": 28, "term": "Rue de Nouailles", "say": "roo duh noo-AYE", "forms": ["Rue de Nouailles"], "notes": [
   {"ch": 28, "text": "Street in Marseilles where M. de Boville has his office, at No. 15."}
@@ -429,7 +437,8 @@
   {"ch": 37, "text": "Ancient underground burial galleries beside the Appian Way outside Rome, their walls cut into niches for the dead. Vampa’s band camps in a chamber there."}
  ]},
  {"ch": 37, "term": "Appian Way, Baths of Caracalla", "say": "AP-ee-an; ka-ra-KAL-la", "forms": ["Appian Way", "Baths of Caracalla"], "notes": [
-  {"ch": 37, "text": "The ancient Roman road south from the city, lined with tombs, and the ruined imperial baths near its start. The count’s carriage follows the road and stops short of the baths."}
+  {"ch": 37, "text": "The ancient Roman road south from the city, lined with tombs, and the ruined imperial baths near its start. The count’s carriage follows the road and stops short of the baths."},
+  {"ch": 114, "text": "Danglars knows the old road by its strange monuments and sees Caracalla’s circus in a valley on the left before the carriage stops."}
  ]},
  {"ch": 37, "term": "Columbarium", "say": "kol-um-BAIR-ee-um", "forms": ["columbarium"], "notes": [
   {"ch": 37, "text": "A Roman burial chamber with rows of niches for urns, like a dovecote. The name is used for the square chamber where the bandits sit round their chief."}
@@ -475,7 +484,8 @@
   {"ch": 69, "text": "Lord Wilmore says Grisier comes to his house every other day to fence with him."}
  ]},
  {"ch": 40, "term": "Spahis", "say": "spah-EE", "forms": ["Spahis"], "notes": [
-  {"ch": 40, "text": "French light cavalry raised in Algeria and officered by Frenchmen, in a uniform half French and half Oriental. Maximilian Morrel is a captain in them."}
+  {"ch": 40, "text": "French light cavalry raised in Algeria and officered by Frenchmen, in a uniform half French and half Oriental. Maximilian Morrel is a captain in them."},
+  {"ch": 106, "text": "A man called up for military service could pay another to serve in his place. Albert enlists in the Spahis as such a substitute for 2,000 francs."}
  ]},
  {"ch": 40, "term": "Chamber of Deputies, the Luxembourg", "say": "", "forms": ["Chamber of Deputies", "Luxembourg"], "notes": [
   {"ch": 40, "text": "The elected lower house of the French parliament; the upper house sat in the Luxembourg palace. Danglars is a deputy, and Beauchamp dreads reporting his speech."}
@@ -499,7 +509,8 @@
   {"ch": 41, "text": "French painters of the 1830s whose landscapes, Eastern scenes and watercolours fill Albert’s salon. The count names each one without looking at the signatures."}
  ]},
  {"ch": 41, "term": "Azure, gules, merlets", "say": "AZH-er, GYOOLZ, MER-lets", "forms": ["merlets", "gules", "blazon"], "notes": [
-  {"ch": 41, "text": "Heraldry. Azure is blue and gules red; merlets are small birds without feet. The Morcerf arms show seven gold merlets on blue, joined to the countess’s red shield with a silver tower."}
+  {"ch": 41, "text": "Heraldry. Azure is blue and gules red; merlets are small birds without feet. The Morcerf arms show seven gold merlets on blue, joined to the countess’s red shield with a silver tower."},
+  {"ch": 85, "text": "The count’s arms, flown on his sloop, are a gold mountain on a blue sea with a red cross at the top, which may allude to Calvary."}
  ]},
  {"ch": 41, "term": "Commandery of St. Stephen", "say": "kuh-MAHN-duh-ree", "forms": ["commandery", "St. Stephen"], "notes": [
   {"ch": 41, "text": "The Order of St. Stephen was a Tuscan order of knighthood; founding a commandery, an endowed estate of the order, could bring a title. The count says his title was made this way."}
@@ -564,10 +575,12 @@
   {"ch": 44, "text": "Leaders of the 1815 massacres in the south of France, after the Hundred Days, when bands around Nîmes murdered anyone suspected of Bonapartism."}
  ]},
  {"ch": 44, "term": "Waterloo, army of the Loire", "say": "", "forms": ["Waterloo", "army of the Loire"], "notes": [
-  {"ch": 44, "text": "After Napoleon’s defeat at Waterloo in June 1815, the remains of his army withdrew south of the river Loire, where it was disbanded."}
+  {"ch": 44, "text": "After Napoleon’s defeat at Waterloo in June 1815, the remains of his army withdrew south of the river Loire, where it was disbanded."},
+  {"ch": 92, "text": "The count accuses Fernand of deserting on the eve of the battle."}
  ]},
  {"ch": 44, "term": "Foundling asylum, Rue d’Enfer", "say": "roo dahn-FAIR", "forms": ["Rue d’Enfer"], "notes": [
-  {"ch": 44, "text": "The Paris hospital that took in abandoned babies stood at the top of the Rue d’Enfer. A bell at the door let a child be left without the giver being seen."}
+  {"ch": 44, "text": "The Paris hospital that took in abandoned babies stood at the top of the Rue d’Enfer. A bell at the door let a child be left without the giver being seen."},
+  {"ch": 110, "text": "Benedetto says he was registered at the foundling asylum as number 37 and claimed three months later."}
  ]},
  {"ch": 44, "term": "Baron’s coronet", "say": "", "forms": ["baron’s coronet"], "notes": [
   {"ch": 44, "text": "A small crown drawn above initials on linen or plate, showing the owner’s rank. Here it marks the linen round the buried child, above the letters H and N."},
@@ -577,7 +590,9 @@
   {"ch": 44, "text": "Mild French oaths, roughly ‘Good heavens!’, ‘By God!’ and ‘Upon my word’."}
  ]},
  {"ch": 45, "term": "Assizes", "say": "", "forms": ["assizes"], "notes": [
-  {"ch": 45, "text": "Criminal courts that sat at set times of year to try serious crimes before a jury."}
+  {"ch": 45, "text": "Criminal courts that sat at set times of year to try serious crimes before a jury."},
+  {"ch": 99, "text": "Madame Danglars asks for the trial to be put off to the next assizes, six months away; Villefort means it to be heard in the session that opens in five days."},
+  {"ch": 108, "text": "The first sitting of the assizes falls on a Monday; Villefort wants Benedetto’s case first on the list."}
  ]},
  {"ch": 45, "term": "Nubian", "say": "NEW-bee-an", "forms": ["Nubian"], "notes": [
   {"ch": 45, "text": "From Nubia, on the Nile south of Egypt. The text calls Ali a Nubian."}
@@ -654,7 +669,8 @@
   {"ch": 49, "text": "A water pipe: the smoke is drawn through perfumed water before it reaches the mouthpiece."}
  ]},
  {"ch": 49, "term": "Romaic", "say": "roh-MAY-ik", "forms": ["Romaic"], "notes": [
-  {"ch": 49, "text": "Modern Greek, as distinct from the ancient language. The Romaic slave is Haydée’s Greek maid."}
+  {"ch": 49, "text": "Modern Greek, as distinct from the ancient language. The Romaic slave is Haydée’s Greek maid."},
+  {"ch": 87, "text": "Albert suspects the count used a few Romaic words to warn Haydée not to name his father while she told her story."}
  ]},
  {"ch": 49, "term": "Parian marble", "say": "PAIR-ee-an", "forms": ["Parian marble"], "notes": [
   {"ch": 49, "text": "Pure white marble from the Greek island of Paros, prized by ancient sculptors."}
@@ -690,7 +706,8 @@
   {"ch": 51, "text": "Lovers in a story told by the Roman poet Ovid, kept apart by their families, who whispered to each other through a crack in a wall."}
  ]},
  {"ch": 51, "term": "Faubourg Saint-Honoré", "say": "FOH-boor san-to-no-RAY", "forms": ["Faubourg Saint-Honoré"], "notes": [
-  {"ch": 51, "text": "A rich street of grand mansions in western Paris. Villefort’s house stands on it, with a large garden behind."}
+  {"ch": 51, "text": "A rich street of grand mansions in western Paris. Villefort’s house stands on it, with a large garden behind."},
+  {"ch": 93, "text": "Noirtier claims its air is bad for Valentine, as his reason for leaving Villefort’s house."}
  ]},
  {"ch": 51, "term": "Lucern", "say": "LOO-sern", "forms": ["lucern"], "notes": [
   {"ch": 51, "text": "Lucerne, now usually called alfalfa: a fodder crop. It is all that grows on the ground Maximilian rents."}
@@ -711,7 +728,8 @@
   {"ch": 52, "text": "King of Pontus in the first century BC, said to have taken small daily doses of poison to make himself immune. Edward knows the story from Cornelius Nepos, a Roman writer of short lives read in schools."}
  ]},
  {"ch": 52, "term": "Aqua Tofana", "say": "AH-kwah toh-FAH-nah", "forms": ["aqua Tofana"], "notes": [
-  {"ch": 52, "text": "A famous slow poison of seventeenth-century Italy, clear and tasteless, said to have been sold to wives who wished to be rid of their husbands."}
+  {"ch": 52, "text": "A famous slow poison of seventeenth-century Italy, clear and tasteless, said to have been sold to wives who wished to be rid of their husbands."},
+  {"ch": 101, "text": "The count reminds Valentine that at Perugia her stepmother questioned a man in a brown cloak about this poison."}
  ]},
  {"ch": 52, "term": "Perugia, Corpus Christi, Hôtel des Postes", "say": "peh-ROO-jah", "forms": ["Perugia", "Hôtel des Postes"], "notes": [
   {"ch": 52, "text": "Perugia is a hill town in central Italy, on the road from Bologna to Rome. Corpus Christi is a Catholic feast in early summer, with processions and flowers; the Hôtel des Postes was the posting inn where travellers changed horses."}
@@ -719,7 +737,10 @@
  {"ch": 52, "term": "Brucine and strychnine", "say": "BROO-seen, STRIK-neen", "forms": ["brucine", "false angostura", "strychnine", "strychnos colubrina"], "notes": [
   {"ch": 52, "text": "Bitter plant poisons from the same family of trees. Brucine comes from the bark called false angostura; strychnine causes convulsions and death."},
   {"ch": 73, "text": "Doctor d’Avrigny has been giving Noirtier brucine for three months to treat his paralysis, in doses safe for him but enough to kill another person."},
-  {"ch": 80, "text": "D’Avrigny has given Noirtier brucine as medicine for a year, so his body has grown used to it."}
+  {"ch": 80, "text": "D’Avrigny has given Noirtier brucine as medicine for a year, so his body has grown used to it."},
+  {"ch": 94, "text": "D’Avrigny realises that Noirtier has given Valentine his brucine mixture by degrees so that her body could resist a similar poison."},
+  {"ch": 101, "text": "The count finds that brucine is no longer used: the new dose is a narcotic dissolved in alcohol, against which Noirtier’s mixture gives no protection."},
+  {"ch": 102, "text": "Tasting the drink, d’Avrigny says the poison used this time is no longer brucine."}
  ]},
  {"ch": 52, "term": "Flamel, Fontana, Cabanis", "say": "flah-MEL, fon-TAH-nah, kah-bah-NEESS", "forms": ["Flamel", "Fontana", "Cabanis"], "notes": [
   {"ch": 52, "text": "Men of science Madame de Villefort wishes she could have been: Nicolas Flamel, a medieval Paris alchemist; Felice Fontana, an Italian naturalist who studied poisons; and Pierre Cabanis, a French physician."}
@@ -748,7 +769,8 @@
  {"ch": 53, "term": "Yanina", "say": "YAH-nee-nah", "forms": ["Yanina"], "notes": [
   {"ch": 53, "text": "Ioannina, in Epirus in north-western Greece, the capital of Ali Pasha of Tepelini, the Albanian ruler under the Turks."},
   {"ch": 77, "text": "Ali Tepelini’s capital, a castle and palace on a lake below the Pindus mountains, where Haydée lived as a small child."},
-  {"ch": 78, "text": "The paragraph in l’Impartial says the castle protecting the town was handed to the Turks by a French officer named Fernand. The count dates the fall of Yanina to 1822 or 1823."}
+  {"ch": 78, "text": "The paragraph in l’Impartial says the castle protecting the town was handed to the Turks by a French officer named Fernand. The count dates the fall of Yanina to 1822 or 1823."},
+  {"ch": 84, "text": "Beauchamp travels there and back in three weeks to find the truth about the paragraph."}
  ]},
  {"ch": 53, "term": "Cagliostro and Potemkin", "say": "kal-YOSS-troh, poh-TYOM-kin", "forms": ["Cagliostro", "Potemkin"], "notes": [
   {"ch": 53, "text": "Cagliostro was an 18th-century Italian adventurer who claimed occult knowledge. Potemkin was Catherine the Great’s favourite, famed for lavish display."}
@@ -817,7 +839,8 @@
   {"ch": 56, "text": "Italian for marquis and marchioness. The count greets the major as marquis."}
  ]},
  {"ch": 56, "term": "Rue de la Fontaine", "say": "roo duh lah fon-TEN", "forms": ["Rue de la Fontaine"], "notes": [
-  {"ch": 56, "text": "The street at Auteuil where the count’s country house stands, at No. 28."}
+  {"ch": 56, "text": "The street at Auteuil where the count’s country house stands, at No. 28."},
+  {"ch": 110, "text": "Benedetto tells the court he was born at No. 28, Rue de la Fontaine, Auteuil, in a room hung with red damask."}
  ]},
  {"ch": 56, "term": "Phaeton", "say": "FAY-tun", "forms": ["phaeton"], "notes": [
   {"ch": 56, "text": "A light, open four-wheeled carriage, driven by its owner. The count names the Paris tradesmen Andrea should use for clothes, horses and carriages."}
@@ -914,7 +937,8 @@
   {"ch": 63, "text": "Pliny was a Roman writer on natural history; Ostia was the port of ancient Rome. The count cites him on Romans who had fish carried alive to Rome to watch them change colour as they died."}
  ]},
  {"ch": 63, "term": "Marquise de Ganges, Desdemona", "say": "mar-KEEZ duh ZHAHNZH", "forms": ["Marquise de Ganges", "Abbé de Ganges", "Desdemona", "Othello"], "notes": [
-  {"ch": 63, "text": "Murder stories. The Marquise de Ganges was killed in 1667 by her husband’s brothers, one of them an abbé; Desdemona is smothered in her bed by Othello in Shakespeare’s play."}
+  {"ch": 63, "text": "Murder stories. The Marquise de Ganges was killed in 1667 by her husband’s brothers, one of them an abbé; Desdemona is smothered in her bed by Othello in Shakespeare’s play."},
+  {"ch": 95, "text": "In Shakespeare’s Othello, Brabantio is Desdemona’s father, who curses her for marrying against his will. Eugénie sings his curse after agreeing to her own marriage."}
  ]},
  {"ch": 63, "term": "Ugolino, Tasso, Francesca and Paolo", "say": "oo-go-LEE-no, TASS-o", "forms": ["Ugolino", "Tasso", "Francesca and Paolo"], "notes": [
   {"ch": 63, "text": "Famous sad places in Italy: the tower at Pisa where Count Ugolino starved, the cell at Ferrara where the poet Tasso was confined, and the room at Rimini linked to the doomed lovers in Dante."}
@@ -1049,7 +1073,8 @@
   {"ch": 70, "text": "Jacques-Louis David, painter of the Revolution, who designed the green-embroidered uniform still worn by members of the Institute."}
  ]},
  {"ch": 70, "term": "Chamber of Peers", "say": "", "forms": ["Chamber of Peers"], "notes": [
-  {"ch": 70, "text": "The upper house of the French parliament under the July Monarchy, its members appointed by the king; the lower house is the Chamber of Deputies."}
+  {"ch": 70, "text": "The upper house of the French parliament under the July Monarchy, its members appointed by the king; the lower house is the Chamber of Deputies."},
+  {"ch": 86, "text": "Also called the House of Peers. Its members can try one of their own: here it names a committee of twelve to examine the charges against Morcerf."}
  ]},
  {"ch": 70, "term": "Le Siècle", "say": "luh see-EK-luh", "forms": ["Siècle"], "notes": [
   {"ch": 70, "text": "A Paris daily newspaper of the liberal opposition, founded in 1836."}
@@ -1112,7 +1137,8 @@
   {"ch": 73, "text": "Correggio, an Italian painter of the 1500s, painted Mary Magdalen as a beautiful weeping penitent. Valentine’s tear-stained face is compared to it."}
  ]},
  {"ch": 74, "term": "Père-Lachaise", "say": "pair lah-SHEZ", "forms": ["Père-Lachaise"], "notes": [
-  {"ch": 74, "text": "The great cemetery in the east of Paris. Villefort has a family vault there, split into two rooms for the Villefort and Saint-Méran dead."}
+  {"ch": 74, "text": "The great cemetery in the east of Paris. Villefort has a family vault there, split into two rooms for the Villefort and Saint-Méran dead."},
+  {"ch": 105, "text": "Villefort bought a vault here, inscribed to the families of Saint-Méran and Villefort; the procession reaches it from the Faubourg Saint-Honoré by way of the Faubourg du Temple."}
  ]},
  {"ch": 74, "term": "Rue de la Pépinière, Place Beauveau", "say": "roo duh lah pay-pee-NYAIR, plass boh-VOH", "forms": ["Rue de la Pépinière", "Place Beauveau"], "notes": [
   {"ch": 74, "text": "Street and square near the Faubourg Saint-Honoré. The funeral carriages line the street; the notary Deschamps lives in the square."}
@@ -1214,7 +1240,8 @@
   {"ch": 79, "text": "Drawing blood from a vein, then the usual treatment for a fit of apoplexy."}
  ]},
  {"ch": 80, "term": "Locusta and Agrippina", "say": "loh-KUSS-tah, ag-rip-PIE-nah", "forms": ["Locusta", "Agrippina"], "notes": [
-  {"ch": 80, "text": "Poisoners of ancient Rome: Locusta supplied poisons, and the empress Agrippina was said to have used them to kill her husband Claudius."}
+  {"ch": 80, "text": "Poisoners of ancient Rome: Locusta supplied poisons, and the empress Agrippina was said to have used them to kill her husband Claudius."},
+  {"ch": 101, "text": "The chapter takes its title from the Roman poisoner."}
  ]},
  {"ch": 80, "term": "Brunhilda and Fredegund", "say": "broon-HIL-dah, FRED-eh-gund", "forms": ["Brunhilda", "Fredegund"], "notes": [
   {"ch": 80, "text": "Rival Frankish queens of the sixth century, famous for murders and feuds."}
@@ -1224,5 +1251,527 @@
  ]},
  {"ch": 80, "term": "Polonius", "say": "poh-LOH-nee-us", "forms": ["Polonius"], "notes": [
   {"ch": 80, "text": "Counsellor in Shakespeare’s Hamlet, killed by a blow meant for someone else."}
+ ]},
+ {"ch": 81, "term": "Codicil", "say": "KOD-i-sil", "forms": ["codicil"], "notes": [
+  {"ch": 81, "text": "A later addition to a will that changes or adds to it. Caderousse uses the word for fresh demands after a bargain is struck; Andrea says the count’s will has one acknowledging him."},
+  {"ch": 90, "text": "The count adds one to his will, made since he came to Paris, explaining that his death in the duel is his own choice."}
+ ]},
+ {"ch": 81, "term": "Livery", "say": "", "forms": ["livery"], "notes": [
+  {"ch": 81, "text": "The uniform a household’s servants wore. Andrea borrows his servant’s to go about unrecognised."}
+ ]},
+ {"ch": 81, "term": "Picpus, Faubourg Saint-Antoine, Rue Ménilmontant", "say": "peek-PU, foh-BOOR san-tahn-TWAHN, men-eel-mon-TAHN", "forms": ["Picpus", "Faubourg Saint-Antoine", "Rue Ménilmontant"], "notes": [
+  {"ch": 81, "text": "Working-class districts on the east side of Paris, far from the fashionable west. Andrea spends the night at an inn at Picpus and walks to Caderousse’s lodging in the Rue Ménilmontant."}
+ ]},
+ {"ch": 81, "term": "Table d’hôte, Café de Paris", "say": "tahbl DOHT", "forms": ["table d’hôte", "Café de Paris"], "notes": [
+  {"ch": 81, "text": "A table d’hôte is the shared set meal served to a hotel’s guests. The Café de Paris was a fashionable restaurant on the boulevards."}
+ ]},
+ {"ch": 81, "term": "Huret & Fichet", "say": "u-RAY ay fee-SHAY", "forms": ["Huret & Fichet"], "notes": [
+  {"ch": 81, "text": "Paris makers of locks and safes. Caderousse has fitted one of their locks to his door, improved by himself."}
+ ]},
+ {"ch": 81, "term": "Confiteor", "say": "kon-FIT-ay-or", "forms": ["Confiteor"], "notes": [
+  {"ch": 81, "text": "Latin for “I confess”, the first word of a prayer of confession in the Mass. Caderousse says it when the diamond proves real."}
+ ]},
+ {"ch": 81, "term": "Brussels", "say": "", "forms": ["Brussels"], "notes": [
+  {"ch": 81, "text": "Capital of Belgium, where French bankrupts often fled beyond the reach of their creditors. Andrea mocks Caderousse that he could retire there and live as a bankrupt."}
+ ]},
+ {"ch": 82, "term": "Fiesco", "say": "fee-ESS-ko", "forms": ["Fiesco"], "notes": [
+  {"ch": 82, "text": "Genoese conspirator of the 1540s and hero of a play by Schiller, who caught the Moor hired to kill him and turned him to his own use. The count hopes to gain the same advantage over his unknown enemy."}
+ ]},
+ {"ch": 82, "term": "Saint-Mandrier, Hyères", "say": "san-mahn-dree-AY, ee-AIR", "forms": ["Saint-Mandrier", "Hyères"], "notes": [
+  {"ch": 82, "text": "Saint-Mandrier is a peninsula across the harbour from Toulon where convicts worked; Hyères is a town on the coast east of Toulon. Caderousse and Benedetto escaped from the first and parted at the second."}
+ ]},
+ {"ch": 82, "term": "Place de Grève", "say": "plahss duh GREV", "forms": ["Grève"], "notes": [
+  {"ch": 82, "text": "The square before the Hôtel de Ville in Paris where public executions were held. The abbé warns Caderousse that his relapse will take him there."}
+ ]},
+ {"ch": 82, "term": "Nightingale", "say": "", "forms": ["nightingales"], "notes": [
+  {"ch": 82, "text": "Thieves’ name for a bunch of skeleton keys, from the noise they make grinding against a bolt."}
+ ]},
+ {"ch": 82, "term": "The Invalides", "say": "an-va-LEED", "forms": ["Invalides"], "notes": [
+  {"ch": 82, "text": "The Hôtel des Invalides, the great home for old soldiers in Paris. The count hears its clock strike as he waits."}
+ ]},
+ {"ch": 82, "term": "King Louis XVI", "say": "", "forms": ["King Louis XVI"], "notes": [
+  {"ch": 82, "text": "King of France, executed in 1793. The narrator says he was the last in France to wear a tunic of steel mail like the one the count wears."}
+ ]},
+ {"ch": 82, "term": "Diavolo", "say": "dee-AH-vo-lo", "forms": ["diavolo"], "notes": [
+  {"ch": 82, "text": "Italian for “devil”, used by the abbé as an oath “of my country”."}
+ ]},
+ {"ch": 83, "term": "Coat of mail", "say": "", "forms": ["coat of mail"], "notes": [
+  {"ch": 83, "text": "Armour of small interlinked steel rings worn under clothing. Caderousse’s knife broke against the one the count wore."}
+ ]},
+ {"ch": 83, "term": "Guillotine", "say": "gee-oh-TEEN (French), GIL-uh-teen (English)", "forms": ["guillotined"], "notes": [
+  {"ch": 83, "text": "The beheading machine used for executions in France since the Revolution. Caderousse wants the abbé’s promise that Benedetto will be guillotined."}
+ ]},
+ {"ch": 84, "term": "Morgue", "say": "MORG", "forms": ["morgue"], "notes": [
+  {"ch": 84, "text": "The Paris mortuary where unclaimed or unidentified bodies were laid out to be identified. Caderousse’s body is taken there."}
+ ]},
+ {"ch": 84, "term": "Parma", "say": "PAR-ma", "forms": ["Parma"], "notes": [
+  {"ch": 84, "text": "A city and duchy in northern Italy. M. Cavalcanti writes that he cannot leave it for the wedding."}
+ ]},
+ {"ch": 84, "term": "Delvino", "say": "del-VEE-no", "forms": ["Delvino"], "notes": [
+  {"ch": 84, "text": "A town in Epirus, on the road inland to Yanina. Beauchamp’s passport carries visas from Geneva, Milan, Venice, Trieste, Delvino and Yanina."}
+ ]},
+ {"ch": 84, "term": "Quarantine", "say": "", "forms": ["quarantine"], "notes": [
+  {"ch": 84, "text": "Travellers from the Ottoman lands were held in isolation for some days on their return, for fear of plague. Beauchamp spends four days in it."}
+ ]},
+ {"ch": 84, "term": "Lieutenant-général", "say": "lyuh-tuh-NAHN zhay-nay-RAL", "forms": ["Lieutenant-général"], "notes": [
+  {"ch": 84, "text": "The French army rank equal to a British lieutenant-general, above general of brigade. Beauchamp gives Morcerf his full title."}
+ ]},
+ {"ch": 84, "term": "Registry", "say": "", "forms": ["registry"], "notes": [
+  {"ch": 84, "text": "The court office where objects held as evidence are kept. Caderousse’s knife, lantern and keys are lodged there."}
+ ]},
+ {"ch": 85, "term": "Deo ignoto", "say": "DAY-oh ig-NOH-toh", "forms": ["ignoto"], "notes": [
+  {"ch": 85, "text": "Latin, “to the unknown god”, from an altar in Athens mentioned in the Acts of the Apostles. Albert means he will thank an unknown benefactor."}
+ ]},
+ {"ch": 85, "term": "Pilate washing his hands", "say": "PIE-lut", "forms": ["Pilate"], "notes": [
+  {"ch": 85, "text": "Pontius Pilate, the Roman governor who washed his hands to show he took no responsibility for the death of Jesus. The count uses it to disown Andrea’s papers."}
+ ]},
+ {"ch": 85, "term": "Valle Theatre, impresari", "say": "VAHL-leh; im-preh-SAH-ree", "forms": ["Valle", "impresari"], "notes": [
+  {"ch": 85, "text": "The Teatro Valle is an opera and theatre house in Rome. Impresari are the managers who hire singers for an opera season."}
+ ]},
+ {"ch": 85, "term": "Amphitrite", "say": "am-fi-TRY-tee", "forms": ["Amphitrite"], "notes": [
+  {"ch": 85, "text": "A sea goddess of Greek myth, wife of Poseidon. The count uses her name for the sea itself."}
+ ]},
+ {"ch": 85, "term": "Britzka", "say": "BRITS-ka", "forms": ["britzka"], "notes": [
+  {"ch": 85, "text": "A long open travelling carriage of Polish origin, with a folding hood and room to lie down."}
+ ]},
+ {"ch": 85, "term": "Borromean Islands", "say": "bor-oh-MEE-an", "forms": ["Borromean Islands"], "notes": [
+  {"ch": 85, "text": "A group of small islands with palaces and gardens in Lake Maggiore, in northern Italy."}
+ ]},
+ {"ch": 85, "term": "Pontoise", "say": "pon-TWAHZ", "forms": ["Pontoise"], "notes": [
+  {"ch": 85, "text": "A town north-west of Paris, the first stage on the count’s road to Normandy."}
+ ]},
+ {"ch": 86, "term": "Tribune", "say": "", "forms": ["tribune"], "notes": [
+  {"ch": 86, "text": "The raised platform from which members address a French assembly."}
+ ]},
+ {"ch": 86, "term": "The Porte", "say": "", "forms": ["the Porte"], "notes": [
+  {"ch": 86, "text": "Short for the Sublime Porte: the Ottoman government at Constantinople."}
+ ]},
+ {"ch": 86, "term": "Hegira", "say": "HEJ-i-ruh", "forms": ["Hegira"], "notes": [
+  {"ch": 86, "text": "The Muslim calendar, counted from Muhammad’s flight to Medina in 622. The year 1247 of the Hegira is about 1831 to 1832."}
+ ]},
+ {"ch": 86, "term": "Macedonia", "say": "", "forms": ["Macedonia"], "notes": [
+  {"ch": 86, "text": "Region of the Ottoman Balkans east of Epirus. Haydée’s baptism was sealed by the grand primate, the senior Orthodox churchman, of Macedonia and Epirus."}
+ ]},
+ {"ch": 86, "term": "Beet-sugar", "say": "", "forms": ["beet-sugar"], "notes": [
+  {"ch": 86, "text": "Sugar made from beet rather than cane, a protected French industry and a much-argued political question in the 1830s."}
+ ]},
+ {"ch": 86, "term": "Virgil", "say": "VUR-jil", "forms": ["Virgil"], "notes": [
+  {"ch": 86, "text": "Roman poet of the Aeneid, in which a goddess is known by her walk. Haydée leaves the committee with the same dignified step."}
+ ]},
+ {"ch": 87, "term": "Rue de Vaugirard", "say": "rue duh voh-zhee-RAR", "forms": ["Rue de Vaugirard"], "notes": [
+  {"ch": 87, "text": "A Paris street running beside the Luxembourg palace, where the Chamber of Peers sat. Beauchamp leaves the inquiry by a private door onto it."}
+ ]},
+ {"ch": 87, "term": "Parbleu", "say": "par-BLUH", "forms": ["parbleu"], "notes": [
+  {"ch": 87, "text": "A mild French oath, a softened form of “par Dieu”, “by God”."}
+ ]},
+ {"ch": 88, "term": "Duprez and William Tell", "say": "dew-PRAY", "forms": ["Duprez", "William Tell"], "notes": [
+  {"ch": 88, "text": "Gilbert Duprez, the leading French tenor of the 1830s, sang Arnold in Rossini’s opera William Tell at the Paris Opera. “O Mathilde, idole de mon âme” (O Mathilde, idol of my soul) is one of Arnold’s lines."},
+  {"ch": 89, "text": "The count leaves the Opera, as is his habit, after Duprez has sung his famous “Suivez-moi!” (“Follow me!”)."}
+ ]},
+ {"ch": 88, "term": "Lara", "say": "LAR-ah", "forms": ["Lara"], "notes": [
+  {"ch": 88, "text": "Hero of Byron’s poem Lara, a proud, mysterious nobleman who returns home from long travels with a hidden past. The count says Beauchamp takes him for a Lara, a Manfred, a Lord Ruthven."}
+ ]},
+ {"ch": 88, "term": "Bois de Vincennes", "say": "bwah duh van-SEN", "forms": ["Bois de Vincennes"], "notes": [
+  {"ch": 88, "text": "A large wood on the eastern edge of Paris, beside the fortress of Vincennes; a usual place for duels. Albert’s duel is fixed there for eight in the morning."}
+ ]},
+ {"ch": 88, "term": "Coupé", "say": "koo-PAY", "forms": ["coupé"], "notes": [
+  {"ch": 88, "text": "A small closed carriage for two, with the driver’s seat outside in front."}
+ ]},
+ {"ch": 88, "term": "Braggadocio", "say": "brag-uh-DOH-chee-oh", "forms": ["braggadocio"], "notes": [
+  {"ch": 88, "text": "An empty boaster. Beauchamp cannot tell whether the count is one or something more than human."}
+ ]},
+ {"ch": 89, "term": "Parquet box", "say": "par-KAY", "forms": ["parquet"], "notes": [
+  {"ch": 89, "text": "A box on the level of the stalls at the theatre. Mercédès hid in one to watch her son at the Opera."}
+ ]},
+ {"ch": 89, "term": "The good book", "say": "", "forms": ["good book"], "notes": [
+  {"ch": 89, "text": "The Bible. The count quotes its warning that the sins of the fathers fall on their children to the third and fourth generation."}
+ ]},
+ {"ch": 89, "term": "Ophir", "say": "OH-fear", "forms": ["Ophir"], "notes": [
+  {"ch": 89, "text": "A land of gold in the Bible. With Guzerat, in western India, it stands for the richest pearls the narrator can name."}
+ ]},
+ {"ch": 90, "term": "Tortoni’s", "say": "tor-TOH-nee", "forms": ["Tortoni"], "notes": [
+  {"ch": 90, "text": "A fashionable Paris café on the boulevards, famous for its ices. Maximilian finds Beauchamp and Château-Renaud there."}
+ ]},
+ {"ch": 90, "term": "Brutus at Philippi", "say": "fi-LIP-eye", "forms": ["Philippi"], "notes": [
+  {"ch": 90, "text": "Plutarch and Shakespeare tell how a ghost appeared to Brutus the night before his defeat at Philippi in 42 BC. The count says he too has seen a ghost."}
+ ]},
+ {"ch": 90, "term": "Buckshot", "say": "", "forms": ["buckshot"], "notes": [
+  {"ch": 90, "text": "Small lead shot for hunting. The count’s bullets are no bigger, yet with four shots he cuts the four sides off an ace of clubs."}
+ ]},
+ {"ch": 91, "term": "Rue des Saints-Pères", "say": "roo day san-PAIR", "forms": ["Rue des Saints-Pères"], "notes": [
+  {"ch": 91, "text": "A street on the Left Bank of Paris, where Albert remembers a small furnished house to let as a humble lodging for his mother."}
+ ]},
+ {"ch": 91, "term": "Feuchères and Barye", "say": "fuh-SHAIR, ba-REE", "forms": ["Feuchères", "Barye"], "notes": [
+  {"ch": 91, "text": "Fashionable French sculptors of the day; Albert’s bronzes are by them. Barye was famous for small bronzes of animals."}
+ ]},
+ {"ch": 91, "term": "Dowry", "say": "", "forms": ["dowry"], "notes": [
+  {"ch": 91, "text": "Money or property a woman brings with her on marriage, or on entering a convent as a nun. Mercédès takes the count’s money as hers."}
+ ]},
+ {"ch": 92, "term": "Barrière du Trône", "say": "bar-YAIR dü TRONE", "forms": ["Barrière du Trône"], "notes": [
+  {"ch": 92, "text": "The toll gate on the eastern edge of Paris, on the road from Vincennes."}
+ ]},
+ {"ch": 92, "term": "Place Royale", "say": "plahss rwah-YAHL", "forms": ["Place Royale"], "notes": [
+  {"ch": 92, "text": "A square of seventeenth-century houses in the Marais, today the Place des Vosges."}
+ ]},
+ {"ch": 92, "term": "Avenue de Marigny", "say": "ah-vuh-NÜ duh mah-ree-NYEE", "forms": ["Avenue de Marigny"], "notes": [
+  {"ch": 92, "text": "A street running off the Champs-Élysées towards the Faubourg Saint-Honoré."}
+ ]},
+ {"ch": 92, "term": "Hackney-coach", "say": "", "forms": ["hackney-coach"], "notes": [
+  {"ch": 92, "text": "A coach for hire, the ordinary public cab of the day; a humble vehicle beside a nobleman’s own carriage."}
+ ]},
+ {"ch": 93, "term": "Panacea", "say": "pan-uh-SEE-uh", "forms": ["panacea"], "notes": [
+  {"ch": 93, "text": "A cure for every ill. Valentine says her grandfather calls his mixture one."}
+ ]},
+ {"ch": 93, "term": "Baluster", "say": "", "forms": ["baluster"], "notes": [
+  {"ch": 93, "text": "The handrail or railing of a staircase. Valentine’s hands have no strength to grip it as she falls."}
+ ]},
+ {"ch": 93, "term": "Betrothal festival", "say": "", "forms": ["betrothal festival"], "notes": [
+  {"ch": 93, "text": "A formal party to celebrate an engagement before the wedding, here held three days after the announcement."}
+ ]},
+ {"ch": 94, "term": "Vehmgericht", "say": "FAYM-geh-rikht", "forms": ["Vehmgericht", "Free Tribunals"], "notes": [
+  {"ch": 94, "text": "Secret courts of medieval Germany that tried and punished crimes in private. The count says such tribunals are gone, so no one should play judge."}
+ ]},
+ {"ch": 94, "term": "Atreidae", "say": "a-TRAY-ih-dee", "forms": ["Atreidae"], "notes": [
+  {"ch": 94, "text": "The children of Atreus in Greek legend, a family cursed by the gods through generations of murder. The count likens the Villefort house to them."}
+ ]},
+ {"ch": 94, "term": "Sterne", "say": "STURN", "forms": ["Sterne"], "notes": [
+  {"ch": 94, "text": "Laurence Sterne, an eighteenth-century English novelist. The count quotes him on conscience."}
+ ]},
+ {"ch": 94, "term": "Rue Matignon", "say": "roo ma-teen-YON", "forms": ["Rue Matignon"], "notes": [
+  {"ch": 94, "text": "A street in the Faubourg Saint-Honoré leading towards the Champs-Élysées; Maximilian runs down it from the Villefort house to the count’s."}
+ ]},
+ {"ch": 95, "term": "Pasta, Malibran, Grisi", "say": "PAS-tah, mah-lee-BRAHN, GREE-zee", "forms": ["Pasta", "Malibran", "Grisi"], "notes": [
+  {"ch": 95, "text": "Giuditta Pasta, Maria Malibran and Giulia Grisi, the great opera singers of the day. Eugénie names them as women who earned fortunes by their voices."}
+ ]},
+ {"ch": 95, "term": "Law and the Mississippi scheme", "say": "", "forms": ["Mississippi"], "notes": [
+  {"ch": 95, "text": "John Law, a Scottish financier, ran a French company promising riches from Louisiana; the share bubble burst in 1720 and ruined many Parisians. Danglars compares his railway venture to it."}
+ ]},
+ {"ch": 95, "term": "Phædrus and Bias", "say": "FEE-drus, BY-ass", "forms": ["Phædrus"], "notes": [
+  {"ch": 95, "text": "Phædrus was a Roman writer of fables; Bias of Priene, one of the Seven Sages of Greece, is credited with “I carry all my effects with me”. Eugénie quotes them to justify living alone."}
+ ]},
+ {"ch": 95, "term": "The Gaîté", "say": "gay-TAY", "forms": ["Gaîté"], "notes": [
+  {"ch": 95, "text": "A Paris theatre on the boulevards known, like the Porte Saint-Martin, for popular melodrama with stern stage fathers."}
+ ]},
+ {"ch": 95, "term": "The mayor’s", "say": "", "forms": ["mayor’s"], "notes": [
+  {"ch": 95, "text": "In France the legal marriage is the civil ceremony before the mayor; the church wedding comes after. Danglars will pay the dowry on the return from it."}
+ ]},
+ {"ch": 96, "term": "Alceste and the Théâtre Français", "say": "al-SEST; tay-AH-truh frahn-SAY", "forms": ["Alceste", "Théâtre Français"], "notes": [
+  {"ch": 96, "text": "Alceste is the hero of Molière’s comedy The Misanthrope, played at the Théâtre Français, the national theatre in Paris. Andrea copies the tone in which he has heard other characters answer him on stage."}
+ ]},
+ {"ch": 96, "term": "Seraglio", "say": "seh-RAH-lee-oh", "forms": ["seraglio"], "notes": [
+  {"ch": 96, "text": "A harem. The count claims to keep one at Cairo, Smyrna and Constantinople, as an excuse for refusing to preside at a wedding."}
+ ]},
+ {"ch": 96, "term": "Endymion", "say": "en-DIM-ee-on", "forms": ["Endymion"], "notes": [
+  {"ch": 96, "text": "A shepherd of Greek myth cast into everlasting sleep. The Danglars’ great clock shows him asleep."}
+ ]},
+ {"ch": 96, "term": "Boileau", "say": "bwah-LOH", "forms": ["Boileau"], "notes": [
+  {"ch": 96, "text": "Nicolas Boileau, a French poet and critic of the seventeenth century, quoted on the restraints of forceful style."}
+ ]},
+ {"ch": 96, "term": "Quærens quem devoret", "say": "KWY-rens kwem deh-VOR-et", "forms": ["quærens quem devoret"], "notes": [
+  {"ch": 96, "text": "Latin, from the First Epistle of Peter: “seeking whom he may devour”, said of the devil prowling like a lion."}
+ ]},
+ {"ch": 96, "term": "Commissary of police", "say": "", "forms": ["commissary"], "notes": [
+  {"ch": 96, "text": "A police officer in charge of a district of Paris, who wears a tricoloured scarf as his badge of office when making an arrest."}
+ ]},
+ {"ch": 96, "term": "Circumstantial evidence", "say": "", "forms": ["circumstantial evidence"], "notes": [
+  {"ch": 96, "text": "Evidence that points to a fact indirectly rather than proving it, such as a bloodstained garment or a letter found in its pocket."}
+ ]},
+ {"ch": 97, "term": "Barrière Saint-Martin", "say": "bar-YAIR san mar-TAN", "forms": ["Barrière Saint-Martin"], "notes": [
+  {"ch": 97, "text": "A gate in the customs wall on the north-east of Paris, on the road out towards La Villette and the north."}
+ ]},
+ {"ch": 97, "term": "La Villette", "say": "lah vee-LET", "forms": ["La Villette"], "notes": [
+  {"ch": 97, "text": "A village just outside the Paris barriers on the road north-east; the carriage rattles over its paving as the girls leave the city."}
+ ]},
+ {"ch": 97, "term": "Saint-Gothard", "say": "san goh-TAR", "forms": ["Saint-Gothard"], "notes": [
+  {"ch": 97, "text": "The Alpine pass from central Switzerland down into Italy; Eugénie plans to cross it after following the Rhine."}
+ ]},
+ {"ch": 97, "term": "Hercules and Omphale", "say": "OM-fa-lee", "forms": ["Omphale"], "notes": [
+  {"ch": 97, "text": "In Greek myth the hero Hercules served Omphale, queen of Lydia, as a slave. Eugénie jokes that she is Hercules and the frail Louise only the pale Omphale."}
+ ]},
+ {"ch": 97, "term": "Judith and Delilah", "say": "JOO-dith, di-LYE-luh", "forms": ["Judith", "Delilah"], "notes": [
+  {"ch": 97, "text": "Bold women of the Bible: Judith beheaded the enemy general Holofernes, and Delilah betrayed the strongman Samson. The narrator says Eugénie is as strong as either."}
+ ]},
+ {"ch": 97, "term": "Amazon", "say": "", "forms": ["Amazon"], "notes": [
+  {"ch": 97, "text": "In Greek myth, one of a nation of women warriors. Louise calls Eugénie a perfect Amazon."}
+ ]},
+ {"ch": 98, "term": "Trousseau, corbeille", "say": "troo-SOH, kor-BAY", "forms": ["trousseau", "corbeille"], "notes": [
+  {"ch": 98, "text": "The bride’s outfit and the wedding presents (jewels, shawls, lace) displayed before a marriage. The corbeille, literally “basket”, is the set of gifts from the groom’s side."}
+ ]},
+ {"ch": 98, "term": "Compiègne", "say": "kom-PYEN-yuh", "forms": ["Compiègne"], "notes": [
+  {"ch": 98, "text": "Town about 50 miles north-east of Paris with a royal château and forest, on the way to the Belgian frontier. Its Hôtel de Ville stands next to the Bell and Bottle inn."}
+ ]},
+ {"ch": 98, "term": "Le Bourget, Louvres, Chapelle-en-Serval, Senlis", "say": "luh boor-ZHAY, LOOVR, sha-PEL ahn ser-VAL, sahn-LEES", "forms": ["Bourget", "Louvres", "Chapelle-en-Serval", "Senlis"], "notes": [
+  {"ch": 98, "text": "Villages and a town on the road north from Paris towards Flanders. Andrea passes Le Bourget and Louvres by cab and walks on to Chapelle-en-Serval; Senlis is where he claims to be riding."}
+ ]},
+ {"ch": 98, "term": "Conciergerie", "say": "kon-syair-zhuh-REE", "forms": ["Conciergerie"], "notes": [
+  {"ch": 98, "text": "The old prison inside the Palais de Justice in Paris, where prisoners awaiting trial were held."},
+  {"ch": 108, "text": "Villefort threatens that his wife will sleep there that night if he finds her alive on his return."}
+ ]},
+ {"ch": 98, "term": "Diligence", "say": "dee-lee-ZHAHNSS", "forms": ["diligence"], "notes": [
+  {"ch": 98, "text": "A public stage-coach. Like post-horses, it could not be used without a passport."}
+ ]},
+ {"ch": 98, "term": "Brigadier", "say": "", "forms": ["brigadier"], "notes": [
+  {"ch": 98, "text": "In the gendarmerie, a corporal-rank officer in charge of a small post of gendarmes."}
+ ]},
+ {"ch": 98, "term": "Achilles and Deidamia", "say": "uh-KIL-eez, day-ih-DAY-mee-uh", "forms": ["Achilles", "Deidamia"], "notes": [
+  {"ch": 98, "text": "A Greek legend: Achilles was hidden among girls at the court of King Lycomedes, where he loved the king’s daughter Deidamia. The scene is painted on the board closing Andrea’s fireplace."}
+ ]},
+ {"ch": 98, "term": "Vestal", "say": "", "forms": ["Vestal"], "notes": [
+  {"ch": 98, "text": "A Vestal virgin, priestess of Vesta in ancient Rome. The Vestals had seats at the gladiator games and could signal whether a defeated fighter should die."}
+ ]},
+ {"ch": 99, "term": "Plato and Diogenes", "say": "PLAY-toh; dy-OJ-in-eez", "forms": ["Plato", "Diogenes"], "notes": [
+  {"ch": 99, "text": "Greek philosophers. Plato defined man as a two-legged animal without feathers, and Diogenes mocked the definition; Eugénie counts Debray among such featherless bipeds."}
+ ]},
+ {"ch": 99, "term": "Grisette", "say": "gree-ZET", "forms": ["grisettes"], "notes": [
+  {"ch": 99, "text": "A young working-class Parisian woman, often a seamstress or shop-girl, with a reputation for free living."}
+ ]},
+ {"ch": 99, "term": "Rue de Provence", "say": "roo duh proh-VAHNSS", "forms": ["Rue de Provence"], "notes": [
+  {"ch": 99, "text": "A street near the Chaussée d’Antin where Madame Danglars hails a cab so as not to be seen leaving in her own carriage."}
+ ]},
+ {"ch": 99, "term": "Lazaretto", "say": "laz-uh-RET-oh", "forms": ["lazaretto"], "notes": [
+  {"ch": 99, "text": "A quarantine hospital for plague and other contagious diseases."}
+ ]},
+ {"ch": 99, "term": "Dragoon", "say": "", "forms": ["dragoon"], "notes": [
+  {"ch": 99, "text": "A mounted soldier; here one carries an urgent despatch from the Minister of the Interior."}
+ ]},
+ {"ch": 99, "term": "Contempt of court", "say": "", "forms": ["contempt of court"], "notes": [
+  {"ch": 99, "text": "Here, judgment given against an accused who has fled and fails to appear, which Madame Danglars hopes would let Andrea escape quietly."}
+ ]},
+ {"ch": 100, "term": "Night draught", "say": "DRAHFT", "forms": ["night draught"], "notes": [
+  {"ch": 100, "text": "A dose of medicine in liquid form, taken at bedtime. D’Avrigny brings Valentine’s himself each evening."}
+ ]},
+ {"ch": 100, "term": "Bell-pull", "say": "", "forms": ["bell-pull"], "notes": [
+  {"ch": 100, "text": "A cord or band of cloth hanging in a room, pulled to ring a bell in the servants’ quarters."}
+ ]},
+ {"ch": 100, "term": "Cambric", "say": "KAYM-brick", "forms": ["cambric"], "notes": [
+  {"ch": 100, "text": "A fine, thin linen or cotton cloth, named after Cambrai in northern France, used for nightwear and handkerchiefs."}
+ ]},
+ {"ch": 101, "term": "Pastille", "say": "pass-TEEL", "forms": ["pastille"], "notes": [
+  {"ch": 101, "text": "A small lozenge or pill. The count takes one the size of a pea from his emerald box and Valentine swallows it."}
+ ]},
+ {"ch": 102, "term": "Nitric acid", "say": "", "forms": ["nitric acid"], "notes": [
+  {"ch": 102, "text": "A strong acid used as a chemical test. A few drops turn the remains of Valentine’s drink blood-red, showing d’Avrigny there is poison in it."}
+ ]},
+ {"ch": 102, "term": "Germain Pillon’s Graces", "say": "zhair-MAN pee-YON", "forms": ["Germain Pillon"], "notes": [
+  {"ch": 102, "text": "Germain Pillon (1535-1598) was a French sculptor; his best-known work, The Three Graces, is in the Louvre. The narrator compares Valentine’s arm to theirs."}
+ ]},
+ {"ch": 103, "term": "Doctor of the dead", "say": "", "forms": ["doctor of the dead"], "notes": [
+  {"ch": 103, "text": "The doctor appointed by the local mayor’s office to examine a body and certify death before burial is permitted."}
+ ]},
+ {"ch": 103, "term": "Chloride of lime", "say": "", "forms": ["chloride of lime"], "notes": [
+  {"ch": 103, "text": "Bleaching powder, used as a disinfectant. The doctor of the dead dips his fingers in it after touching the body."}
+ ]},
+ {"ch": 103, "term": "Cassock", "say": "", "forms": ["cassock"], "notes": [
+  {"ch": 103, "text": "The long, close-fitting black robe worn by a Catholic priest."}
+ ]},
+ {"ch": 103, "term": "Epilepsy", "say": "", "forms": ["epilepsy"], "notes": [
+  {"ch": 103, "text": "A disorder causing fits. Noirtier’s face turns purple as though he were having one."}
+ ]},
+ {"ch": 104, "term": "Receiver-General", "say": "", "forms": ["Receiver-General"], "notes": [
+  {"ch": 104, "text": "The official who collects and holds funds; M. de Boville receives the money owed to the Paris charities and hospitals."}
+ ]},
+ {"ch": 104, "term": "Bonds on the Bank of France", "say": "", "forms": ["bank of France", "to bearer", "Treasury"], "notes": [
+  {"ch": 104, "text": "Orders signed by Danglars on his deposit at the Bank of France, payable to whoever holds them on sight. The bank would pay with an order on the Treasury."}
+ ]},
+ {"ch": 104, "term": "Crœsus", "say": "KREE-sus", "forms": ["Crœsus"], "notes": [
+  {"ch": 104, "text": "Ancient king of Lydia, proverbial for his wealth. The count calls Danglars one."}
+ ]},
+ {"ch": 104, "term": "Robert Macaire and Frédérick", "say": "roh-BAIR ma-KAIR; fray-day-REEK", "forms": ["Robert Macaire", "Frédérick"], "notes": [
+  {"ch": 104, "text": "Robert Macaire was a swaggering swindler of the French stage, made famous by the actor Frédérick Lemaître. Danglars’s outburst is compared to his playing."}
+ ]},
+ {"ch": 105, "term": "Abélard and Héloïse", "say": "ah-bay-LAR, ay-lo-EEZ", "forms": ["Abélard"], "notes": [
+  {"ch": 105, "text": "Twelfth-century lovers, a philosopher and his pupil, parted by force; their tomb was moved to Père-Lachaise in 1817."}
+ ]},
+ {"ch": 105, "term": "Malherbe’s stanzas to Du Périer", "say": "mal-AIRB, dew pay-RYAY", "forms": ["Malherbe", "Du Périer"], "notes": [
+  {"ch": 105, "text": "François de Malherbe, a French poet of about 1600, wrote famous verses consoling his friend Du Périer on the death of his young daughter. The funeral speakers play variations on them."}
+ ]},
+ {"ch": 105, "term": "Faubourg du Temple, Rue de la Roquette", "say": "foh-BOOR dew TAHMPL, rue de la roh-KET", "forms": ["Faubourg du Temple", "Roquette"], "notes": [
+  {"ch": 105, "text": "Streets of eastern Paris. The funeral passes through the Faubourg du Temple to the cemetery; Maximilian walks home down the Rue de la Roquette and crosses the canal."}
+ ]},
+ {"ch": 105, "term": "Bengal roses", "say": "", "forms": ["Bengal roses"], "notes": [
+  {"ch": 105, "text": "China roses, brought to Europe from India by way of Bengal, prized for flowering over a long season."}
+ ]},
+ {"ch": 106, "term": "Asmodeus", "say": "az-MOH-dee-us; luh SAHZH", "forms": ["Asmodeus", "Le Sage"], "notes": [
+  {"ch": 106, "text": "The lame demon of Le Sage’s novel The Devil upon Two Sticks (1707), who lifts the roofs of houses to show what goes on inside."}
+ ]},
+ {"ch": 106, "term": "Lamoricière, Changarnier, Bedeau", "say": "la-mo-ree-SYAIR, shahn-gar-NYAY, beh-DOH", "forms": ["Lamoricière", "Changarnier", "Bedeau"], "notes": [
+  {"ch": 106, "text": "French generals of the conquest of Algeria in the 1830s and 1840s. Albert calls Lamoricière the Ney of the South, after Napoleon’s famous marshal."}
+ ]},
+ {"ch": 106, "term": "Saint-Germain-des-Prés", "say": "san zhair-MAN day PRAY", "forms": ["Saint-Germain-des-Prés"], "notes": [
+  {"ch": 106, "text": "An old quarter on the Left Bank of Paris, named after its abbey church. Debray keeps a discreet apartment in the street of that name."}
+ ]},
+ {"ch": 106, "term": "Jointure", "say": "", "forms": ["jointure"], "notes": [
+  {"ch": 106, "text": "Property settled on a wife at marriage for her support. Debray advises Madame Danglars to give hers up in public so the world thinks her poor."}
+ ]},
+ {"ch": 106, "term": "Certificate in the funds", "say": "", "forms": ["certificate in the funds"], "notes": [
+  {"ch": 106, "text": "A French government bond paying a fixed yearly interest, known as rentes."}
+ ]},
+ {"ch": 107, "term": "La Force", "say": "lah FORSS", "forms": ["La Force"], "notes": [
+  {"ch": 107, "text": "A Paris prison where accused men were held before trial."}
+ ]},
+ {"ch": 107, "term": "The Lions’ Den", "say": "", "forms": ["Lions’ Den", "court of Saint-Bernard"], "notes": [
+  {"ch": 107, "text": "Prisoners’ name for the court of Saint-Bernard in La Force, where the most dangerous prisoners are kept behind double-thick walls. Its visitors’ room has two gratings three feet apart so nothing can be passed through."}
+ ]},
+ {"ch": 107, "term": "La savate, the anguille", "say": "lah sah-VAHT, ahn-GHEE", "forms": ["savate", "anguille"], "notes": [
+  {"ch": 107, "text": "Prison punishments for a disgraced comrade: beating with an iron-heeled shoe, or with a handkerchief filled with sand, pebbles and coins swung like a flail."}
+ ]},
+ {"ch": 107, "term": "Salad basket", "say": "", "forms": ["salad basket"], "notes": [
+  {"ch": 107, "text": "Slang for the closed, grated police van that carries prisoners."}
+ ]},
+ {"ch": 107, "term": "Examining magistrate", "say": "", "forms": ["examining magistrate"], "notes": [
+  {"ch": 107, "text": "The French judge (juge d’instruction) who questions the accused and prepares a case before trial."}
+ ]},
+ {"ch": 107, "term": "Pixérécourt", "say": "peek-SAY-ray-koor", "forms": ["Pixérécourt"], "notes": [
+  {"ch": 107, "text": "Guilbert de Pixérécourt, a popular French writer of stage melodramas, full of long-lost children and tearful recognitions. Andrea mocks such a scene."}
+ ]},
+ {"ch": 108, "term": "Tarquin and the poppies", "say": "TAR-kwin", "forms": ["Tarquin"], "notes": [
+  {"ch": 108, "text": "Tarquin the Proud, last king of Rome, answered a messenger from his son by silently striking off the tallest poppies in his garden: a signal to cut down the leading men. Villefort beats the rose-trees with his cane in the same mood."}
+ ]},
+ {"ch": 108, "term": "Deed of accusation", "say": "", "forms": ["deed of accusation"], "notes": [
+  {"ch": 108, "text": "The formal indictment the king’s attorney reads to the court, setting out the charge and the evidence against the accused."}
+ ]},
+ {"ch": 108, "term": "Ottoman", "say": "", "forms": ["an ottoman"], "notes": [
+  {"ch": 108, "text": "A low, cushioned seat without a back or arms."}
+ ]},
+ {"ch": 108, "term": "Heliotrope", "say": "HEE-lee-oh-trope", "forms": ["heliotropes"], "notes": [
+  {"ch": 108, "text": "A garden plant with small, sweet-scented purple flowers."}
+ ]},
+ {"ch": 109, "term": "Boulevard de Gand", "say": "boo-luh-VAR duh GAHN", "forms": ["Boulevard de Gand"], "notes": [
+  {"ch": 109, "text": "The fashionable stretch of the Paris boulevards, later called the Boulevard des Italiens, where the young men of fashion strolled."}
+ ]},
+ {"ch": 109, "term": "Divina Commedia", "say": "dee-VEE-nah kom-MAY-dee-ah", "forms": ["Divina Comedia"], "notes": [
+  {"ch": 109, "text": "Dante’s Divine Comedy. The gossips joke that the false prince claimed a pedigree reaching back to Dante."}
+ ]},
+ {"ch": 109, "term": "Phrenology", "say": "", "forms": ["phrenological"], "notes": [
+  {"ch": 109, "text": "A popular nineteenth-century theory that character could be read from the shape of the skull. Executed criminals’ heads were studied for it."}
+ ]},
+ {"ch": 109, "term": "Sergeant-at-arms", "say": "", "forms": ["sergeant-at-arms"], "notes": [
+  {"ch": 109, "text": "An officer who keeps order in the courtroom and controls where spectators stand."}
+ ]},
+ {"ch": 109, "term": "Saint-Simon", "say": "san see-MOHN", "forms": ["Saint-Simon"], "notes": [
+  {"ch": 109, "text": "The Duc de Saint-Simon, whose memoirs of the court of Louis XIV are famous for their unusual words."}
+ ]},
+ {"ch": 109, "term": "Beaumarchais", "say": "boh-mar-SHAY", "forms": ["Beaumarchais"], "notes": [
+  {"ch": 109, "text": "Eighteenth-century French playwright, author of The Barber of Seville and The Marriage of Figaro, whose comedies mocked lawyers and courts."}
+ ]},
+ {"ch": 109, "term": "Jupiter", "say": "", "forms": ["Jupiter"], "notes": [
+  {"ch": 109, "text": "King of the Roman gods, who struck down those who angered him with thunderbolts."}
+ ]},
+ {"ch": 109, "term": "Rue Richelieu", "say": "roo ree-shuh-LYUH", "forms": ["Rue Richelieu"], "notes": [
+  {"ch": 109, "text": "A busy street in central Paris, running north from the Palais Royal."}
+ ]},
+ {"ch": 110, "term": "Extenuating circumstances", "say": "", "forms": ["extenuating circumstances"], "notes": [
+  {"ch": 110, "text": "Under French law a jury could find extenuating circumstances, which ruled out the death penalty. The sergeant-at-arms predicts the jury will find them for Benedetto."}
+ ]},
+ {"ch": 110, "term": "Medusa", "say": "meh-DEW-zuh", "forms": ["Medusa"], "notes": [
+  {"ch": 110, "text": "The Gorgon of Greek myth whose look turned people to stone. Villefort looks at Benedetto as if at the head of Medusa."}
+ ]},
+ {"ch": 110, "term": "Indictment", "say": "in-DITE-ment", "forms": ["indictment"], "notes": [
+  {"ch": 110, "text": "The formal written accusation read out at the start of a trial. Villefort wrote the one against Benedetto. The c is silent."}
+ ]},
+ {"ch": 111, "term": "Garb of Nessus", "say": "NESS-us", "forms": ["Nessus"], "notes": [
+  {"ch": 111, "text": "In Greek myth, the poisoned shirt of the centaur Nessus burned Hercules so cruelly that he chose to die. Villefort’s magistrate’s robe feels like it."}
+ ]},
+ {"ch": 111, "term": "Rue Dauphine", "say": "roo doh-FEEN", "forms": ["Rue Dauphine"], "notes": [
+  {"ch": 111, "text": "A street running from the Pont-Neuf on the left bank, near the Palais de Justice, where Villefort finds his carriage."}
+ ]},
+ {"ch": 111, "term": "Titans and Ajax", "say": "TY-tunz, AY-jax", "forms": ["Titans", "Ajax"], "notes": [
+  {"ch": 111, "text": "In Greek myth the Titans tried to storm the heavens, and the hero Ajax defied the gods. The narrator compares Villefort’s agony to their defiance."}
+ ]},
+ {"ch": 112, "term": "Perrault’s fairies", "say": "peh-ROH", "forms": ["Perrault"], "notes": [
+  {"ch": 112, "text": "Charles Perrault, the seventeenth-century French writer of fairy tales such as Sleeping Beauty, in which a wicked fairy left out of a christening takes revenge. Julie compares the count’s victims to people who forgot such a fairy."}
+ ]},
+ {"ch": 112, "term": "Villejuif", "say": "veel-ZHWEEF", "forms": ["Villejuif"], "notes": [
+  {"ch": 112, "text": "A hill and village just south of Paris on the road to the south, from which the whole city could be seen. The count stops there to take leave of Paris."}
+ ]},
+ {"ch": 112, "term": "Fort Saint-Nicolas", "say": "fohr san nee-koh-LAH", "forms": ["Saint-Nicolas"], "notes": [
+  {"ch": 112, "text": "The fortress guarding the south side of the entrance to the Old Port of Marseilles. Its sight stirs old memories in the count and Maximilian."}
+ ]},
+ {"ch": 112, "term": "Tyre and Carthage", "say": "TIRE, KAR-thij", "forms": ["Tyre", "Carthage"], "notes": [
+  {"ch": 112, "text": "Great trading cities of the ancient Mediterranean, Phoenician Tyre and its colony Carthage. The narrator calls Marseilles their younger sister and successor."}
+ ]},
+ {"ch": 112, "term": "Check-string", "say": "", "forms": ["check-string"], "notes": [
+  {"ch": 112, "text": "A cord running from inside a carriage to the coachman or servant outside, pulled to signal a stop. The count’s is tied to Ali’s finger."}
+ ]},
+ {"ch": 113, "term": "Mirabeau", "say": "mee-ra-BOH", "forms": ["Mirabeau"], "notes": [
+  {"ch": 113, "text": "Honoré-Gabriel, Comte de Mirabeau, the great orator of the early French Revolution, who was held at the Château d’If as a young man. Rumour said his death in 1791 was by poison."}
+ ]},
+ {"ch": 113, "term": "Rue de la Caisserie, Rue Saint-Laurent", "say": "roo duh la kess-REE, roo san lo-RAHN", "forms": ["Rue de la Caisserie", "Rue Saint-Laurent"], "notes": [
+  {"ch": 113, "text": "Streets of old Marseilles running down to the harbour, the way the count was once led at night to the boat for the Château d’If."}
+ ]},
+ {"ch": 113, "term": "Meridian", "say": "", "forms": ["meridian"], "notes": [
+  {"ch": 113, "text": "A north-south line drawn on a wall or floor; the sun’s light crossing it marks noon. Faria drew one on his cell wall to tell the time."}
+ ]},
+ {"ch": 113, "term": "Eurus", "say": "YOO-rus", "forms": ["Eurus"], "notes": [
+  {"ch": 113, "text": "The yacht that is to carry Maximilian from Bastia, in Corsica, to the Island of Monte Cristo. Eurus is the Greek god of the east wind."}
+ ]},
+ {"ch": 113, "term": "Ganymede", "say": "GAN-ee-meed", "forms": ["Ganymede"], "notes": [
+  {"ch": 113, "text": "In Greek myth, a beautiful Trojan youth carried up to the gods by Zeus in the form of an eagle. The count calls the story an allegory, not a fable."}
+ ]},
+ {"ch": 114, "term": "Aquapendente, La Storta", "say": "ah-kwa-pen-DEN-tay, lah STOR-tah", "forms": ["Aquapendente", "La Storta"], "notes": [
+  {"ch": 114, "text": "Stages on the post road from Florence to Rome. La Storta is the point from which Rome is first seen."}
+ ]},
+ {"ch": 114, "term": "Hôtel d’Espagne, Via dei Banchi", "say": "oh-TEL des-PAHN-yuh, VEE-ah day-ee BAHN-kee", "forms": ["Hôtel d’Espagne", "Via dei Banchi"], "notes": [
+  {"ch": 114, "text": "Here the translation calls Pastrini’s hotel the Hôtel d’Espagne. The Via dei Banchi, the bankers’ street near St. Peter’s, holds the house of Thomson & French."}
+ ]},
+ {"ch": 114, "term": "Marius and the Gracchi", "say": "MAIR-ee-us, GRAK-eye", "forms": ["Marius and the Gracchi"], "notes": [
+  {"ch": 114, "text": "Heroes of the ancient Roman republic, champions of the common people. The narrator mockingly calls the barefoot Roman street boys their descendants."}
+ ]},
+ {"ch": 114, "term": "Allegro, moderato; Figaro’s goddam", "say": "al-LEG-roh, mod-er-AH-toh", "forms": ["Allegro", "Moderato", "goddam"], "notes": [
+  {"ch": 114, "text": "Musical terms meaning lively and moderate, the only Italian Danglars knows; he shouts them at the postilions uphill and down. In Beaumarchais’s Marriage of Figaro, Figaro claims the English oath goddam is all the English a man needs."}
+ ]},
+ {"ch": 114, "term": "Morra, Orvieto", "say": "MOR-rah, or-vee-AY-toh", "forms": ["morra", "Orvieto"], "notes": [
+  {"ch": 114, "text": "Morra is an Italian game in which players throw out fingers and shout a guess at the total. Orvieto is a white wine from the hill town of that name."}
+ ]},
+ {"ch": 114, "term": "Plutarch’s Life of Alexander", "say": "PLOO-tark", "forms": ["Plutarch"], "notes": [
+  {"ch": 114, "text": "Plutarch, a Greek writer of the first century, wrote paired lives of famous Greeks and Romans. Vampa is reading his life of Alexander the Great."}
+ ]},
+ {"ch": 114, "term": "Dentro la testa, non capisco", "say": "DEN-troh lah TES-tah, non kah-PEES-koh", "forms": ["Dentro la testa", "Non capisco"], "notes": [
+  {"ch": 114, "text": "Italian: “Head inside!” and “I do not understand.” The postilion answers every question with the second; the riders order Danglars back into the carriage with the first."}
+ ]},
+ {"ch": 114, "term": "Ancona", "say": "an-KOH-nah", "forms": ["Ancona"], "notes": [
+  {"ch": 114, "text": "Port on the Adriatic coast of the Papal States, on the road from Rome towards Venice."}
+ ]},
+ {"ch": 115, "term": "Breguet repeater", "say": "bruh-GAY", "forms": ["Breguet"], "notes": [
+  {"ch": 115, "text": "A costly watch by the Paris maker Breguet. A repeater chimes the time when a spring is pressed, useful in the dark, as in Danglars’s cell."}
+ ]},
+ {"ch": 115, "term": "Don Quixote", "say": "don kee-HOH-tay", "forms": ["Don Quixote"], "notes": [
+  {"ch": 115, "text": "Cervantes’s comic Spanish novel of a deluded knight. The narrator says it is the only book Danglars ever read."}
+ ]},
+ {"ch": 115, "term": "Villetri grapes", "say": "vel-LAY-tree", "forms": ["Villetri"], "notes": [
+  {"ch": 115, "text": "Grapes from Velletri, a wine town in the Alban Hills south-east of Rome, spelt Villetri in this translation."}
+ ]},
+ {"ch": 115, "term": "Che cosa?", "say": "kay KOH-zah", "forms": ["Che cosa"], "notes": [
+  {"ch": 115, "text": "Italian for “What is it?”, the red-haired guard’s only answer to Danglars."}
+ ]},
+ {"ch": 115, "term": "Draft at sight", "say": "", "forms": ["draft at sight"], "notes": [
+  {"ch": 115, "text": "A written order on a bank to pay a sum as soon as it is presented. Danglars signs one on Thomson & French for the band’s banker to cash."}
+ ]},
+ {"ch": 116, "term": "Harpagon", "say": "ar-pa-GON", "forms": ["Harpagon"], "notes": [
+  {"ch": 116, "text": "The miser in Molière’s comedy The Miser (1668), a byword for meanness. Danglars’s bitterness over the price of wine is compared to his."}
+ ]},
+ {"ch": 116, "term": "Papal States", "say": "", "forms": ["officers of the Papal States"], "notes": [
+  {"ch": 116, "text": "The lands of central Italy, Rome among them, ruled by the Pope until 1870. Danglars hopes their officers will find the cavern and free him."}
+ ]},
+ {"ch": 117, "term": "Felucca", "say": "fe-LUCK-a", "forms": ["felucca"], "notes": [
+  {"ch": 117, "text": "A small, fast Mediterranean sailing boat with lateen sails, often also rowed. One waits to carry Maximilian and Valentine to Leghorn."}
+ ]},
+ {"ch": 117, "term": "Calypso and Telemachus", "say": "ka-LIP-so, te-LEM-a-kus", "forms": ["Calypso", "Telemachus"], "notes": [
+  {"ch": 117, "text": "From Fénelon’s Telemachus: the nymph Calypso welcomes the shipwrecked son of Ulysses to her island. The count quotes her to the dripping Maximilian."}
+ ]},
+ {"ch": 117, "term": "He who is about to die salutes you", "say": "", "forms": ["He who is about to die salutes you"], "notes": [
+  {"ch": 117, "text": "The Roman gladiators’ greeting to the emperor before a fight (Latin: morituri te salutant). Maximilian uses it to say he has come to die."}
+ ]},
+ {"ch": 117, "term": "Caryatides", "say": "ka-ree-AT-i-deez", "forms": ["Caryatides"], "notes": [
+  {"ch": 117, "text": "Carved female figures used in place of columns in Greek architecture. Four such figures form the corners of the count’s silver casket."}
+ ]},
+ {"ch": 117, "term": "Gibraltar and the Dardanelles", "say": "ji-BRAWL-ter, dar-da-NELZ", "forms": ["Gibraltar", "Dardanelles"], "notes": [
+  {"ch": 117, "text": "The straits at the western and eastern ends of the Mediterranean, which the narrator calls an immense lake stretching between them."}
+ ]},
+ {"ch": 117, "term": "Coxswain", "say": "KOK-sun", "forms": ["coxswain"], "notes": [
+  {"ch": 117, "text": "The sailor who steers a ship’s boat and directs the oarsmen. Here he commands the yacht’s gig that rows Maximilian ashore."}
+ ]},
+ {"ch": 117, "term": "Fac et spera", "say": "fahk et SPAY-ra", "forms": ["Fac et spera"], "notes": [
+  {"ch": 117, "text": "Latin, literally “act and hope”; the translation renders it as “Wait and hope”, the two words in which the count’s letter sums up all human wisdom."}
  ]}
 ]
